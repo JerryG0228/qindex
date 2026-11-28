@@ -21,7 +21,7 @@ macOS 기준. 회사 데이터·키는 레포에 없다. 각자 자기 계정(Cl
 ### 2. 받고 켜기
 
 ```bash
-git clone git@github.com:JerryG0228/qindex.git
+git clone https://github.com/JerryG0228/qindex.git   # 비공개 레포: 소유자가 초대한 GitHub 계정만 받을 수 있다
 cd qindex
 uv sync
 echo 'export VOYAGE_API_KEY=발급받은키' >> ~/.zshrc && source ~/.zshrc
