@@ -1,0 +1,9 @@
+services:
+  db:
+    image: paradedb/paradedb:0.25.10-pg18  # naive와 같은 이미지: pgvector 0.8.4 + pg_search 0.25.10
+    environment:
+      POSTGRES_USER: qi
+      POSTGRES_PASSWORD: qi
+      POSTGRES_DB: qi
+    ports: ["127.0.0.1:5435:5432"]  # 5433 naive, 5434 gbrain
+    volumes: ["./schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro"]

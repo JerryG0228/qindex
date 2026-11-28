@@ -1,0 +1,1860 @@
+{
+ "_synthetic": "SYNTHETIC DUMMY DATA — 가상의 회사 '가나다테크'. 실제 사내 데이터 아님. dummy/make_data.py 로 생성",
+ "auth": {
+  "ok": true,
+  "url": "https://ganada-tech.slack.com/",
+  "team": "가나다테크",
+  "user": "ks-bot",
+  "team_id": "T0GANADA",
+  "user_id": "U0GNDBOT",
+  "bot_id": "B0GNDBOT",
+  "is_enterprise_install": false
+ },
+ "channels": [
+  {
+   "id": "C0GND0DEV",
+   "name": "dev-backend",
+   "is_channel": true,
+   "is_private": false,
+   "is_archived": false,
+   "is_member": true,
+   "num_members": 12
+  },
+  {
+   "id": "C0GND0INC",
+   "name": "incident",
+   "is_channel": true,
+   "is_private": false,
+   "is_archived": false,
+   "is_member": true,
+   "num_members": 30
+  },
+  {
+   "id": "C0GND0GEN",
+   "name": "general",
+   "is_channel": true,
+   "is_private": false,
+   "is_archived": false,
+   "is_member": true,
+   "num_members": 41
+  },
+  {
+   "id": "C0GND0RND",
+   "name": "random",
+   "is_channel": true,
+   "is_private": false,
+   "is_archived": false,
+   "is_member": false,
+   "num_members": 41
+  }
+ ],
+ "messages": {
+  "C0GND0DEV": [
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "Kafka consumer lag 대시보드를 Grafana `payments/consumer-lag` 에 추가했습니다. 랙 10만 건 넘으면 #incident 로 알림 갑니다.",
+    "ts": "1737108457.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "216e19ad-df56-add5-6d56-01a5e8e68e46",
+    "reactions": [
+     {
+      "name": "+1",
+      "users": [
+       "U0GND0006"
+      ],
+      "count": 1
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "settlement-worker 에서 `PG_CONN_TIMEOUT: pool exhausted (max=20)` 에러가 새벽 3시 정산 배치 때마다 납니다.\n```psycopg_pool.PoolTimeout: couldn't get a connection after 30.00 sec```\n배치 워커 32개가 동시에 뜨는 시점과 겹칩니다.",
+    "ts": "1737146337.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "e9e4c8e8-a925-e7a1-f077-b69fd1c5aaf0",
+    "reactions": [
+     {
+      "name": "eyes",
+      "users": [
+       "U0GND0005",
+       "U0GND0002"
+      ],
+      "count": 2
+     }
+    ],
+    "thread_ts": "1737146337.000000",
+    "reply_count": 4,
+    "reply_users_count": 2,
+    "latest_reply": "1737161337.000000",
+    "reply_users": [
+     "U0GND0001",
+     "U0GND0002"
+    ],
+    "is_locked": false,
+    "subscribed": false
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "pgbouncer 가 session 모드라서 배치 워커 32개가 커넥션을 계속 물고 있어요. pool_mode=transaction 으로 바꾸고 default_pool_size 를 40 으로 올리면 풀 고갈이 사라질 겁니다.",
+    "ts": "1737150717.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "d0a45d3e-ba5a-c473-c937-5d6d91937ccc",
+    "reactions": [
+     {
+      "name": "+1",
+      "users": [
+       "U0GND0001",
+       "U0GND0004",
+       "U0GND0003"
+      ],
+      "count": 3
+     }
+    ],
+    "thread_ts": "1737146337.000000",
+    "parent_user_id": "U0GND0001"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "transaction 모드면 prepared statement 가 깨지지 않나요? psycopg3 는 prepare_threshold 기본값이 5 라서요.",
+    "ts": "1737153657.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "c0602ef0-7166-0715-a6b6-4016c344112d",
+    "thread_ts": "1737146337.000000",
+    "parent_user_id": "U0GND0001"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "맞아요. 그래서 DSN 에 prepare_threshold=None 을 넣어야 합니다. settlement-worker 설정 PR 올릴게요 (billing-api#7).",
+    "ts": "1737157857.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "585cfe94-f07e-d358-5545-6035ee8bf4eb",
+    "thread_ts": "1737146337.000000",
+    "parent_user_id": "U0GND0001"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "넵 감사합니다",
+    "ts": "1737161337.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "0eed420f-b84c-aaa7-3e85-40378a5eace4",
+    "thread_ts": "1737146337.000000",
+    "parent_user_id": "U0GND0001"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "지금 확인해볼게요",
+    "ts": "1738140159.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "50a5303e-4b31-06fc-e7e8-18112632cb36"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "넵넵",
+    "ts": "1740332390.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "80ebbe31-96d5-f8be-a6b9-5f9ae28a863c"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "오늘 재택입니다",
+    "ts": "1741021765.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "b9d1eaf0-8373-6fd6-3f01-b205726a4bde",
+    "reactions": [
+     {
+      "name": "tada",
+      "users": [
+       "U0GND0006",
+       "U0GND0002"
+      ],
+      "count": 2
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "커피 드실 분~",
+    "ts": "1743514412.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "c0c52255-fea2-1328-97fd-c69590fefef0"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "다들 좋은 주말 보내세요",
+    "ts": "1743879442.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "167937fb-b21c-3925-0088-2638f6e22308"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "네 알겠습니다",
+    "ts": "1745073082.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "df1a279d-9a02-3546-bece-9b43e7fe5678",
+    "reactions": [
+     {
+      "name": "eyes",
+      "users": [
+       "U0GND0001",
+       "U0GND0006"
+      ],
+      "count": 2
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "PR 리뷰 규칙: 변경 300줄이 넘는 PR 은 쪼개서 올려주세요. 예외는 openapi-generator 산출물 같은 생성 코드뿐입니다.",
+    "ts": "1747199510.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "05e04e8b-6363-37f3-f8f5-91097c93f8eb"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "프론트 빌드가 Node 22 로 올라갔습니다. `corepack enable` 후 pnpm 9 쓰시면 됩니다.",
+    "ts": "1747534782.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "e3697c83-68d7-a129-8af9-620d74bd458a"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "회의 5분 늦습니다 🙏",
+    "ts": "1747586359.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "9d21e953-055b-cd4a-4aae-e1874bca00d4"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "잠깐 통화 가능하세요?",
+    "ts": "1749372225.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "00c29aef-f5b4-ada5-35c6-f82a2a4dc2f4"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "헉",
+    "ts": "1752259669.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "030839f5-7ba2-1241-a36c-65c9dcab30b6"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "Redis 캐시 키 네이밍 규칙 정리했습니다: `svc:{도메인}:{엔티티}:{id}:v{스키마버전}`. TTL 기본 3600초, 정산 관련 키는 300초입니다.",
+    "ts": "1753820329.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "093e1db5-d717-1bde-4407-070234c1d5e3",
+    "thread_ts": "1753820329.000000",
+    "reply_count": 3,
+    "reply_users_count": 3,
+    "latest_reply": "1753827649.000000",
+    "reply_users": [
+     "U0GND0001",
+     "U0GND0003",
+     "U0GND0004"
+    ],
+    "is_locked": false,
+    "subscribed": false
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "좋네요 👍",
+    "ts": "1753821109.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "78658dc4-c859-8cfe-5e9b-725597cae8c7",
+    "thread_ts": "1753820329.000000",
+    "parent_user_id": "U0GND0004"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "스키마 버전 올릴 때 이전 키 정리는 어떻게 하나요?",
+    "ts": "1753823689.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "384a37d6-76ba-2074-414f-21c5135499bc",
+    "thread_ts": "1753820329.000000",
+    "parent_user_id": "U0GND0004"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "SCAN 으로 지우지 않고 버전 prefix 만 바꿔서 이전 키는 TTL 만료로 자연 소멸시킵니다. UNLINK 배치는 안 돌립니다.",
+    "ts": "1753827649.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "759c3ee4-d980-136b-7e6c-0731990d9023",
+    "thread_ts": "1753820329.000000",
+    "parent_user_id": "U0GND0004"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "black → ruff format 으로 교체했습니다. pre-commit autoupdate 한 번 돌려주세요.",
+    "ts": "1754011052.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "b1a5744f-a140-9167-0a71-fb952e6cedb3"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "회의 5분 늦습니다 🙏",
+    "ts": "1755845144.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "3f50f941-68e7-4cec-98a1-7ab8e7a25810"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "굿굿",
+    "ts": "1756107195.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "163fa30d-fe8b-f8ea-7617-172a922d70a7"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "로컬에서 `make test` 가 느리면 `pytest -n auto --dist loadgroup` 으로 돌려보세요. CI 는 이미 그렇게 돌고 있습니다.",
+    "ts": "1757128755.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "9b13019b-ae96-532c-8418-b38da12baee1"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "Kafka 토픽 `payment.events.v2` 파티션을 12→24 로 늘릴 예정입니다. 키가 merchant_id 라 증설 직후 순서 보장이 깨지는 구간이 있어요.",
+    "ts": "1757246143.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "b054bc48-bb26-5abb-b298-6ba8c0d88086",
+    "thread_ts": "1757246143.000000",
+    "reply_count": 3,
+    "reply_users_count": 3,
+    "latest_reply": "1757256403.000000",
+    "reply_users": [
+     "U0GND0001",
+     "U0GND0003",
+     "U0GND0005"
+    ],
+    "is_locked": false,
+    "subscribed": false
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "컨슈머 그룹 settlement-consumer 는 먼저 멈추고 늘려야 하나요?",
+    "ts": "1757249323.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "26a06980-0004-92ce-81b7-135e5f0b6c4e",
+    "thread_ts": "1757246143.000000",
+    "parent_user_id": "U0GND0005"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "네, 드레인한 뒤 증설합니다. 커밋된 오프셋은 유지됩니다. 작업은 금요일 22시.",
+    "ts": "1757251663.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "4a8bc6db-af5d-ec68-1891-4a3305950842",
+    "thread_ts": "1757246143.000000",
+    "parent_user_id": "U0GND0005"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "확인했습니다",
+    "ts": "1757256403.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "a6ba608c-ee68-d973-fa9e-d06e35e6e3df",
+    "thread_ts": "1757246143.000000",
+    "parent_user_id": "U0GND0005"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "점심 뭐 드실래요?",
+    "ts": "1757924817.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "23c72260-1219-6751-5620-60ec6c41427a"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "PR 올렸습니다 리뷰 부탁드려요",
+    "ts": "1758503508.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "27bb9d8c-0d00-600d-7f19-c3c53d2606cc"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "수고하셨습니다",
+    "ts": "1758613112.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "740ced1d-abe1-d825-5e98-3370cece011d"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "다들 좋은 주말 보내세요",
+    "ts": "1760251442.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "ea7c8b49-c8fc-58c0-36cc-a70a79f2cf4d"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "사내 Python 버전을 3.12 로 통일합니다. 각 리포에 `uv python pin 3.12` 커밋해주세요.",
+    "ts": "1761483301.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "f42854ca-9c90-af06-a1c3-f4078e139a9a",
+    "reactions": [
+     {
+      "name": "white_check_mark",
+      "users": [
+       "U0GND0003",
+       "U0GND0005",
+       "U0GND0004",
+       "U0GND0001"
+      ],
+      "count": 4
+     }
+    ],
+    "thread_ts": "1761483301.000000",
+    "reply_count": 4,
+    "reply_users_count": 4,
+    "latest_reply": "1761499921.000000",
+    "reply_users": [
+     "U0GND0001",
+     "U0GND0004",
+     "U0GND0005",
+     "U0GND0006"
+    ],
+    "is_locked": false,
+    "subscribed": false
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "확인",
+    "ts": "1761487141.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "0f67f69b-5f94-3098-3837-f2cacdec56fd",
+    "thread_ts": "1761483301.000000",
+    "parent_user_id": "U0GND0006"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "넵 알겠습니다",
+    "ts": "1761492181.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "4e87003a-e41a-a109-87d0-6d97bffca55b",
+    "thread_ts": "1761483301.000000",
+    "parent_user_id": "U0GND0006"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "numpy 1.x 에 묶인 legacy-report 리포는 어떻게 하죠?",
+    "ts": "1761495181.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "cc322038-1bf0-143d-0541-d2679317a806",
+    "thread_ts": "1761483301.000000",
+    "parent_user_id": "U0GND0006"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "legacy-report 만 예외로 두고 나머지는 이번 스프린트 안에 올립니다.",
+    "ts": "1761499921.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "7ce24ec0-3f87-bbfe-fec0-89ddb5fd3a78",
+    "thread_ts": "1761483301.000000",
+    "parent_user_id": "U0GND0006"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "스탠드업 10시에 합니다",
+    "ts": "1762940966.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "509f31f7-65bc-893b-7d15-1e96a97b66da"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "고생 많으셨어요",
+    "ts": "1763631668.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "e32b8417-c34d-bd1c-4cb4-0c9ea90c4058"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "오 대박",
+    "ts": "1766458044.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "d41538e5-73e3-c086-7af9-70cfa5a4d366"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "gRPC 호출에서 `DEADLINE_EXCEEDED` 가 invoice-service → ledger-service 구간에서만 p99 2.1초로 튑니다. 다른 구간은 정상이에요.",
+    "ts": "1766500805.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "723e2de4-ee64-3add-f692-1b7b6ec85a3b",
+    "thread_ts": "1766500805.000000",
+    "reply_count": 4,
+    "reply_users_count": 4,
+    "latest_reply": "1766509025.000000",
+    "reply_users": [
+     "U0GND0001",
+     "U0GND0002",
+     "U0GND0005",
+     "U0GND0006"
+    ],
+    "is_locked": false,
+    "subscribed": false
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "ledger-service 가 HPA 로 스케일아웃될 때 새 파드 콜드스타트 때문일 가능성이 커요. readiness 전에 트래픽을 받고 있을 수도.",
+    "ts": "1766503025.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "8ee72696-d96a-74cf-d105-4ad609eb150f",
+    "thread_ts": "1766500805.000000",
+    "parent_user_id": "U0GND0005"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "readinessProbe initialDelaySeconds 를 5→20 으로 바꾸고 /warmup 엔드포인트를 추가했더니 p99 가 380ms 로 내려왔습니다.",
+    "ts": "1766504405.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "ba858629-a7db-dcd1-647d-fdb08c9aaa01",
+    "reactions": [
+     {
+      "name": "tada",
+      "users": [
+       "U0GND0005",
+       "U0GND0004"
+      ],
+      "count": 2
+     }
+    ],
+    "thread_ts": "1766500805.000000",
+    "parent_user_id": "U0GND0005"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "오 감사합니다 반영할게요",
+    "ts": "1766505425.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "2c26e850-d11b-d632-4600-d9bd80ff7840",
+    "thread_ts": "1766500805.000000",
+    "parent_user_id": "U0GND0005"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "ㅇㅋ",
+    "ts": "1766509025.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "6babf861-9371-e438-842a-af2cce6ee9a1",
+    "thread_ts": "1766500805.000000",
+    "parent_user_id": "U0GND0005"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "오 대박",
+    "ts": "1767766267.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "d39abdc6-ac3d-6121-4c92-34f09031ca03",
+    "reactions": [
+     {
+      "name": "rotating_light",
+      "users": [
+       "U0GND0003",
+       "U0GND0005"
+      ],
+      "count": 2
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "배포 끝났습니다",
+    "ts": "1769965291.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "4a1ae00b-2b1b-4540-fb01-949e53e48b79"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "Alembic 마이그레이션 `0042_add_settlement_batch_id` 가 운영 DB 에서 `lock timeout` 으로 실패했습니다. ALTER TABLE payments ADD COLUMN settlement_batch_id 와 인덱스 생성이 한 리비전에 들어 있어요.",
+    "ts": "1770184147.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "bc39c7cf-1e30-cbb2-d857-f90b3d61108f",
+    "thread_ts": "1770184147.000000",
+    "reply_count": 3,
+    "reply_users_count": 3,
+    "latest_reply": "1770187027.000000",
+    "reply_users": [
+     "U0GND0001",
+     "U0GND0002",
+     "U0GND0003"
+    ],
+    "is_locked": false,
+    "subscribed": false
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "PG 11 이상이면 상수 DEFAULT 컬럼 추가는 메타데이터만 바뀌어요. 락은 인덱스 생성 쪽입니다. CREATE INDEX CONCURRENTLY 로 분리하세요.",
+    "ts": "1770184387.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "975bb85d-c91c-5c0e-3900-f62a7cc3dd6c",
+    "thread_ts": "1770184147.000000",
+    "parent_user_id": "U0GND0003"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "alembic 에서 CONCURRENTLY 는 트랜잭션 밖에서 돌려야 해서 `with op.get_context().autocommit_block():` 안에 넣으면 됩니다.",
+    "ts": "1770186727.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "716ceb72-20a3-af50-1b07-fd1b6a2d9c53",
+    "reactions": [
+     {
+      "name": "+1",
+      "users": [
+       "U0GND0002"
+      ],
+      "count": 1
+     }
+    ],
+    "thread_ts": "1770184147.000000",
+    "parent_user_id": "U0GND0003"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "넵",
+    "ts": "1770187027.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "30924245-6870-e57a-4f75-7a88037a3844",
+    "thread_ts": "1770184147.000000",
+    "parent_user_id": "U0GND0003"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "네 알겠습니다",
+    "ts": "1774041954.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "8122c427-c1ab-c3b9-224b-88632c692cf0"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "넵넵",
+    "ts": "1776805193.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "bbca9b9a-b871-f300-5c53-374e4d1b7160",
+    "reactions": [
+     {
+      "name": "+1",
+      "users": [
+       "U0GND0004",
+       "U0GND0001"
+      ],
+      "count": 2
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "문서 링크 공유드려요",
+    "ts": "1778166204.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "fef0d6cf-2a17-a224-bbbd-365ab223e51e",
+    "reactions": [
+     {
+      "name": "rotating_light",
+      "users": [
+       "U0GND0006"
+      ],
+      "count": 1
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "넵넵",
+    "ts": "1778746208.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "568e8e64-a8b2-ff01-8eb5-e50c32cf8ac3"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "네 알겠습니다",
+    "ts": "1779244099.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "1eab36d9-60b5-c26f-d196-bcd5ae3bc10f"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "staging 배포 파이프라인이 ArgoCD 로 바뀌었습니다. 기존 Jenkins 잡 `deploy-staging` 은 다음 주에 삭제합니다.",
+    "ts": "1779910271.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "bb42a508-8665-657c-afc4-48ee1a7fb3bc",
+    "reactions": [
+     {
+      "name": "+1",
+      "users": [
+       "U0GND0004"
+      ],
+      "count": 1
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "고생 많으셨어요",
+    "ts": "1781905372.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "5838e85b-d3a0-8ccc-0f28-c0d35bca3364"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "스탠드업 10시에 합니다",
+    "ts": "1782249143.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "cdfcb731-db5e-d21d-aa80-f1cbc9b9bc67"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "확인했습니다",
+    "ts": "1782972286.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "2aab5bea-75b5-8916-c82e-cf5fc760e9e7",
+    "reactions": [
+     {
+      "name": "rotating_light",
+      "users": [
+       "U0GND0003",
+       "U0GND0002",
+       "U0GND0004"
+      ],
+      "count": 3
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "네 알겠습니다",
+    "ts": "1787607443.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "9f1cbfb0-cea5-4386-630c-0a5101972f2d"
+   }
+  ],
+  "C0GND0INC": [
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "커피 드실 분~",
+    "ts": "1737522758.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "ab785bd0-ea62-83e7-bfa9-8b28eb8be6f2"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "고생 많으셨어요",
+    "ts": "1744371583.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "4b048a9a-bf11-2c6c-577a-64d245406474",
+    "reactions": [
+     {
+      "name": "eyes",
+      "users": [
+       "U0GND0004",
+       "U0GND0005",
+       "U0GND0003"
+      ],
+      "count": 3
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "잠깐 통화 가능하세요?",
+    "ts": "1747172726.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "7a47ebcf-9f67-af2b-8cb2-6dd67b15db3b",
+    "reactions": [
+     {
+      "name": "pray",
+      "users": [
+       "U0GND0003",
+       "U0GND0002",
+       "U0GND0006"
+      ],
+      "count": 3
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "스탠드업 10시에 합니다",
+    "ts": "1748695866.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "c0ce829f-fb3c-9a49-0598-3964c57ae8f1"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "넵 확인",
+    "ts": "1750276996.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "770f0670-bb14-850f-1924-957c802d87ab"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "머지했습니다",
+    "ts": "1755947678.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "e2c6833a-f2b9-18b2-c6fc-a0d6ce51128c"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "[장애] 03:10 정산 배치 지연. `settlement_daily` 잡이 2시간째 running 상태입니다.",
+    "ts": "1761629261.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "47e4ee8c-b4f7-0649-d3fe-284a69f70dde",
+    "thread_ts": "1761629261.000000",
+    "reply_count": 3,
+    "reply_users_count": 2,
+    "latest_reply": "1761638861.000000",
+    "reply_users": [
+     "U0GND0002",
+     "U0GND0006"
+    ],
+    "is_locked": false,
+    "subscribed": false
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "PG_CONN_TIMEOUT 재발입니다. 어제 배포에서 pgbouncer 설정이 롤백됐어요.",
+    "ts": "1761632681.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "3b57999b-3341-349f-2abc-d6680fc8e9cc",
+    "thread_ts": "1761629261.000000",
+    "parent_user_id": "U0GND0006"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "Helm values 에 pool_mode 가 빠져 있었습니다. values-prod.yaml 에 pool_mode: transaction 고정했습니다.",
+    "ts": "1761635561.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "e6ff50b2-796e-982c-f4b4-c5ac30c472a1",
+    "thread_ts": "1761629261.000000",
+    "parent_user_id": "U0GND0006"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "넵 확인",
+    "ts": "1761638861.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "39d4035c-9336-6718-8b95-bf9de9ea1740",
+    "thread_ts": "1761629261.000000",
+    "parent_user_id": "U0GND0006"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "오케이",
+    "ts": "1764942258.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "0ece328e-d963-e879-c800-90e19886c1fc"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "[주의] 인증서 만료 D-7: `*.ganada-tech.example` (만료 2026-03-14). cert-manager 갱신 실패 로그 `ACME challenge failed: 403 urn:ietf:params:acme:error:unauthorized`.",
+    "ts": "1765107077.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "6892a34d-4db8-26fe-4992-448690c360dc",
+    "reactions": [
+     {
+      "name": "eyes",
+      "users": [
+       "U0GND0003"
+      ],
+      "count": 1
+     }
+    ],
+    "thread_ts": "1765107077.000000",
+    "reply_count": 3,
+    "reply_users_count": 2,
+    "latest_reply": "1765113137.000000",
+    "reply_users": [
+     "U0GND0002",
+     "U0GND0005"
+    ],
+    "is_locked": false,
+    "subscribed": false
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "Cloudflare 프록시가 HTTP-01 챌린지를 막고 있어요. ClusterIssuer 를 DNS-01 로 바꾸겠습니다.",
+    "ts": "1765108457.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "d82054e1-933f-806f-0487-5bea03beba7d",
+    "thread_ts": "1765107077.000000",
+    "parent_user_id": "U0GND0002"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "갱신 완료 확인했습니다. 새 만료일 2026-06-12.",
+    "ts": "1765108637.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "9d5dc64d-eb47-2a98-a265-f79323a9d7d0",
+    "thread_ts": "1765107077.000000",
+    "parent_user_id": "U0GND0002"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "감사합니다!",
+    "ts": "1765113137.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "51ea0d96-956a-4124-19a0-dca031398124",
+    "thread_ts": "1765107077.000000",
+    "parent_user_id": "U0GND0002"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "오늘 22:00~23:00 RDS 마이너 버전 업그레이드 (16.4 → 16.6). 읽기 전용 모드 약 5분 예상됩니다.",
+    "ts": "1768750209.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "0014e41e-ac98-03f5-84a6-54e5b2dbceda",
+    "reactions": [
+     {
+      "name": "+1",
+      "users": [
+       "U0GND0002"
+      ],
+      "count": 1
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "어제 ledger-service OOMKilled 3회. 메모리 limit 512Mi → 1Gi 로 올리고 힙 덤프 분석 중입니다.",
+    "ts": "1769872150.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "17390e4a-4f89-0cf0-5095-68426296a1c5"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "네 알겠습니다",
+    "ts": "1770810912.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "d6279725-b3db-da58-f807-647d2648de9b"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "내일 연차입니다",
+    "ts": "1772616606.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "b435b562-77df-068e-d1e0-d807fc193b76"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "감사합니다!",
+    "ts": "1773226704.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "1d872386-0912-5e1c-264a-0f10a507afd6"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "회의 5분 늦습니다 🙏",
+    "ts": "1774745760.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "08da891b-043e-ca21-d458-cc713ed8e1cf",
+    "reactions": [
+     {
+      "name": "pray",
+      "users": [
+       "U0GND0001"
+      ],
+      "count": 1
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "오케이",
+    "ts": "1775891010.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "4c6a7fa0-fd55-5a96-f1d5-454222d46eee"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "점심 뭐 드실래요?",
+    "ts": "1778882172.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "f5bad44b-8247-23a5-96fc-720561982b49"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "오늘 재택입니다",
+    "ts": "1781418974.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "f705760a-36cb-b766-a24e-13db4b959479"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "[장애] 14:02 부터 결제 콜백 실패율 38%. 에러 `ERR-4172 webhook signature mismatch (HMAC-SHA256)` 가 PG사 콜백 전부에서 발생 중입니다.",
+    "ts": "1783781637.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "2203821f-bc68-23c8-83aa-01431c5e3e6e",
+    "reactions": [
+     {
+      "name": "rotating_light",
+      "users": [
+       "U0GND0001",
+       "U0GND0005",
+       "U0GND0006",
+       "U0GND0002"
+      ],
+      "count": 4
+     }
+    ],
+    "thread_ts": "1783781637.000000",
+    "reply_count": 6,
+    "reply_users_count": 5,
+    "latest_reply": "1783795497.000000",
+    "reply_users": [
+     "U0GND0001",
+     "U0GND0002",
+     "U0GND0003",
+     "U0GND0004",
+     "U0GND0006"
+    ],
+    "is_locked": false,
+    "subscribed": false
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "PG사 쪽 시크릿 로테이션 공지가 있었는지 확인해볼게요.",
+    "ts": "1783786797.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "ac5d1062-12a4-5997-cb9a-f01f58cb72e2",
+    "thread_ts": "1783781637.000000",
+    "parent_user_id": "U0GND0002"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "원인 찾았습니다. 어제 웹훅 시크릿 로테이션 후 이전 시크릿 grace period 가 0 이었습니다. 두 시크릿을 동시에 검증하도록 핫픽스 배포합니다.",
+    "ts": "1783787217.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "972fea81-3793-e1c0-16d0-c702806050d7",
+    "reactions": [
+     {
+      "name": "pray",
+      "users": [
+       "U0GND0006",
+       "U0GND0003",
+       "U0GND0002",
+       "U0GND0001",
+       "U0GND0005"
+      ],
+      "count": 5
+     }
+    ],
+    "thread_ts": "1783781637.000000",
+    "parent_user_id": "U0GND0002"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "14:47 복구 확인, 콜백 실패율 0.2% 로 돌아왔습니다.",
+    "ts": "1783791357.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "4a00330f-80dc-62ba-0e90-fad397777e87",
+    "thread_ts": "1783781637.000000",
+    "parent_user_id": "U0GND0002",
+    "subtype": "thread_broadcast"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "포스트모템은 노션 '2025-11 결제 콜백 장애 포스트모템' 에 정리합니다.",
+    "ts": "1783791537.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "613e6a3b-7d17-8745-c20a-674459b2c863",
+    "thread_ts": "1783781637.000000",
+    "parent_user_id": "U0GND0002"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "고생하셨습니다",
+    "ts": "1783792437.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "6eb24882-6f17-b24d-bd1c-ed8e73be71bb",
+    "thread_ts": "1783781637.000000",
+    "parent_user_id": "U0GND0002"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "고생하셨어요!!",
+    "ts": "1783795497.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "2a5d4142-7e42-fc40-a084-fa0c5c3643ae",
+    "thread_ts": "1783781637.000000",
+    "parent_user_id": "U0GND0002"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "[장애] admin 대시보드 502. nginx 로그에 `upstream prematurely closed connection while reading response header from upstream`.",
+    "ts": "1784620151.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "52ba6a25-62d2-4ccc-0e56-d4d473519237",
+    "thread_ts": "1784620151.000000",
+    "reply_count": 4,
+    "reply_users_count": 3,
+    "latest_reply": "1784628371.000000",
+    "reply_users": [
+     "U0GND0001",
+     "U0GND0002",
+     "U0GND0004"
+    ],
+    "is_locked": false,
+    "subscribed": false
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "gunicorn worker timeout 이 30초라서 대용량 정산 CSV export 요청이 워커째 죽는 것 같아요.",
+    "ts": "1784622071.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "56d40680-4727-df8a-fe5a-b68ee88c342d",
+    "thread_ts": "1784620151.000000",
+    "parent_user_id": "U0GND0004"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "export 를 비동기 잡으로 돌리고 S3 presigned URL 로 내려주는 게 맞겠네요. 이슈 billing-api#5 로 올렸습니다.",
+    "ts": "1784623091.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "e9d273cd-2741-ef1d-7581-44cca563691c",
+    "thread_ts": "1784620151.000000",
+    "parent_user_id": "U0GND0004"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "임시로 timeout 을 120 으로 올렸습니다.",
+    "ts": "1784623871.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "facb9903-bb20-8490-7d52-530c28308da2",
+    "thread_ts": "1784620151.000000",
+    "parent_user_id": "U0GND0004"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "넵",
+    "ts": "1784628371.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "e6aff4cf-4124-c4fe-158d-815d98482bcd",
+    "thread_ts": "1784620151.000000",
+    "parent_user_id": "U0GND0004"
+   }
+  ],
+  "C0GND0GEN": [
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "오늘 재택입니다",
+    "ts": "1736760069.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "f704ea18-643f-1cf2-80cd-846232861199"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "머지했습니다",
+    "ts": "1737969307.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "7eeaf276-d87f-45d8-5efc-7b1434842c48"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "내일 연차입니다",
+    "ts": "1738129398.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "d7bdf63a-2f5c-05e5-dd7d-85234710a854"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "오늘 회식 장소 공지 올렸어요",
+    "ts": "1738804388.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "6cf03a26-0532-971d-8e3c-898e2f5696e4"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "회의 5분 늦습니다 🙏",
+    "ts": "1738824362.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "ca3a3460-7346-a4b8-10ee-90a2317a68ae"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "이번 주 금요일 전사 타운홀 16시입니다. 질문은 이 스레드에 남겨주세요.",
+    "ts": "1740745468.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "51d42a0a-12a0-1bb7-3d50-66706fcb6a93",
+    "thread_ts": "1740745468.000000",
+    "reply_count": 3,
+    "reply_users_count": 2,
+    "latest_reply": "1740756928.000000",
+    "reply_users": [
+     "U0GND0003",
+     "U0GND0004"
+    ],
+    "is_locked": false,
+    "subscribed": false
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "재택자는 줌 링크 어디서 보나요?",
+    "ts": "1740750868.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "b7794d56-c393-045c-3963-8fe454c727b2",
+    "thread_ts": "1740745468.000000",
+    "parent_user_id": "U0GND0003"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "캘린더 초대에 있습니다",
+    "ts": "1740751708.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "5df537cb-ee26-392d-7e56-b83595aaac6c",
+    "thread_ts": "1740745468.000000",
+    "parent_user_id": "U0GND0003"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "넵 감사합니다",
+    "ts": "1740756928.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "aad1b968-ed95-f89e-567a-06956b0d0ca6",
+    "thread_ts": "1740745468.000000",
+    "parent_user_id": "U0GND0003"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "다들 좋은 주말 보내세요",
+    "ts": "1742022718.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "777a4acc-3331-6a10-48f3-ee7b31d2c301"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "점심 뭐 드실래요?",
+    "ts": "1742200888.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "3b7f71aa-ba05-5772-08eb-595e1cc38775"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "다들 좋은 주말 보내세요",
+    "ts": "1742718513.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "d434b503-f537-fca2-e6a6-2b4219e85401"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "헉",
+    "ts": "1743442022.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "bec515c3-75ff-48c7-4d6f-615380fcbbed"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "잠깐 통화 가능하세요?",
+    "ts": "1743517295.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "53a8b0c5-5b1c-0e2b-2fa2-2fdeb6bbca39",
+    "reactions": [
+     {
+      "name": "white_check_mark",
+      "users": [
+       "U0GND0001"
+      ],
+      "count": 1
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "고생 많으셨어요",
+    "ts": "1745576077.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "f2692e47-0c4b-eda5-7ef8-587a4e57c7b0",
+    "reactions": [
+     {
+      "name": "white_check_mark",
+      "users": [
+       "U0GND0001",
+       "U0GND0004"
+      ],
+      "count": 2
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "사무실 3층 회의실 '한라' 프로젝터 수리 완료됐습니다.",
+    "ts": "1748797171.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "67b49f46-f80a-5a57-0572-9c9031542b33",
+    "reactions": [
+     {
+      "name": "+1",
+      "users": [
+       "U0GND0003"
+      ],
+      "count": 1
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "수고하셨습니다",
+    "ts": "1749974476.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "0c8b6e5f-9bbe-d4b5-27dc-7cef2b44600f",
+    "reactions": [
+     {
+      "name": "eyes",
+      "users": [
+       "U0GND0005",
+       "U0GND0006"
+      ],
+      "count": 2
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "분기 OKR 초안 공유드립니다. 결제 성공률 99.95%, 정산 마감 D+1 → 당일 이 두 개가 핵심입니다.",
+    "ts": "1751200562.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "0b6b74db-bf91-7315-dc6e-b0ef13a94c64"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "감사합니다!",
+    "ts": "1754694698.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "123a0ffb-a482-708a-6331-b33904b5a3d0"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "빌드 다시 돌렸습니다",
+    "ts": "1755801503.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "f0fce66a-096d-6684-6393-55b19aa8592a"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "회의 5분 늦습니다 🙏",
+    "ts": "1756348690.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "c52c5113-40d3-64a0-975c-f4c6b7fc3612"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "고생 많으셨어요",
+    "ts": "1756979305.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "cd42c760-98a2-be0b-74ef-1ef624593eb3"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "오늘 재택입니다",
+    "ts": "1757301733.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "4492bf93-cf61-3e35-fa69-2c6a8baa8aa6"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "넵 확인",
+    "ts": "1757454377.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "37585620-e7a5-19bd-91a5-d6abea25f0ac"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "네 알겠습니다",
+    "ts": "1757667028.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "1d6dff4a-0f4d-d519-28a7-8fc55eba45cc",
+    "reactions": [
+     {
+      "name": "rotating_light",
+      "users": [
+       "U0GND0001",
+       "U0GND0003"
+      ],
+      "count": 2
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "PR 올렸습니다 리뷰 부탁드려요",
+    "ts": "1759405633.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "a9dd6cf9-76fd-af7e-4b60-6adc4d7c4868"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "내일 연차입니다",
+    "ts": "1760176532.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "dd60c157-3bc6-e61c-3426-a95df0e08db6"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "머지했습니다",
+    "ts": "1760335722.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "b5ea0fd2-91d7-4723-6b40-1080df31860a"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "배포 끝났습니다",
+    "ts": "1761175797.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "8365869a-5b4e-3d9c-4597-4a8a36d8ee3f"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "점심 뭐 드실래요?",
+    "ts": "1761866150.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "3179b17e-d09e-e9d2-3b50-9f7a6e97465c"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "빌드 다시 돌렸습니다",
+    "ts": "1763747709.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "18d83ef4-db80-7931-1a7a-1e936787e1c3",
+    "reactions": [
+     {
+      "name": "+1",
+      "users": [
+       "U0GND0003",
+       "U0GND0006",
+       "U0GND0001"
+      ],
+      "count": 3
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "스탠드업 10시에 합니다",
+    "ts": "1765251671.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "d75b227b-1697-bfd8-a332-5b7d71d283aa"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "잠시 자리 비웁니다",
+    "ts": "1765660561.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "15f94afa-973d-f61c-33e0-6310b0d88881"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "빌드 다시 돌렸습니다",
+    "ts": "1766461848.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "86f38d9d-e8a1-71fa-7078-176dd1afbec9"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "신규 입사자 온보딩 체크리스트를 노션에 업데이트했습니다 (VPN, 1Password, GitHub 조직 초대 순서).",
+    "ts": "1767142247.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "db8ef9ce-3d06-9273-3637-f158311c39d5",
+    "reactions": [
+     {
+      "name": "+1",
+      "users": [
+       "U0GND0005",
+       "U0GND0001",
+       "U0GND0006"
+      ],
+      "count": 3
+     }
+    ],
+    "thread_ts": "1767142247.000000",
+    "reply_count": 3,
+    "reply_users_count": 3,
+    "latest_reply": "1767149207.000000",
+    "reply_users": [
+     "U0GND0001",
+     "U0GND0005",
+     "U0GND0006"
+    ],
+    "is_locked": false,
+    "subscribed": false
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "감사합니다",
+    "ts": "1767145487.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "b7a12b64-ad42-a31d-a1f1-9951dac8bfde",
+    "thread_ts": "1767142247.000000",
+    "parent_user_id": "U0GND0006"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "VPN 은 WireGuard 로 바뀐 거 맞죠?",
+    "ts": "1767145607.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "4cbfa53c-98dd-89b7-f198-7e00874c9375",
+    "thread_ts": "1767142247.000000",
+    "parent_user_id": "U0GND0006"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "네, OpenVPN 은 3월 말에 종료됩니다.",
+    "ts": "1767149207.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "f84a23b1-0b08-3387-c3c2-e4a9dd66645e",
+    "thread_ts": "1767142247.000000",
+    "parent_user_id": "U0GND0006"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "네 알겠습니다",
+    "ts": "1767283933.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "2df82c51-ef4a-8c32-e768-aa42b3a0d5c9"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "굿굿",
+    "ts": "1769277456.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "85287aad-65f7-388b-af63-d03fc3304f7a"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "사내 기술 세미나 주제 받습니다. 이번 달은 'pgvector 로 사내 검색 만들기' 후보입니다.",
+    "ts": "1770110176.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "481531e1-71b9-8df4-3ba7-d637161c3be7",
+    "reactions": [
+     {
+      "name": "+1",
+      "users": [
+       "U0GND0001"
+      ],
+      "count": 1
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "다음 달부터 코어타임이 11시~16시로 바뀝니다. 자세한 내용은 노션 인사 정책 페이지 참고해주세요.",
+    "ts": "1770358320.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "421b6a5f-5f03-2e86-133c-cf330d3dc59c"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "헉",
+    "ts": "1772939026.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "58b2edb1-a631-7d1d-969a-d8a76b4462b4",
+    "reactions": [
+     {
+      "name": "rotating_light",
+      "users": [
+       "U0GND0003"
+      ],
+      "count": 1
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "ㅋㅋㅋㅋ",
+    "ts": "1773484632.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "e53014a3-135f-c871-734d-e18155e9a7f6"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "굿굿",
+    "ts": "1773544531.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "823b4e7a-8c93-ad19-2fa7-95842b5753df"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "헉",
+    "ts": "1775851298.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "e192bcec-c25e-6085-3e3b-2b4bfc86bafb",
+    "reactions": [
+     {
+      "name": "joy",
+      "users": [
+       "U0GND0006",
+       "U0GND0004"
+      ],
+      "count": 2
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "오케이",
+    "ts": "1776538954.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "e1c02a7b-b6a9-9e62-70e2-eb81d54471c2",
+    "reactions": [
+     {
+      "name": "+1",
+      "users": [
+       "U0GND0003",
+       "U0GND0004"
+      ],
+      "count": 2
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "오케이",
+    "ts": "1779613512.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "e3056882-26c1-fa15-de95-905289450924",
+    "reactions": [
+     {
+      "name": "pray",
+      "users": [
+       "U0GND0002",
+       "U0GND0006"
+      ],
+      "count": 2
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0002",
+    "text": "고생 많으셨어요",
+    "ts": "1782508084.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "666f683b-6f20-5a8d-fd6f-3bafe32cdbbf"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "머지했습니다",
+    "ts": "1782924780.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "5199d257-6893-4ab9-c433-867dade21b40"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "고생 많으셨어요",
+    "ts": "1784415853.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "0c22123f-320e-a5a6-2468-ef0e109ef649"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0006",
+    "text": "굿굿",
+    "ts": "1787402170.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "ad74f514-59ca-37c4-903e-0432509f0acf",
+    "reactions": [
+     {
+      "name": "white_check_mark",
+      "users": [
+       "U0GND0004"
+      ],
+      "count": 1
+     }
+    ]
+   }
+  ],
+  "C0GND0RND": [
+   {
+    "type": "message",
+    "user": "U0GND0005",
+    "text": "오늘 회식 장소 공지 올렸어요",
+    "ts": "1738234240.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "147042f1-d9a6-301a-d072-0e22445bf728"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0001",
+    "text": "커피 드실 분~",
+    "ts": "1745730755.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "862667e3-438c-12d2-c3e9-b502bd2bb540",
+    "reactions": [
+     {
+      "name": "tada",
+      "users": [
+       "U0GND0005"
+      ],
+      "count": 1
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "커피 드실 분~",
+    "ts": "1762277824.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "3f6ce071-b231-2fbb-6e97-1573466ebb9c"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0003",
+    "text": "고생 많으셨어요",
+    "ts": "1768024024.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "744d0f30-b039-0ce5-288f-ec3734889573"
+   },
+   {
+    "type": "message",
+    "user": "U0GND0004",
+    "text": "수고하셨습니다",
+    "ts": "1775556697.000000",
+    "team": "T0GANADA",
+    "client_msg_id": "5c33ea4b-3c75-490c-ac7a-2d0d91abb7a7"
+   }
+  ]
+ }
+}

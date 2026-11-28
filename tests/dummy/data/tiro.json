@@ -1,0 +1,418 @@
+{
+ "_synthetic": "SYNTHETIC DUMMY DATA — 가상의 회사 '가나다테크'. 실제 사내 데이터 아님. dummy/make_data.py 로 생성",
+ "workspaces": [
+  {
+   "guid": "ws_ganada01",
+   "name": "가나다테크 Workspace",
+   "isWikiEnabled": false
+  }
+ ],
+ "notes": {
+  "ws_ganada01": [
+   {
+    "guid": "note-gnd-0001",
+    "workspaceGuid": "ws_ganada01",
+    "title": "주간 백엔드 싱크 (2025-06-02)",
+    "createdAt": "2025-05-05T10:59:52Z",
+    "updatedAt": "2025-05-05T12:37:52Z",
+    "sourceType": "live-voice",
+    "recordingStartAt": "2025-05-05T10:59:52Z",
+    "recordingEndAt": "2025-05-05T11:49:18Z",
+    "recordingDurationSeconds": 2966,
+    "transcribeLocale": "ko_KR",
+    "translateLocale": null,
+    "webUrl": "https://tiro.ooo/n/note-gnd-0001",
+    "collaborators": [
+     {
+      "guid": "u-minjun",
+      "name": "김민준",
+      "email": "minjun@ganada-tech.example",
+      "role": "OWNER"
+     },
+     {
+      "guid": "u-doyun",
+      "name": "한도윤",
+      "email": "doyun@ganada-tech.example",
+      "role": "EDITOR"
+     }
+    ],
+    "participants": []
+   },
+   {
+    "guid": "note-gnd-0002",
+    "workspaceGuid": "ws_ganada01",
+    "title": "2025-11 결제 콜백 장애 회고 미팅",
+    "createdAt": "2026-08-05T21:47:45Z",
+    "updatedAt": "2026-08-05T22:59:45Z",
+    "sourceType": "live-voice",
+    "recordingStartAt": "2026-08-05T21:47:45Z",
+    "recordingEndAt": "2026-08-05T22:12:11Z",
+    "recordingDurationSeconds": 1466,
+    "transcribeLocale": "ko_KR",
+    "translateLocale": null,
+    "webUrl": "https://tiro.ooo/n/note-gnd-0002",
+    "collaborators": [
+     {
+      "guid": "u-seoyeon",
+      "name": "이서연",
+      "email": "seoyeon@ganada-tech.example",
+      "role": "OWNER"
+     },
+     {
+      "guid": "u-doyun",
+      "name": "한도윤",
+      "email": "doyun@ganada-tech.example",
+      "role": "EDITOR"
+     }
+    ],
+    "participants": []
+   },
+   {
+    "guid": "note-gnd-0003",
+    "workspaceGuid": "ws_ganada01",
+    "title": "2026 Q1 데이터 파이프라인 회의",
+    "createdAt": "2025-11-29T13:38:20Z",
+    "updatedAt": "2025-11-29T14:53:20Z",
+    "sourceType": "live-voice",
+    "recordingStartAt": "2025-11-29T13:38:20Z",
+    "recordingEndAt": "2025-11-29T14:10:37Z",
+    "recordingDurationSeconds": 1937,
+    "transcribeLocale": "ko_KR",
+    "translateLocale": null,
+    "webUrl": "https://tiro.ooo/n/note-gnd-0003",
+    "collaborators": [
+     {
+      "guid": "u-haneul",
+      "name": "정하늘",
+      "email": "haneul@ganada-tech.example",
+      "role": "OWNER"
+     },
+     {
+      "guid": "u-doyun",
+      "name": "한도윤",
+      "email": "doyun@ganada-tech.example",
+      "role": "EDITOR"
+     }
+    ],
+    "participants": []
+   },
+   {
+    "guid": "note-gnd-0004",
+    "workspaceGuid": "ws_ganada01",
+    "title": "고객사 미팅 - 한빛커머스 정산 API 연동",
+    "createdAt": "2025-09-24T14:04:21Z",
+    "updatedAt": "2025-09-24T15:34:21Z",
+    "sourceType": "live-voice",
+    "recordingStartAt": "2025-09-24T14:04:21Z",
+    "recordingEndAt": "2025-09-24T14:32:20Z",
+    "recordingDurationSeconds": 1679,
+    "transcribeLocale": "ko_KR",
+    "translateLocale": null,
+    "webUrl": "https://tiro.ooo/n/note-gnd-0004",
+    "collaborators": [
+     {
+      "guid": "u-jihun",
+      "name": "박지훈",
+      "email": "jihun@ganada-tech.example",
+      "role": "OWNER"
+     },
+     {
+      "guid": "u-doyun",
+      "name": "한도윤",
+      "email": "doyun@ganada-tech.example",
+      "role": "EDITOR"
+     }
+    ],
+    "participants": []
+   },
+   {
+    "guid": "note-gnd-0005",
+    "workspaceGuid": "ws_ganada01",
+    "title": "디자인 시스템 킥오프",
+    "createdAt": "2025-11-17T21:19:41Z",
+    "updatedAt": "2025-11-17T23:02:41Z",
+    "sourceType": "live-voice",
+    "recordingStartAt": "2025-11-17T21:19:41Z",
+    "recordingEndAt": "2025-11-17T21:59:39Z",
+    "recordingDurationSeconds": 2398,
+    "transcribeLocale": "ko_KR",
+    "translateLocale": null,
+    "webUrl": "https://tiro.ooo/n/note-gnd-0005",
+    "collaborators": [
+     {
+      "guid": "u-yuna",
+      "name": "최유나",
+      "email": "yuna@ganada-tech.example",
+      "role": "OWNER"
+     },
+     {
+      "guid": "u-doyun",
+      "name": "한도윤",
+      "email": "doyun@ganada-tech.example",
+      "role": "EDITOR"
+     }
+    ],
+    "participants": []
+   }
+  ]
+ },
+ "paragraphs": {
+  "note-gnd-0001": [
+   {
+    "uuid": "note-gnd-0001-para-1",
+    "locked": false,
+    "transcript": {
+     "type": "text/plain",
+     "content": "이번 주는 settlement-worker 커넥션 풀 문제부터 보겠습니다. pgbouncer 를 transaction 모드로 바꾸는 PR 은 리뷰 중이고 prepare_threshold 설정이 같이 들어가야 합니다."
+    },
+    "diarizedSegments": [
+     {
+      "content": "이번 주는 settlement-worker 커넥션 풀 문제부터 보겠습니다.",
+      "speaker": {
+       "label": "SPEAKER_0",
+       "personName": "김민준"
+      }
+     },
+     {
+      "content": "pgbouncer 를 transaction 모드로 바꾸는 PR 은 리뷰 중이고 prepare_threshold 설정이 같이 들어가야 합니다.",
+      "speaker": {
+       "label": "SPEAKER_1",
+       "personName": "이서연"
+      }
+     }
+    ]
+   },
+   {
+    "uuid": "note-gnd-0001-para-2",
+    "locked": false,
+    "transcript": {
+     "type": "text/plain",
+     "content": "Alembic 0042 마이그레이션은 인덱스를 CONCURRENTLY 로 분리해서 다시 올렸습니다."
+    },
+    "diarizedSegments": [
+     {
+      "content": "Alembic 0042 마이그레이션은 인덱스를 CONCURRENTLY 로 분리해서 다시 올렸습니다.",
+      "speaker": {
+       "label": "SPEAKER_0",
+       "personName": "박지훈"
+      }
+     }
+    ]
+   },
+   {
+    "uuid": "note-gnd-0001-para-3",
+    "locked": false,
+    "transcript": {
+     "type": "text/plain",
+     "content": "기타: Python 3.12 통일 작업은 legacy-report 리포를 제외하고 이번 스프린트에 끝낸다."
+    },
+    "diarizedSegments": null
+   }
+  ],
+  "note-gnd-0002": [
+   {
+    "uuid": "note-gnd-0002-para-1",
+    "locked": false,
+    "transcript": {
+     "type": "text/plain",
+     "content": "타임라인부터 보겠습니다. 14시 2분에 알람이 울렸고 45분 만에 복구했습니다. 원인은 시크릿 로테이션 grace period 가 0 이었던 겁니다. PG사가 이전 시크릿을 하루 정도 캐시합니다. 재발 방지로 grace period 48시간 고정하고 서명 실패율 알람을 추가합시다."
+    },
+    "diarizedSegments": [
+     {
+      "content": "타임라인부터 보겠습니다. 14시 2분에 알람이 울렸고 45분 만에 복구했습니다.",
+      "speaker": {
+       "label": "SPEAKER_0",
+       "personName": "이서연"
+      }
+     },
+     {
+      "content": "원인은 시크릿 로테이션 grace period 가 0 이었던 겁니다. PG사가 이전 시크릿을 하루 정도 캐시합니다.",
+      "speaker": {
+       "label": "SPEAKER_1",
+       "personName": "김민준"
+      }
+     },
+     {
+      "content": "재발 방지로 grace period 48시간 고정하고 서명 실패율 알람을 추가합시다.",
+      "speaker": {
+       "label": "SPEAKER_2",
+       "personName": "한도윤"
+      }
+     }
+    ]
+   },
+   {
+    "uuid": "note-gnd-0002-para-2",
+    "locked": false,
+    "transcript": {
+     "type": "text/plain",
+     "content": "고객사 공지는 제가 오늘 중으로 보내겠습니다."
+    },
+    "diarizedSegments": [
+     {
+      "content": "고객사 공지는 제가 오늘 중으로 보내겠습니다.",
+      "speaker": {
+       "label": "SPEAKER_0",
+       "personName": "박지훈"
+      }
+     }
+    ]
+   },
+   {
+    "uuid": "note-gnd-0002-para-3",
+    "locked": true,
+    "transcript": {
+     "type": "text/plain",
+     "content": "■■■■ ■■■ ■■■■■■"
+    },
+    "diarizedSegments": null
+   }
+  ],
+  "note-gnd-0003": [
+   {
+    "uuid": "note-gnd-0003-para-1",
+    "locked": false,
+    "transcript": {
+     "type": "text/plain",
+     "content": "지난주 settlement-consumer 컨슈머 랙이 최대 45만 건까지 쌓였습니다. 정산 마감이 40분 밀렸어요. 컨슈머 파드는 6개인데 파티션이 12개라 파드를 더 늘려도 소용이 없습니다. 그래서 payment.events.v2 파티션을 24로 늘리고, 당장은 max.poll.records 를 500에서 200으로 낮춰서 리밸런스 타임아웃을 피하겠습니다."
+    },
+    "diarizedSegments": [
+     {
+      "content": "지난주 settlement-consumer 컨슈머 랙이 최대 45만 건까지 쌓였습니다. 정산 마감이 40분 밀렸어요.",
+      "speaker": {
+       "label": "SPEAKER_0",
+       "personName": "정하늘"
+      }
+     },
+     {
+      "content": "컨슈머 파드는 6개인데 파티션이 12개라 파드를 더 늘려도 소용이 없습니다.",
+      "speaker": {
+       "label": "SPEAKER_1",
+       "personName": "이서연"
+      }
+     },
+     {
+      "content": "그래서 payment.events.v2 파티션을 24로 늘리고, 당장은 max.poll.records 를 500에서 200으로 낮춰서 리밸런스 타임아웃을 피하겠습니다.",
+      "speaker": {
+       "label": "SPEAKER_2",
+       "personName": "정하늘"
+      }
+     }
+    ]
+   },
+   {
+    "uuid": "note-gnd-0003-para-2",
+    "locked": false,
+    "transcript": {
+     "type": "text/plain",
+     "content": "정산 당일 마감 목표에 이게 제일 큰 리스크니까 Q1 안에 끝냅시다."
+    },
+    "diarizedSegments": [
+     {
+      "content": "정산 당일 마감 목표에 이게 제일 큰 리스크니까 Q1 안에 끝냅시다.",
+      "speaker": {
+       "label": "SPEAKER_0",
+       "personName": "한도윤"
+      }
+     }
+    ]
+   },
+   {
+    "uuid": "note-gnd-0003-para-3",
+    "locked": false,
+    "transcript": {
+     "type": "text/plain",
+     "content": "결정: Kafka 파티션 증설은 금요일 22시, 컨슈머 드레인 후 진행."
+    },
+    "diarizedSegments": null
+   }
+  ],
+  "note-gnd-0004": [
+   {
+    "uuid": "note-gnd-0004-para-1",
+    "locked": false,
+    "transcript": {
+     "type": "text/plain",
+     "content": "한빛커머스는 정산 내역을 하루 한 번 CSV 로 받고 싶어 합니다. 저희는 가능하면 API 로 받고 싶은데 amount 필드가 문자열로 오는 게 문제였어요."
+    },
+    "diarizedSegments": [
+     {
+      "content": "한빛커머스는 정산 내역을 하루 한 번 CSV 로 받고 싶어 합니다.",
+      "speaker": {
+       "label": "SPEAKER_0",
+       "personName": "박지훈"
+      }
+     },
+     {
+      "content": "저희는 가능하면 API 로 받고 싶은데 amount 필드가 문자열로 오는 게 문제였어요.",
+      "speaker": {
+       "label": "SPEAKER_1",
+       "personName": null
+      }
+     }
+    ]
+   },
+   {
+    "uuid": "note-gnd-0004-para-2",
+    "locked": false,
+    "transcript": {
+     "type": "text/plain",
+     "content": "OpenAPI 스펙과 실제 응답의 amount 타입이 다른 건 billing-api#6 에서 정수로 통일합니다."
+    },
+    "diarizedSegments": [
+     {
+      "content": "OpenAPI 스펙과 실제 응답의 amount 타입이 다른 건 billing-api#6 에서 정수로 통일합니다.",
+      "speaker": {
+       "label": "SPEAKER_0",
+       "personName": "김민준"
+      }
+     }
+    ]
+   },
+   {
+    "uuid": "note-gnd-0004-para-3",
+    "locked": false,
+    "transcript": {
+     "type": "text/plain",
+     "content": "후속: 샌드박스 키 발급, 10월 둘째 주 연동 테스트."
+    },
+    "diarizedSegments": null
+   }
+  ],
+  "note-gnd-0005": [
+   {
+    "uuid": "note-gnd-0005-para-1",
+    "locked": false,
+    "transcript": {
+     "type": "text/plain",
+     "content": "어드민 화면 컴포넌트를 하나의 디자인 시스템으로 묶으려고 합니다. 정산 CSV export 버튼은 비동기로 바뀌니까 진행 상태 토스트가 필요해요."
+    },
+    "diarizedSegments": [
+     {
+      "content": "어드민 화면 컴포넌트를 하나의 디자인 시스템으로 묶으려고 합니다.",
+      "speaker": {
+       "label": "SPEAKER_0",
+       "personName": "최유나"
+      }
+     },
+     {
+      "content": "정산 CSV export 버튼은 비동기로 바뀌니까 진행 상태 토스트가 필요해요.",
+      "speaker": {
+       "label": "SPEAKER_1",
+       "personName": "박지훈"
+      }
+     }
+    ]
+   },
+   {
+    "uuid": "note-gnd-0005-para-2",
+    "locked": false,
+    "transcript": {
+     "type": "text/plain",
+     "content": "결정: 토큰은 CSS 변수로, 컴포넌트는 Storybook 에 먼저 올린다."
+    },
+    "diarizedSegments": null
+   }
+  ]
+ }
+}

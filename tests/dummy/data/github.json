@@ -1,0 +1,890 @@
+{
+ "_synthetic": "SYNTHETIC DUMMY DATA — 가상의 회사 '가나다테크'. 실제 사내 데이터 아님. dummy/make_data.py 로 생성",
+ "repo": "ganada-tech/billing-api",
+ "issues": [
+  {
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/1",
+   "id": 700001,
+   "node_id": "I_gnd1",
+   "number": 1,
+   "title": "결제 승인 API 에서 Idempotency-Key 중복 시 409 대신 500 반환",
+   "user": {
+    "login": "gnd-minjun",
+    "id": 9000,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-minjun",
+    "html_url": "https://github.com/gnd-minjun"
+   },
+   "labels": [
+    {
+     "id": 800,
+     "name": "bug",
+     "color": "ededed",
+     "default": false
+    },
+    {
+     "id": 801,
+     "name": "payments",
+     "color": "ededed",
+     "default": false
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": null,
+   "assignees": [],
+   "milestone": null,
+   "comments": 2,
+   "created_at": "2025-02-22T00:00:00Z",
+   "updated_at": "2025-02-24T20:05:00Z",
+   "closed_at": "2025-02-24T20:05:00Z",
+   "author_association": "MEMBER",
+   "body": "같은 Idempotency-Key 로 POST /v1/payments/approve 를 두 번 보내면 두 번째 요청이 `IntegrityError: duplicate key value violates unique constraint \"payments_idempotency_key_key\"` 로 500 이 납니다. 명세상 409 Conflict 여야 합니다.",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/1",
+   "reactions": {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/1/reactions",
+    "total_count": 2,
+    "+1": 2,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+   }
+  },
+  {
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/2",
+   "id": 700002,
+   "node_id": "I_gnd2",
+   "number": 2,
+   "title": "fix: Idempotency-Key 충돌 시 409 Conflict 반환",
+   "user": {
+    "login": "gnd-minjun",
+    "id": 9000,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-minjun",
+    "html_url": "https://github.com/gnd-minjun"
+   },
+   "labels": [
+    {
+     "id": 800,
+     "name": "bug",
+     "color": "ededed",
+     "default": false
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": null,
+   "assignees": [],
+   "milestone": null,
+   "comments": 1,
+   "created_at": "2025-04-06T00:00:00Z",
+   "updated_at": "2025-04-08T08:05:00Z",
+   "closed_at": "2025-04-08T08:05:00Z",
+   "author_association": "MEMBER",
+   "body": "#1 수정. IntegrityError 중 idempotency 제약만 409 로 바꾸고 기존 응답 본문을 그대로 돌려준다.",
+   "html_url": "https://github.com/ganada-tech/billing-api/pull/2",
+   "reactions": {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/2/reactions",
+    "total_count": 0,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+   },
+   "pull_request": {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/pulls/2",
+    "html_url": "https://github.com/ganada-tech/billing-api/pull/2",
+    "diff_url": "https://github.com/ganada-tech/billing-api/pull/2.diff",
+    "patch_url": "https://github.com/ganada-tech/billing-api/pull/2.patch",
+    "merged_at": "2025-04-08T08:05:00Z"
+   }
+  },
+  {
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/3",
+   "id": 700003,
+   "node_id": "I_gnd3",
+   "number": 3,
+   "title": "ERR-4172 webhook signature mismatch — 시크릿 로테이션 grace period 0",
+   "user": {
+    "login": "gnd-seoyeon",
+    "id": 9001,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-seoyeon",
+    "html_url": "https://github.com/gnd-seoyeon"
+   },
+   "labels": [
+    {
+     "id": 800,
+     "name": "incident",
+     "color": "ededed",
+     "default": false
+    },
+    {
+     "id": 801,
+     "name": "webhook",
+     "color": "ededed",
+     "default": false
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": null,
+   "assignees": [],
+   "milestone": null,
+   "comments": 2,
+   "created_at": "2025-05-31T00:00:00Z",
+   "updated_at": "2025-06-02T17:05:00Z",
+   "closed_at": "2025-06-02T17:05:00Z",
+   "author_association": "MEMBER",
+   "body": "2025-11-18 장애. 웹훅 시크릿 로테이션 직후 PG사 콜백 서명 검증이 전부 실패했다. 이전 시크릿을 즉시 폐기한 것이 원인.",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/3",
+   "reactions": {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/3/reactions",
+    "total_count": 5,
+    "+1": 5,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+   }
+  },
+  {
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/4",
+   "id": 700004,
+   "node_id": "I_gnd4",
+   "number": 4,
+   "title": "feat: 웹훅 서명 검증 시 이전 시크릿 48시간 병행 허용",
+   "user": {
+    "login": "gnd-minjun",
+    "id": 9000,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-minjun",
+    "html_url": "https://github.com/gnd-minjun"
+   },
+   "labels": [
+    {
+     "id": 800,
+     "name": "webhook",
+     "color": "ededed",
+     "default": false
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": null,
+   "assignees": [],
+   "milestone": null,
+   "comments": 1,
+   "created_at": "2025-07-13T00:00:00Z",
+   "updated_at": "2025-07-15T04:05:00Z",
+   "closed_at": "2025-07-15T04:05:00Z",
+   "author_association": "MEMBER",
+   "body": "WEBHOOK_SECRET_PREVIOUS 환경변수와 만료 시각을 두고, 만료 전까지는 두 시크릿 중 하나라도 맞으면 통과시킨다. hmac.compare_digest 사용.",
+   "html_url": "https://github.com/ganada-tech/billing-api/pull/4",
+   "reactions": {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/4/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+   },
+   "pull_request": {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/pulls/4",
+    "html_url": "https://github.com/ganada-tech/billing-api/pull/4",
+    "diff_url": "https://github.com/ganada-tech/billing-api/pull/4.diff",
+    "patch_url": "https://github.com/ganada-tech/billing-api/pull/4.patch",
+    "merged_at": "2025-07-15T04:05:00Z"
+   }
+  },
+  {
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/5",
+   "id": 700005,
+   "node_id": "I_gnd5",
+   "number": 5,
+   "title": "정산 CSV export 타임아웃으로 admin 502",
+   "user": {
+    "login": "gnd-seoyeon",
+    "id": 9001,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-seoyeon",
+    "html_url": "https://github.com/gnd-seoyeon"
+   },
+   "labels": [
+    {
+     "id": 800,
+     "name": "admin",
+     "color": "ededed",
+     "default": false
+    }
+   ],
+   "state": "open",
+   "locked": false,
+   "assignee": null,
+   "assignees": [],
+   "milestone": null,
+   "comments": 1,
+   "created_at": "2025-08-23T00:00:00Z",
+   "updated_at": "2025-08-23T18:05:00Z",
+   "closed_at": null,
+   "author_association": "MEMBER",
+   "body": "대용량 정산 CSV export 가 gunicorn worker timeout(30s) 을 넘겨 nginx 가 `upstream prematurely closed connection` 로 502 를 준다. 비동기 잡 + S3 presigned URL 로 바꾸자.",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/5",
+   "reactions": {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/5/reactions",
+    "total_count": 0,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+   }
+  },
+  {
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/6",
+   "id": 700006,
+   "node_id": "I_gnd6",
+   "number": 6,
+   "title": "OpenAPI 스펙과 실제 응답의 amount 타입 불일치 (string vs integer)",
+   "user": {
+    "login": "gnd-jihun",
+    "id": 9002,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-jihun",
+    "html_url": "https://github.com/gnd-jihun"
+   },
+   "labels": [
+    {
+     "id": 800,
+     "name": "api",
+     "color": "ededed",
+     "default": false
+    }
+   ],
+   "state": "open",
+   "locked": false,
+   "assignee": null,
+   "assignees": [],
+   "milestone": null,
+   "comments": 1,
+   "created_at": "2025-10-12T00:00:00Z",
+   "updated_at": "2025-10-12T07:05:00Z",
+   "closed_at": null,
+   "author_association": "MEMBER",
+   "body": "openapi.yaml 은 amount 를 integer 로 정의하는데 /v1/settlements 응답은 문자열 \"15000\" 을 준다. 한빛커머스 연동에서 발견.",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/6",
+   "reactions": {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/6/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+   }
+  },
+  {
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/7",
+   "id": 700007,
+   "node_id": "I_gnd7",
+   "number": 7,
+   "title": "chore: settlement-worker pgbouncer transaction 모드 대응 (prepare_threshold=None)",
+   "user": {
+    "login": "gnd-seoyeon",
+    "id": 9001,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-seoyeon",
+    "html_url": "https://github.com/gnd-seoyeon"
+   },
+   "labels": [
+    {
+     "id": 800,
+     "name": "infra",
+     "color": "ededed",
+     "default": false
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": null,
+   "assignees": [],
+   "milestone": null,
+   "comments": 1,
+   "created_at": "2025-12-05T00:00:00Z",
+   "updated_at": "2025-12-07T10:05:00Z",
+   "closed_at": "2025-12-07T10:05:00Z",
+   "author_association": "MEMBER",
+   "body": "PG_CONN_TIMEOUT 대응. pgbouncer pool_mode=transaction 으로 바꾸면서 psycopg3 prepared statement 를 끈다. values-prod.yaml 에 pool_mode 고정.",
+   "html_url": "https://github.com/ganada-tech/billing-api/pull/7",
+   "reactions": {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/7/reactions",
+    "total_count": 2,
+    "+1": 2,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+   },
+   "pull_request": {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/pulls/7",
+    "html_url": "https://github.com/ganada-tech/billing-api/pull/7",
+    "diff_url": "https://github.com/ganada-tech/billing-api/pull/7.diff",
+    "patch_url": "https://github.com/ganada-tech/billing-api/pull/7.patch",
+    "merged_at": "2025-12-07T10:05:00Z"
+   }
+  },
+  {
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/8",
+   "id": 700008,
+   "node_id": "I_gnd8",
+   "number": 8,
+   "title": "환불 부분취소 시 수수료 계산 반올림 오차 1원",
+   "user": {
+    "login": "gnd-jihun",
+    "id": 9002,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-jihun",
+    "html_url": "https://github.com/gnd-jihun"
+   },
+   "labels": [
+    {
+     "id": 800,
+     "name": "bug",
+     "color": "ededed",
+     "default": false
+    },
+    {
+     "id": 801,
+     "name": "settlement",
+     "color": "ededed",
+     "default": false
+    }
+   ],
+   "state": "open",
+   "locked": false,
+   "assignee": null,
+   "assignees": [],
+   "milestone": null,
+   "comments": 1,
+   "created_at": "2026-01-12T00:00:00Z",
+   "updated_at": "2026-01-12T08:05:00Z",
+   "closed_at": null,
+   "author_association": "MEMBER",
+   "body": "부분취소를 여러 번 하면 수수료 합계가 원 결제 수수료와 1원 차이 난다. 취소마다 ROUND_HALF_UP 하는 것이 원인으로 보임.",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/8",
+   "reactions": {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/8/reactions",
+    "total_count": 0,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+   }
+  },
+  {
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/9",
+   "id": 700009,
+   "node_id": "I_gnd9",
+   "number": 9,
+   "title": "docs: README 로컬 개발 환경 설정 갱신",
+   "user": {
+    "login": "gnd-yuna",
+    "id": 9004,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-yuna",
+    "html_url": "https://github.com/gnd-yuna"
+   },
+   "labels": [
+    {
+     "id": 800,
+     "name": "docs",
+     "color": "ededed",
+     "default": false
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": null,
+   "assignees": [],
+   "milestone": null,
+   "comments": 0,
+   "created_at": "2026-02-27T00:00:00Z",
+   "updated_at": "2026-02-27T00:05:00Z",
+   "closed_at": "2026-02-27T00:05:00Z",
+   "author_association": "MEMBER",
+   "body": "uv python pin 3.12, make dev-up, WireGuard VPN 안내로 README 를 고친다.",
+   "html_url": "https://github.com/ganada-tech/billing-api/pull/9",
+   "reactions": {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/9/reactions",
+    "total_count": 0,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+   },
+   "pull_request": {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/pulls/9",
+    "html_url": "https://github.com/ganada-tech/billing-api/pull/9",
+    "diff_url": "https://github.com/ganada-tech/billing-api/pull/9.diff",
+    "patch_url": "https://github.com/ganada-tech/billing-api/pull/9.patch",
+    "merged_at": "2026-02-27T00:05:00Z"
+   }
+  },
+  {
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/10",
+   "id": 700010,
+   "node_id": "I_gnd10",
+   "number": 10,
+   "title": "Python 3.12 업그레이드 체크리스트",
+   "user": {
+    "login": "gnd-haneul",
+    "id": 9003,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-haneul",
+    "html_url": "https://github.com/gnd-haneul"
+   },
+   "labels": [
+    {
+     "id": 800,
+     "name": "infra",
+     "color": "ededed",
+     "default": false
+    }
+   ],
+   "state": "open",
+   "locked": false,
+   "assignee": null,
+   "assignees": [],
+   "milestone": null,
+   "comments": 1,
+   "created_at": "2026-04-16T00:00:00Z",
+   "updated_at": "2026-04-17T04:05:00Z",
+   "closed_at": null,
+   "author_association": "MEMBER",
+   "body": "- [x] uv python pin 3.12\n- [x] CI 이미지 교체\n- [ ] legacy-report 는 numpy 1.x 때문에 보류",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/10",
+   "reactions": {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/10/reactions",
+    "total_count": 0,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+   }
+  }
+ ],
+ "comments": [
+  {
+   "id": 50001,
+   "node_id": "IC_50001",
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/comments/50001",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/1#issuecomment-50001",
+   "issue_url": "https://api.github.com/repos/ganada-tech/billing-api/issues/1",
+   "user": {
+    "login": "gnd-seoyeon",
+    "id": 9001,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-seoyeon",
+    "html_url": "https://github.com/gnd-seoyeon"
+   },
+   "created_at": "2025-02-23T12:00:00Z",
+   "updated_at": "2025-02-23T12:00:00Z",
+   "author_association": "MEMBER",
+   "body": "재현했습니다. 유니크 제약 위반을 서비스 계층에서 잡지 않고 있어요.",
+   "reactions": {
+    "total_count": 0
+   }
+  },
+  {
+   "id": 50002,
+   "node_id": "IC_50002",
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/comments/50002",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/1#issuecomment-50002",
+   "issue_url": "https://api.github.com/repos/ganada-tech/billing-api/issues/1",
+   "user": {
+    "login": "gnd-minjun",
+    "id": 9000,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-minjun",
+    "html_url": "https://github.com/gnd-minjun"
+   },
+   "created_at": "2025-02-24T20:00:00Z",
+   "updated_at": "2025-02-24T20:00:00Z",
+   "author_association": "MEMBER",
+   "body": "#2 에서 수정합니다.",
+   "reactions": {
+    "total_count": 0
+   }
+  },
+  {
+   "id": 50003,
+   "node_id": "IC_50003",
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/comments/50003",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/2#issuecomment-50003",
+   "issue_url": "https://api.github.com/repos/ganada-tech/billing-api/issues/2",
+   "user": {
+    "login": "gnd-seoyeon",
+    "id": 9001,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-seoyeon",
+    "html_url": "https://github.com/gnd-seoyeon"
+   },
+   "created_at": "2025-04-06T12:00:00Z",
+   "updated_at": "2025-04-06T12:00:00Z",
+   "author_association": "MEMBER",
+   "body": "LGTM",
+   "reactions": {
+    "total_count": 0
+   }
+  },
+  {
+   "id": 50005,
+   "node_id": "IC_50005",
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/comments/50005",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/3#issuecomment-50005",
+   "issue_url": "https://api.github.com/repos/ganada-tech/billing-api/issues/3",
+   "user": {
+    "login": "gnd-minjun",
+    "id": 9000,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-minjun",
+    "html_url": "https://github.com/gnd-minjun"
+   },
+   "created_at": "2025-06-01T03:00:00Z",
+   "updated_at": "2025-06-01T03:00:00Z",
+   "author_association": "MEMBER",
+   "body": "이전·신규 시크릿을 동시에 검증하도록 #4 올렸습니다.",
+   "reactions": {
+    "total_count": 0
+   }
+  },
+  {
+   "id": 50006,
+   "node_id": "IC_50006",
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/comments/50006",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/3#issuecomment-50006",
+   "issue_url": "https://api.github.com/repos/ganada-tech/billing-api/issues/3",
+   "user": {
+    "login": "gnd-jihun",
+    "id": 9002,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-jihun",
+    "html_url": "https://github.com/gnd-jihun"
+   },
+   "created_at": "2025-06-02T17:00:00Z",
+   "updated_at": "2025-06-02T17:00:00Z",
+   "author_association": "MEMBER",
+   "body": "포스트모템 노션 링크 첨부합니다.",
+   "reactions": {
+    "total_count": 0
+   }
+  },
+  {
+   "id": 50007,
+   "node_id": "IC_50007",
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/comments/50007",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/4#issuecomment-50007",
+   "issue_url": "https://api.github.com/repos/ganada-tech/billing-api/issues/4",
+   "user": {
+    "login": "gnd-seoyeon",
+    "id": 9001,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-seoyeon",
+    "html_url": "https://github.com/gnd-seoyeon"
+   },
+   "created_at": "2025-07-14T20:00:00Z",
+   "updated_at": "2025-07-14T20:00:00Z",
+   "author_association": "MEMBER",
+   "body": "만료 시각 지나면 이전 시크릿 검증은 로그만 남기게 해주세요.",
+   "reactions": {
+    "total_count": 0
+   }
+  },
+  {
+   "id": 50009,
+   "node_id": "IC_50009",
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/comments/50009",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/5#issuecomment-50009",
+   "issue_url": "https://api.github.com/repos/ganada-tech/billing-api/issues/5",
+   "user": {
+    "login": "gnd-yuna",
+    "id": 9004,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-yuna",
+    "html_url": "https://github.com/gnd-yuna"
+   },
+   "created_at": "2025-08-23T18:00:00Z",
+   "updated_at": "2025-08-23T18:00:00Z",
+   "author_association": "MEMBER",
+   "body": "프론트에서 진행 상태 토스트 붙이겠습니다.",
+   "reactions": {
+    "total_count": 0
+   }
+  },
+  {
+   "id": 50010,
+   "node_id": "IC_50010",
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/comments/50010",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/6#issuecomment-50010",
+   "issue_url": "https://api.github.com/repos/ganada-tech/billing-api/issues/6",
+   "user": {
+    "login": "gnd-minjun",
+    "id": 9000,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-minjun",
+    "html_url": "https://github.com/gnd-minjun"
+   },
+   "created_at": "2025-10-12T07:00:00Z",
+   "updated_at": "2025-10-12T07:00:00Z",
+   "author_association": "MEMBER",
+   "body": "Decimal 직렬화 기본값 때문입니다. 원 단위 정수로 통일할게요.",
+   "reactions": {
+    "total_count": 0
+   }
+  },
+  {
+   "id": 50011,
+   "node_id": "IC_50011",
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/comments/50011",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/7#issuecomment-50011",
+   "issue_url": "https://api.github.com/repos/ganada-tech/billing-api/issues/7",
+   "user": {
+    "login": "gnd-minjun",
+    "id": 9000,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-minjun",
+    "html_url": "https://github.com/gnd-minjun"
+   },
+   "created_at": "2025-12-06T09:00:00Z",
+   "updated_at": "2025-12-06T09:00:00Z",
+   "author_association": "MEMBER",
+   "body": "배치 시간대 커넥션 수 32 → 9 로 줄었습니다.",
+   "reactions": {
+    "total_count": 0
+   }
+  },
+  {
+   "id": 50013,
+   "node_id": "IC_50013",
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/comments/50013",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/8#issuecomment-50013",
+   "issue_url": "https://api.github.com/repos/ganada-tech/billing-api/issues/8",
+   "user": {
+    "login": "gnd-haneul",
+    "id": 9003,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-haneul",
+    "html_url": "https://github.com/gnd-haneul"
+   },
+   "created_at": "2026-01-12T08:00:00Z",
+   "updated_at": "2026-01-12T08:00:00Z",
+   "author_association": "MEMBER",
+   "body": "마지막 취소에서 잔액으로 맞추는 방식(잔차 보정)을 제안합니다.",
+   "reactions": {
+    "total_count": 0
+   }
+  },
+  {
+   "id": 50014,
+   "node_id": "IC_50014",
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/comments/50014",
+   "html_url": "https://github.com/ganada-tech/billing-api/issues/10#issuecomment-50014",
+   "issue_url": "https://api.github.com/repos/ganada-tech/billing-api/issues/10",
+   "user": {
+    "login": "gnd-minjun",
+    "id": 9000,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-minjun",
+    "html_url": "https://github.com/gnd-minjun"
+   },
+   "created_at": "2026-04-17T04:00:00Z",
+   "updated_at": "2026-04-17T04:00:00Z",
+   "author_association": "MEMBER",
+   "body": "billing-api 는 완료했습니다.",
+   "reactions": {
+    "total_count": 0
+   }
+  }
+ ],
+ "review_comments": [
+  {
+   "id": 50004,
+   "node_id": "PRRC_50004",
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/pulls/comments/50004",
+   "pull_request_review_id": 50005,
+   "diff_hunk": "@@ -1,3 +1,4 @@",
+   "path": "app/payments/service.py",
+   "position": 3,
+   "commit_id": "0000000000000000000000000000000000000000",
+   "user": {
+    "login": "gnd-seoyeon",
+    "id": 9001,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-seoyeon",
+    "html_url": "https://github.com/gnd-seoyeon"
+   },
+   "body": "제약 이름 문자열 비교 대신 e.diag.constraint_name 을 쓰면 더 안전합니다.",
+   "created_at": "2025-04-08T08:00:00Z",
+   "updated_at": "2025-04-08T08:00:00Z",
+   "html_url": "https://github.com/ganada-tech/billing-api/pull/2#discussion_r50004",
+   "pull_request_url": "https://api.github.com/repos/ganada-tech/billing-api/pulls/2",
+   "author_association": "MEMBER"
+  },
+  {
+   "id": 50008,
+   "node_id": "PRRC_50008",
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/pulls/comments/50008",
+   "pull_request_review_id": 50009,
+   "diff_hunk": "@@ -1,3 +1,4 @@",
+   "path": "app/webhooks/verify.py",
+   "position": 3,
+   "commit_id": "0000000000000000000000000000000000000000",
+   "user": {
+    "login": "gnd-seoyeon",
+    "id": 9001,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-seoyeon",
+    "html_url": "https://github.com/gnd-seoyeon"
+   },
+   "body": "== 비교가 남아 있습니다. compare_digest 로 바꿔주세요.",
+   "created_at": "2025-07-15T04:00:00Z",
+   "updated_at": "2025-07-15T04:00:00Z",
+   "html_url": "https://github.com/ganada-tech/billing-api/pull/4#discussion_r50008",
+   "pull_request_url": "https://api.github.com/repos/ganada-tech/billing-api/pulls/4",
+   "author_association": "MEMBER"
+  },
+  {
+   "id": 50012,
+   "node_id": "PRRC_50012",
+   "url": "https://api.github.com/repos/ganada-tech/billing-api/pulls/comments/50012",
+   "pull_request_review_id": 50013,
+   "diff_hunk": "@@ -1,3 +1,4 @@",
+   "path": "deploy/values-prod.yaml",
+   "position": 3,
+   "commit_id": "0000000000000000000000000000000000000000",
+   "user": {
+    "login": "gnd-minjun",
+    "id": 9000,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-minjun",
+    "html_url": "https://github.com/gnd-minjun"
+   },
+   "body": "default_pool_size 40 도 같이 넣어주세요.",
+   "created_at": "2025-12-07T10:00:00Z",
+   "updated_at": "2025-12-07T10:00:00Z",
+   "html_url": "https://github.com/ganada-tech/billing-api/pull/7#discussion_r50012",
+   "pull_request_url": "https://api.github.com/repos/ganada-tech/billing-api/pulls/7",
+   "author_association": "MEMBER"
+  }
+ ],
+ "readme": {
+  "type": "file",
+  "encoding": "base64",
+  "size": 673,
+  "name": "README.md",
+  "path": "README.md",
+  "content": "IyBiaWxsaW5nLWFwaQoK6rCA64KY64uk7YWM7YGsIOqysOygnCDsirnsnbjC\nt+ygleyCsCBBUEkuIChTWU5USEVUSUMgRFVNTVkg4oCUIOqwgOyDgeydmCDt\nmozsgqwsIOyLpOygnCDsoIDsnqXshowg7JWE64uYKQoKIyMg66Gc7LusIOqw\nnOuwnAoKYGBgYmFzaAp1diBweXRob24gcGluIDMuMTIKbWFrZSBkZXYtdXAg\nICAgICAgICMgcG9zdGdyZXMgKyBwZ2JvdW5jZXIodHJhbnNhY3Rpb24g66qo\n65OcKSArIHJlZGlzCm1ha2UgdGVzdCAgICAgICAgICAjIHB5dGVzdCAtbiBh\ndXRvIC0tZGlzdCBsb2FkZ3JvdXAKYGBgCgojIyDtmZjqsr3rs4DsiJgKCnwg\n7J2066aEIHwg7ISk66qFIHwKfCAtLS0gfCAtLS0gfAp8IFdFQkhPT0tfU0VD\nUkVUIHwg7Ju57ZuFIOyEnOuqhSDsi5ztgazrpr8gKEhNQUMtU0hBMjU2KSB8\nCnwgV0VCSE9PS19TRUNSRVRfUFJFVklPVVMgfCDroZzthYzsnbTshZgg7KeB\n7ZuEIDQ47Iuc6rCEIOuzke2WiSDqsoDspp3smqkg7J207KCEIOyLnO2BrOum\nvyB8CnwgREFUQUJBU0VfVVJMIHwgcHJlcGFyZV90aHJlc2hvbGQ9Tm9uZSDt\nj6ztlaggKHBnYm91bmNlciB0cmFuc2FjdGlvbiDrqqjrk5wpIHwKCiMjIOyX\nkOufrCDsvZTrk5wKCi0gRVJSLTQxNzI6IHdlYmhvb2sgc2lnbmF0dXJlIG1p\nc21hdGNoCi0gRVJSLTUwMzE6IGxlZGdlciBiYWxhbmNlIG5lZ2F0aXZlCg==\n",
+  "sha": "3d21ec53a331a6f037a91c368710b99387d012c1",
+  "url": "https://api.github.com/repos/ganada-tech/billing-api/contents/README.md?ref=main",
+  "git_url": "https://api.github.com/repos/ganada-tech/billing-api/git/blobs/3d21ec53a331a6f037a91c368710b99387d012c1",
+  "html_url": "https://github.com/ganada-tech/billing-api/blob/main/README.md",
+  "download_url": "https://raw.githubusercontent.com/ganada-tech/billing-api/main/README.md"
+ },
+ "commits": [
+  {
+   "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345678",
+   "commit": {
+    "author": {
+     "name": "최유나",
+     "email": "yuna@ganada-tech.example",
+     "date": "2026-02-18T00:00:00Z"
+    },
+    "committer": {
+     "name": "최유나",
+     "email": "yuna@ganada-tech.example",
+     "date": "2026-02-18T00:00:00Z"
+    },
+    "message": "docs: README 로컬 개발 환경 설정 갱신 (#9)"
+   },
+   "author": {
+    "login": "gnd-yuna",
+    "id": 9004,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-yuna",
+    "html_url": "https://github.com/gnd-yuna"
+   },
+   "committer": {
+    "login": "gnd-yuna",
+    "id": 9004,
+    "type": "User",
+    "site_admin": false,
+    "url": "https://api.github.com/users/gnd-yuna",
+    "html_url": "https://github.com/gnd-yuna"
+   },
+   "files_touched": [
+    "README.md"
+   ]
+  }
+ ]
+}

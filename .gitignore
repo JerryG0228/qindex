@@ -1,0 +1,20 @@
+# 허용 목록: 앱 코드만 올린다. 회사 원본(snapshot/)·평가 결과(eval/)·작업 스냅샷(arena/)·설정·키는 절대 올리지 않는다
+/*
+!/.gitignore
+!/README.md
+!/pyproject.toml
+!/uv.lock
+!/docker-compose.yml
+!/schema.sql
+!/serve.sh
+!/*.py
+!/connectors/
+!/tests/
+!/web/
+!/docs/
+__pycache__/
+*.pyc
+.DS_Store
+web/node_modules/
+web/dist/
+.env*

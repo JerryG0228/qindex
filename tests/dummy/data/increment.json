@@ -1,0 +1,710 @@
+{
+ "_synthetic": "SYNTHETIC DUMMY DATA — 가상의 회사 '가나다테크'. 실제 사내 데이터 아님. dummy/make_data.py 로 생성",
+ "slack": {
+  "messages": {
+   "C0GND0DEV": [
+    {
+     "type": "message",
+     "user": "U0GND0005",
+     "text": "새벽 04:12, 04:40 에 `ERR-5031 ledger balance negative` 경보가 두 번 울렸습니다. merchant 88213 의 부분환불 두 건이 동시에 처리되면서 잔액 검증이 경쟁 상태에 빠진 것으로 보입니다.",
+     "ts": "1789952400.000000",
+     "team": "T0GANADA",
+     "client_msg_id": "03d26f1a-e2cd-2f3f-f2b3-b5da8edefaa9",
+     "reactions": [
+      {
+       "name": "eyes",
+       "users": [
+        "U0GND0005",
+        "U0GND0002"
+       ],
+       "count": 2
+      }
+     ],
+     "thread_ts": "1789952400.000000",
+     "reply_count": 2,
+     "reply_users_count": 2,
+     "latest_reply": "1789959420.000000",
+     "reply_users": [
+      "U0GND0001",
+      "U0GND0005"
+     ],
+     "is_locked": false,
+     "subscribed": false
+    },
+    {
+     "type": "message",
+     "user": "U0GND0001",
+     "text": "SELECT ... FOR UPDATE 가 환불 경로에만 빠져 있네요. 핫픽스 올리겠습니다.",
+     "ts": "1789954740.000000",
+     "team": "T0GANADA",
+     "client_msg_id": "4e24b953-fc48-8483-9181-96ec08944b2b",
+     "thread_ts": "1789952400.000000",
+     "parent_user_id": "U0GND0005"
+    },
+    {
+     "type": "message",
+     "user": "U0GND0005",
+     "text": "넵 감사합니다",
+     "ts": "1789959420.000000",
+     "team": "T0GANADA",
+     "client_msg_id": "37182723-7008-2463-5f45-15d707ac7094",
+     "thread_ts": "1789952400.000000",
+     "parent_user_id": "U0GND0005"
+    }
+   ],
+   "C0GND0INC": [
+    {
+     "type": "message",
+     "user": "U0GND0002",
+     "text": "[공지] 09-22 DB failover 훈련 결과: RTO 48초, 데이터 유실 없음. 상세는 노션 '2026-09 인프라 비용 리뷰' 참고.",
+     "ts": "1789970400.000000",
+     "team": "T0GANADA",
+     "client_msg_id": "4ee4b256-498b-8b10-f4bf-5c2c7bf6a4f2"
+    }
+   ],
+   "C0GND0GEN": [
+    {
+     "type": "message",
+     "user": "U0GND0004",
+     "text": "넵 감사합니다",
+     "ts": "1789977600.000000",
+     "team": "T0GANADA",
+     "client_msg_id": "69bda656-26c8-db60-264b-c4fa1e0ad2a2"
+    }
+   ]
+  },
+  "late_replies": {
+   "C0GND0DEV": [
+    {
+     "type": "message",
+     "user": "U0GND0003",
+     "text": "늦었지만 추가: 정산 키 TTL 300초는 D+1 마감 배치 동안만 60초로 줄입니다.",
+     "ts": "1789963200.000000",
+     "team": "T0GANADA",
+     "client_msg_id": "73af74d6-5b05-97a4-07ee-5e5382eb039b",
+     "thread_ts": "1753820329.000000",
+     "parent_user_id": "U0GND0004"
+    }
+   ]
+  }
+ },
+ "notion": {
+  "pages": [
+   {
+    "object": "page",
+    "id": "62883d6f-745c-52e7-b611-9af917dc8c98",
+    "created_time": "2026-09-21T01:00:00.000Z",
+    "last_edited_time": "2026-09-21T03:00:00.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "cover": null,
+    "icon": null,
+    "parent": {
+     "type": "page_id",
+     "page_id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+     "title": {
+      "id": "title",
+      "type": "title",
+      "title": [
+       {
+        "type": "text",
+        "text": {
+         "content": "2026-09 인프라 비용 리뷰",
+         "link": null
+        },
+        "plain_text": "2026-09 인프라 비용 리뷰",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ]
+     }
+    },
+    "url": "https://www.notion.so/ganada-tech/2026-09-인프라-비용-리뷰-62883d6f745c52e7b6119af917dc8c98",
+    "public_url": null
+   },
+   {
+    "object": "page",
+    "id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288",
+    "created_time": "2026-07-23T07:13:45.000Z",
+    "last_edited_time": "2026-09-21T05:00:00.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "cover": null,
+    "icon": null,
+    "parent": {
+     "type": "page_id",
+     "page_id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc"
+    },
+    "in_trash": false,
+    "is_archived": false,
+    "is_locked": false,
+    "properties": {
+     "title": {
+      "id": "title",
+      "type": "title",
+      "title": [
+       {
+        "type": "text",
+        "text": {
+         "content": "배포 런북 (Deploy Runbook)",
+         "link": null
+        },
+        "plain_text": "배포 런북 (Deploy Runbook)",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ]
+     }
+    },
+    "url": "https://www.notion.so/ganada-tech/배포-런북-(Deploy-Runbook)-0faa6a996b415b72962bc3d93f4b9288",
+    "public_url": null
+   }
+  ],
+  "blocks": {
+   "62883d6f-745c-52e7-b611-9af917dc8c98": [
+    {
+     "object": "block",
+     "id": "c3d50e6e-3345-5144-be6c-ced3918a8c94",
+     "parent": {
+      "type": "page_id",
+      "page_id": "62883d6f-745c-52e7-b611-9af917dc8c98"
+     },
+     "created_time": "2026-09-21T01:00:00.000Z",
+     "last_edited_time": "2026-09-21T01:00:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "user-gnd-doyun"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "user-gnd-doyun"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "heading_1",
+     "heading_1": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "요약",
+         "link": null
+        },
+        "plain_text": "요약",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      "color": "default"
+     }
+    },
+    {
+     "object": "block",
+     "id": "984d24a1-7882-5876-ac1c-44b98caac6f6",
+     "parent": {
+      "type": "page_id",
+      "page_id": "62883d6f-745c-52e7-b611-9af917dc8c98"
+     },
+     "created_time": "2026-09-21T01:00:00.000Z",
+     "last_edited_time": "2026-09-21T01:00:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "user-gnd-doyun"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "user-gnd-doyun"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "paragraph",
+     "paragraph": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "9월 AWS 비용 1,840만 원. 전월 대비 12% 증가. 증가분의 70% 가 RDS 스토리지 IOPS 다.",
+         "link": null
+        },
+        "plain_text": "9월 AWS 비용 1,840만 원. 전월 대비 12% 증가. 증가분의 70% 가 RDS 스토리지 IOPS 다.",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      "color": "default"
+     }
+    },
+    {
+     "object": "block",
+     "id": "13b0dd7f-f23a-5c08-aa83-033490ddf210",
+     "parent": {
+      "type": "page_id",
+      "page_id": "62883d6f-745c-52e7-b611-9af917dc8c98"
+     },
+     "created_time": "2026-09-21T01:00:00.000Z",
+     "last_edited_time": "2026-09-21T01:00:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "user-gnd-doyun"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "user-gnd-doyun"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "heading_2",
+     "heading_2": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "DB failover 훈련",
+         "link": null
+        },
+        "plain_text": "DB failover 훈련",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      "color": "default"
+     }
+    },
+    {
+     "object": "block",
+     "id": "76a7c492-b324-5312-b92f-e08056f905be",
+     "parent": {
+      "type": "page_id",
+      "page_id": "62883d6f-745c-52e7-b611-9af917dc8c98"
+     },
+     "created_time": "2026-09-21T01:00:00.000Z",
+     "last_edited_time": "2026-09-21T01:00:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "user-gnd-doyun"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "user-gnd-doyun"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "paragraph",
+     "paragraph": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "09-22 failover 훈련: RTO 48초, 데이터 유실 없음.",
+         "link": null
+        },
+        "plain_text": "09-22 failover 훈련: RTO 48초, 데이터 유실 없음.",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      "color": "default"
+     }
+    }
+   ],
+   "0faa6a99-6b41-5b72-962b-c3d93f4b9288": [
+    {
+     "object": "block",
+     "id": "8b5e865a-2410-51b7-9199-c2494b7da27c",
+     "parent": {
+      "type": "page_id",
+      "page_id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288"
+     },
+     "created_time": "2026-09-21T01:00:00.000Z",
+     "last_edited_time": "2026-09-21T01:00:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "user-gnd-doyun"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "user-gnd-doyun"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "paragraph",
+     "paragraph": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "2026-09 추가: 롤백 후에는 #incident 에 리비전 번호와 롤백 사유를 남긴다.",
+         "link": null
+        },
+        "plain_text": "2026-09 추가: 롤백 후에는 #incident 에 리비전 번호와 롤백 사유를 남긴다.",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      "color": "default"
+     }
+    }
+   ]
+  }
+ },
+ "tiro": {
+  "notes": {
+   "ws_ganada01": [
+    {
+     "guid": "note-gnd-0006",
+     "workspaceGuid": "ws_ganada01",
+     "title": "2026-09 인프라 비용 리뷰 회의",
+     "createdAt": "2026-09-21T01:00:00Z",
+     "updatedAt": "2026-09-21T02:00:00Z",
+     "sourceType": "live-voice",
+     "recordingStartAt": "2026-09-21T01:00:00Z",
+     "recordingEndAt": "2026-09-21T01:40:00Z",
+     "recordingDurationSeconds": 2400,
+     "transcribeLocale": "ko_KR",
+     "translateLocale": null,
+     "webUrl": "https://tiro.ooo/n/note-gnd-0006",
+     "collaborators": [
+      {
+       "guid": "u-seoyeon",
+       "name": "이서연",
+       "email": "seoyeon@ganada-tech.example",
+       "role": "OWNER"
+      },
+      {
+       "guid": "u-doyun",
+       "name": "한도윤",
+       "email": "doyun@ganada-tech.example",
+       "role": "EDITOR"
+      }
+     ],
+     "participants": []
+    }
+   ]
+  },
+  "paragraphs": {
+   "note-gnd-0006": [
+    {
+     "uuid": "note-gnd-0006-para-1",
+     "locked": false,
+     "transcript": {
+      "type": "text/plain",
+      "content": "9월 AWS 비용이 1,840만 원으로 12% 늘었습니다. 대부분 RDS 스토리지 IOPS 입니다. gp3 로 옮기고 프로비저닝 IOPS 를 줄이는 안을 다음 주까지 가져와 주세요."
+     },
+     "diarizedSegments": [
+      {
+       "content": "9월 AWS 비용이 1,840만 원으로 12% 늘었습니다. 대부분 RDS 스토리지 IOPS 입니다.",
+       "speaker": {
+        "label": "SPEAKER_0",
+        "personName": "이서연"
+       }
+      },
+      {
+       "content": "gp3 로 옮기고 프로비저닝 IOPS 를 줄이는 안을 다음 주까지 가져와 주세요.",
+       "speaker": {
+        "label": "SPEAKER_1",
+        "personName": "한도윤"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "discord": {
+  "messages": {
+   "1100000000000000010": [
+    {
+     "id": "1551412651622400041",
+     "type": 0,
+     "channel_id": "1100000000000000010",
+     "content": "SDK 4.0 에서 `ganadapay.errors.ReplayError: timestamp outside tolerance (300s)` 가 납니다. 서버 시간이 3분 느린데 그 때문일까요?",
+     "author": {
+      "id": "1200000000000000003",
+      "username": "pgdev",
+      "discriminator": "0",
+      "global_name": "PG개발자",
+      "avatar": null
+     },
+     "timestamp": "2026-09-21T02:00:00+00:00",
+     "edited_timestamp": null,
+     "tts": false,
+     "mention_everyone": false,
+     "mentions": [],
+     "mention_roles": [],
+     "attachments": [],
+     "embeds": [],
+     "pinned": false,
+     "flags": 0,
+     "reactions": []
+    },
+    {
+     "id": "1551417684787200042",
+     "type": 19,
+     "channel_id": "1100000000000000010",
+     "content": "네, 웹훅 서명의 타임스탬프 허용 오차가 300초입니다. NTP 동기화를 먼저 확인해주세요.",
+     "author": {
+      "id": "1200000000000000000",
+      "username": "gnd_minjun",
+      "discriminator": "0",
+      "global_name": "김민준(가나다테크)",
+      "avatar": null
+     },
+     "timestamp": "2026-09-21T02:20:00+00:00",
+     "edited_timestamp": null,
+     "tts": false,
+     "mention_everyone": false,
+     "mentions": [],
+     "mention_roles": [],
+     "attachments": [],
+     "embeds": [],
+     "pinned": false,
+     "flags": 0,
+     "reactions": [
+      {
+       "count": 2,
+       "count_details": {
+        "burst": 0,
+        "normal": 2
+       },
+       "me": false,
+       "me_burst": false,
+       "emoji": {
+        "id": null,
+        "name": "👍"
+       },
+       "burst_colors": []
+      }
+     ],
+     "message_reference": {
+      "type": 0,
+      "message_id": "1551412651622400041",
+      "channel_id": "1100000000000000010",
+      "guild_id": "1100000000000000001"
+     }
+    }
+   ]
+  }
+ },
+ "github": {
+  "issues": [
+   {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/11",
+    "id": 700011,
+    "node_id": "I_gnd11",
+    "number": 11,
+    "title": "ERR-5031 ledger balance negative — 동시 부분환불 경쟁 상태",
+    "user": {
+     "login": "gnd-haneul",
+     "id": 9003,
+     "type": "User",
+     "site_admin": false,
+     "url": "https://api.github.com/users/gnd-haneul",
+     "html_url": "https://github.com/gnd-haneul"
+    },
+    "labels": [
+     {
+      "id": 800,
+      "name": "bug",
+      "color": "ededed",
+      "default": false
+     },
+     {
+      "id": 801,
+      "name": "incident",
+      "color": "ededed",
+      "default": false
+     }
+    ],
+    "state": "open",
+    "locked": false,
+    "assignee": null,
+    "assignees": [],
+    "milestone": null,
+    "comments": 1,
+    "created_at": "2026-09-21T03:00:00Z",
+    "updated_at": "2026-09-21T03:30:00Z",
+    "closed_at": null,
+    "author_association": "MEMBER",
+    "body": "merchant 88213 부분환불 두 건이 동시에 처리되며 잔액이 음수가 되었다. 환불 경로에 SELECT ... FOR UPDATE 가 없다.",
+    "html_url": "https://github.com/ganada-tech/billing-api/issues/11",
+    "reactions": {
+     "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/11/reactions",
+     "total_count": 1,
+     "+1": 1,
+     "-1": 0,
+     "laugh": 0,
+     "hooray": 0,
+     "confused": 0,
+     "heart": 0,
+     "rocket": 0,
+     "eyes": 0
+    }
+   },
+   {
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/8",
+    "id": 700008,
+    "node_id": "I_gnd8",
+    "number": 8,
+    "title": "환불 부분취소 시 수수료 계산 반올림 오차 1원",
+    "user": {
+     "login": "gnd-jihun",
+     "id": 9002,
+     "type": "User",
+     "site_admin": false,
+     "url": "https://api.github.com/users/gnd-jihun",
+     "html_url": "https://github.com/gnd-jihun"
+    },
+    "labels": [
+     {
+      "id": 800,
+      "name": "bug",
+      "color": "ededed",
+      "default": false
+     },
+     {
+      "id": 801,
+      "name": "settlement",
+      "color": "ededed",
+      "default": false
+     }
+    ],
+    "state": "open",
+    "locked": false,
+    "assignee": null,
+    "assignees": [],
+    "milestone": null,
+    "comments": 2,
+    "created_at": "2026-01-12T00:00:00Z",
+    "updated_at": "2026-09-21T04:00:00Z",
+    "closed_at": null,
+    "author_association": "MEMBER",
+    "body": "부분취소를 여러 번 하면 수수료 합계가 원 결제 수수료와 1원 차이 난다. 취소마다 ROUND_HALF_UP 하는 것이 원인으로 보임.",
+    "html_url": "https://github.com/ganada-tech/billing-api/issues/8",
+    "reactions": {
+     "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/8/reactions",
+     "total_count": 0,
+     "+1": 0,
+     "-1": 0,
+     "laugh": 0,
+     "hooray": 0,
+     "confused": 0,
+     "heart": 0,
+     "rocket": 0,
+     "eyes": 0
+    }
+   }
+  ],
+  "comments": [
+   {
+    "id": 50015,
+    "node_id": "IC_50015",
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/comments/50015",
+    "html_url": "https://github.com/ganada-tech/billing-api/issues/11#issuecomment-50015",
+    "issue_url": "https://api.github.com/repos/ganada-tech/billing-api/issues/11",
+    "user": {
+     "login": "gnd-minjun",
+     "id": 9000,
+     "type": "User",
+     "site_admin": false,
+     "url": "https://api.github.com/users/gnd-minjun",
+     "html_url": "https://github.com/gnd-minjun"
+    },
+    "created_at": "2026-09-21T03:30:00Z",
+    "updated_at": "2026-09-21T03:30:00Z",
+    "author_association": "MEMBER",
+    "body": "핫픽스 PR 준비 중입니다. 환불 경로에도 행 잠금을 겁니다.",
+    "reactions": {
+     "total_count": 0
+    }
+   },
+   {
+    "id": 50016,
+    "node_id": "IC_50016",
+    "url": "https://api.github.com/repos/ganada-tech/billing-api/issues/comments/50016",
+    "html_url": "https://github.com/ganada-tech/billing-api/issues/8#issuecomment-50016",
+    "issue_url": "https://api.github.com/repos/ganada-tech/billing-api/issues/8",
+    "user": {
+     "login": "gnd-minjun",
+     "id": 9000,
+     "type": "User",
+     "site_admin": false,
+     "url": "https://api.github.com/users/gnd-minjun",
+     "html_url": "https://github.com/gnd-minjun"
+    },
+    "created_at": "2026-09-21T04:00:00Z",
+    "updated_at": "2026-09-21T04:00:00Z",
+    "author_association": "MEMBER",
+    "body": "잔차 보정 방식으로 가겠습니다. 마지막 부분취소에서 원 수수료 - 기취소 수수료 합으로 계산.",
+    "reactions": {
+     "total_count": 0
+    }
+   }
+  ]
+ }
+}

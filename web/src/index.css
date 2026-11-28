@@ -1,0 +1,72 @@
+@import "./app/beautifui/foundation.css";
+
+/* Obsidian UI(shadcn) 컴포넌트가 쓰는 토큰을 Beautiful UI 토큰에 묶는다 — 두 레퍼런스가 한 팔레트로 보이게 */
+:root,
+.dark {
+  --background: var(--page);
+  --foreground: var(--ink);
+  --popover: var(--surface);
+  --popover-foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: var(--surface);
+  --muted: var(--inset);
+  --muted-foreground: var(--ink-2);
+  --border: var(--line);
+  --radius: 10px;
+  --font-inter: "Pretendard Variable", Pretendard, "Inter";
+  --font-mono-face: "SF Mono", "JetBrains Mono";
+}
+
+/* 내 질문 말풍선: 배경(canvas)과 밝기가 확실히 달라야 해서 field 대신 진한 파랑 + 흰 글자(대비 4.5:1 이상) */
+:root { --bubble: oklch(0.556 0.187 255.6); }
+.dark { --bubble: oklch(0.52 0.16 256); }
+
+@theme inline {
+  --color-bubble: var(--bubble);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+}
+
+body {
+  font-family: var(--font-sans);
+  letter-spacing: -0.005em;
+}
+
+/* 답변 본문(마크다운) */
+.answer {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--ink);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.answer > * + * { margin-top: 0.7em; }
+.answer ul, .answer ol { padding-left: 1.25em; }
+.answer ul { list-style: disc; }
+.answer ol { list-style: decimal; }
+.answer li + li { margin-top: 0.25em; }
+.answer li::marker { color: var(--ink-3); }
+.answer strong { font-weight: 650; }
+.answer h1, .answer h2, .answer h3 { font-weight: 650; font-size: 15.5px; margin-top: 1.1em; }
+.answer code { font-family: var(--font-mono); font-size: 0.86em; background: var(--inset); padding: 1px 5px; border-radius: 5px; box-shadow: var(--shadow-hairline); }
+.answer table { border-collapse: collapse; font-size: 13.5px; }
+.answer .table-wrap { overflow-x: auto; }
+.answer .code-block { position: relative; }
+.answer pre { font-family: var(--font-mono); font-size: 12.5px; line-height: 1.55; background: var(--inset); box-shadow: var(--shadow-hairline);
+  border-radius: 9px; padding: 12px 14px; overflow-x: auto; }
+.answer pre code { background: none; box-shadow: none; padding: 0; font-size: inherit; border-radius: 0; }
+.answer th, .answer td { border-bottom: 1px solid var(--line); padding: 4px 10px 4px 0; text-align: left; }
+.answer a:not(.cite) { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 2px; }
+
+/* 원문 패널: Tiro 는 마크다운, Slack 은 줄바꿈 그대로인 평문이라 단락 안 줄바꿈을 살린다 */
+.doc-body { font-size: 13.5px; line-height: 1.8; }
+.doc-body p { white-space: pre-line; }
+
+@keyframes caret { 50% { opacity: 0; } }

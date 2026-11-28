@@ -1,0 +1,13 @@
+[project]
+name = "qindex"
+version = "0.0.1"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "psycopg[binary]",
+  "pgvector",
+  "voyageai",
+  "anthropic>=1.8.0",
+  "mcp>=2.2,<3",
+  "uvicorn",
+  "tiktoken>=0.14.0",
+]

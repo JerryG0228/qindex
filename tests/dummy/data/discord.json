@@ -1,0 +1,1228 @@
+{
+ "_synthetic": "SYNTHETIC DUMMY DATA — 가상의 회사 '가나다테크'. 실제 사내 데이터 아님. dummy/make_data.py 로 생성",
+ "channels": {
+  "1100000000000000010": {
+   "id": "1100000000000000010",
+   "type": 0,
+   "guild_id": "1100000000000000001",
+   "name": "sdk-support",
+   "position": 1,
+   "topic": "가나다페이 SDK 질문",
+   "nsfw": false,
+   "last_message_id": "1421556999782400031",
+   "parent_id": null
+  },
+  "1345319652556800004": {
+   "id": "1345319652556800004",
+   "type": 11,
+   "guild_id": "1100000000000000001",
+   "parent_id": "1100000000000000010",
+   "name": "당일 정산 문의"
+  },
+  "1387990823731200017": {
+   "id": "1387990823731200017",
+   "type": 11,
+   "guild_id": "1100000000000000001",
+   "parent_id": "1100000000000000010",
+   "name": "웹훅 재시도"
+  }
+ },
+ "messages": {
+  "1100000000000000010": [
+   {
+    "id": "1336637443276800001",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "가나다페이 Python SDK 에서 `ganadapay.errors.SignatureError: webhook signature mismatch` 가 떠요. 시크릿은 대시보드 값 그대로 넣었습니다.",
+    "author": {
+     "id": "1200000000000000001",
+     "username": "devkim",
+     "discriminator": "0",
+     "global_name": null,
+     "avatar": null
+    },
+    "timestamp": "2025-02-05T10:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [
+     {
+      "count": 1,
+      "count_details": {
+       "burst": 0,
+       "normal": 1
+      },
+      "me": false,
+      "me_burst": false,
+      "emoji": {
+       "id": null,
+       "name": "👍"
+      },
+      "burst_colors": []
+     }
+    ]
+   },
+   {
+    "id": "1340382117888000002",
+    "type": 19,
+    "channel_id": "1100000000000000010",
+    "content": "요청 바디를 json.loads 한 뒤 다시 dumps 해서 검증하면 공백이 달라져 서명이 안 맞습니다. raw body 바이트 그대로 verify_signature 에 넘겨주세요.",
+    "author": {
+     "id": "1200000000000000000",
+     "username": "gnd_minjun",
+     "discriminator": "0",
+     "global_name": "김민준(가나다테크)",
+     "avatar": null
+    },
+    "timestamp": "2025-02-15T18:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [
+     {
+      "count": 3,
+      "count_details": {
+       "burst": 0,
+       "normal": 3
+      },
+      "me": false,
+      "me_burst": false,
+      "emoji": {
+       "id": null,
+       "name": "👍"
+      },
+      "burst_colors": []
+     }
+    ],
+    "message_reference": {
+     "type": 0,
+     "message_id": "1336637443276800001",
+     "channel_id": "1100000000000000010",
+     "guild_id": "1100000000000000001"
+    }
+   },
+   {
+    "id": "1341997763788800003",
+    "type": 19,
+    "channel_id": "1100000000000000010",
+    "content": "와 이거였네요 감사합니다",
+    "author": {
+     "id": "1200000000000000001",
+     "username": "devkim",
+     "discriminator": "0",
+     "global_name": null,
+     "avatar": null
+    },
+    "timestamp": "2025-02-20T05:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [],
+    "message_reference": {
+     "type": 0,
+     "message_id": "1340382117888000002",
+     "channel_id": "1100000000000000010",
+     "guild_id": "1100000000000000001"
+    }
+   },
+   {
+    "id": "1345319652556800004",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "정산 주기를 D+1 에서 당일로 바꿀 수 있나요?",
+    "author": {
+     "id": "1200000000000000002",
+     "username": "shop_owner_lee",
+     "discriminator": "0",
+     "global_name": "이사장",
+     "avatar": null
+    },
+    "timestamp": "2025-03-01T09:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [],
+    "thread": {
+     "id": "1345319652556800004",
+     "type": 11,
+     "guild_id": "1100000000000000001",
+     "parent_id": "1100000000000000010",
+     "name": "당일 정산 문의",
+     "message_count": 3,
+     "thread_metadata": {
+      "archived": false,
+      "auto_archive_duration": 1440,
+      "locked": false
+     }
+    }
+   },
+   {
+    "id": "1351314151833600005",
+    "type": 19,
+    "channel_id": "1100000000000000010",
+    "content": "현재 당일 정산은 베타입니다. 대시보드 > 정산 설정에서 신청하시면 순차적으로 열어드려요.",
+    "author": {
+     "id": "1200000000000000004",
+     "username": "gnd_yuna",
+     "discriminator": "0",
+     "global_name": "최유나(가나다테크)",
+     "avatar": null
+    },
+    "timestamp": "2025-03-17T22:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [
+     {
+      "count": 1,
+      "count_details": {
+       "burst": 0,
+       "normal": 1
+      },
+      "me": false,
+      "me_burst": false,
+      "emoji": {
+       "id": null,
+       "name": "👍"
+      },
+      "burst_colors": []
+     }
+    ],
+    "message_reference": {
+     "type": 0,
+     "message_id": "1345319652556800004",
+     "channel_id": "1100000000000000010",
+     "guild_id": "1100000000000000001"
+    }
+   },
+   {
+    "id": "1354016961331200006",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "sandbox 에서 결제 승인 API 가 가끔 `429 Too Many Requests` 를 줍니다. 한도가 얼마인가요?",
+    "author": {
+     "id": "1200000000000000003",
+     "username": "pgdev",
+     "discriminator": "0",
+     "global_name": "PG개발자",
+     "avatar": null
+    },
+    "timestamp": "2025-03-25T09:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1359966162124800007",
+    "type": 19,
+    "channel_id": "1100000000000000010",
+    "content": "sandbox 는 키당 초당 5건입니다. 응답의 Retry-After 헤더 초만큼 쉬고 다시 보내주세요.",
+    "author": {
+     "id": "1200000000000000000",
+     "username": "gnd_minjun",
+     "discriminator": "0",
+     "global_name": "김민준(가나다테크)",
+     "avatar": null
+    },
+    "timestamp": "2025-04-10T19:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [
+     {
+      "count": 2,
+      "count_details": {
+       "burst": 0,
+       "normal": 2
+      },
+      "me": false,
+      "me_burst": false,
+      "emoji": {
+       "id": null,
+       "name": "👍"
+      },
+      "burst_colors": []
+     }
+    ],
+    "message_reference": {
+     "type": 0,
+     "message_id": "1354016961331200006",
+     "channel_id": "1100000000000000010",
+     "guild_id": "1100000000000000001"
+    }
+   },
+   {
+    "id": "1362835066060800008",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "안녕하세요 처음 왔습니다",
+    "author": {
+     "id": "1200000000000000002",
+     "username": "shop_owner_lee",
+     "discriminator": "0",
+     "global_name": "이사장",
+     "avatar": null
+    },
+    "timestamp": "2025-04-18T17:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1363801433702400009",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "ㅎㅇㅎㅇ",
+    "author": {
+     "id": "1200000000000000001",
+     "username": "devkim",
+     "discriminator": "0",
+     "global_name": null,
+     "avatar": null
+    },
+    "timestamp": "2025-04-21T09:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1367621605785600010",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "Node SDK 3.2.0 에서 TypeScript 타입이 amount 를 string 으로 잡네요",
+    "author": {
+     "id": "1200000000000000003",
+     "username": "pgdev",
+     "discriminator": "0",
+     "global_name": "PG개발자",
+     "avatar": null
+    },
+    "timestamp": "2025-05-01T22:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1368995659776000011",
+    "type": 19,
+    "channel_id": "1100000000000000010",
+    "content": "3.2.1 에서 number 로 고쳤습니다. OpenAPI 스펙도 같이 정수로 통일했어요.",
+    "author": {
+     "id": "1200000000000000004",
+     "username": "gnd_yuna",
+     "discriminator": "0",
+     "global_name": "최유나(가나다테크)",
+     "avatar": null
+    },
+    "timestamp": "2025-05-05T17:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [
+     {
+      "count": 1,
+      "count_details": {
+       "burst": 0,
+       "normal": 1
+      },
+      "me": false,
+      "me_burst": false,
+      "emoji": {
+       "id": null,
+       "name": "👍"
+      },
+      "burst_colors": []
+     }
+    ],
+    "message_reference": {
+     "type": 0,
+     "message_id": "1367621605785600010",
+     "channel_id": "1100000000000000010",
+     "guild_id": "1100000000000000001"
+    }
+   },
+   {
+    "id": "1374899562086400012",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "감사합니다!",
+    "author": {
+     "id": "1200000000000000003",
+     "username": "pgdev",
+     "discriminator": "0",
+     "global_name": "PG개발자",
+     "avatar": null
+    },
+    "timestamp": "2025-05-22T00:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1375428044390400013",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "부분취소 수수료가 1원씩 안 맞는 경우가 있어요",
+    "author": {
+     "id": "1200000000000000002",
+     "username": "shop_owner_lee",
+     "discriminator": "0",
+     "global_name": "이사장",
+     "avatar": null
+    },
+    "timestamp": "2025-05-23T11:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1380003191193600014",
+    "type": 19,
+    "channel_id": "1100000000000000010",
+    "content": "반올림 규칙 문제로 확인 중입니다. GitHub 이슈 billing-api#8 에서 진행 상황 보실 수 있어요.",
+    "author": {
+     "id": "1200000000000000000",
+     "username": "gnd_minjun",
+     "discriminator": "0",
+     "global_name": "김민준(가나다테크)",
+     "avatar": null
+    },
+    "timestamp": "2025-06-05T02:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [
+     {
+      "count": 1,
+      "count_details": {
+       "burst": 0,
+       "normal": 1
+      },
+      "me": false,
+      "me_burst": false,
+      "emoji": {
+       "id": null,
+       "name": "👍"
+      },
+      "burst_colors": []
+     }
+    ],
+    "message_reference": {
+     "type": 0,
+     "message_id": "1375428044390400013",
+     "channel_id": "1100000000000000010",
+     "guild_id": "1100000000000000001"
+    }
+   },
+   {
+    "id": "1383929059737600015",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "",
+    "author": {
+     "id": "1200000000000000001",
+     "username": "devkim",
+     "discriminator": "0",
+     "global_name": null,
+     "avatar": null
+    },
+    "timestamp": "2025-06-15T22:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1385242715750400016",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "넵 감사합니다",
+    "author": {
+     "id": "1200000000000000002",
+     "username": "shop_owner_lee",
+     "discriminator": "0",
+     "global_name": "이사장",
+     "avatar": null
+    },
+    "timestamp": "2025-06-19T13:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1387990823731200017",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "웹훅 재시도는 몇 번까지 하나요?",
+    "author": {
+     "id": "1200000000000000003",
+     "username": "pgdev",
+     "discriminator": "0",
+     "global_name": "PG개발자",
+     "avatar": null
+    },
+    "timestamp": "2025-06-27T03:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [],
+    "thread": {
+     "id": "1387990823731200017",
+     "type": 11,
+     "guild_id": "1100000000000000001",
+     "parent_id": "1100000000000000010",
+     "name": "웹훅 재시도",
+     "message_count": 4,
+     "thread_metadata": {
+      "archived": false,
+      "auto_archive_duration": 1440,
+      "locked": false
+     }
+    }
+   },
+   {
+    "id": "1390014155980800018",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "최대 8회, 지수 백오프(1분, 2분, 4분 …)로 재시도합니다. 8회 모두 실패하면 대시보드 웹훅 로그에 남습니다.",
+    "author": {
+     "id": "1200000000000000000",
+     "username": "gnd_minjun",
+     "discriminator": "0",
+     "global_name": "김민준(가나다테크)",
+     "avatar": null
+    },
+    "timestamp": "2025-07-02T17:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [
+     {
+      "count": 2,
+      "count_details": {
+       "burst": 0,
+       "normal": 2
+      },
+      "me": false,
+      "me_burst": false,
+      "emoji": {
+       "id": null,
+       "name": "👍"
+      },
+      "burst_colors": []
+     }
+    ]
+   },
+   {
+    "id": "1393758830592000019",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "Idempotency-Key 같은 값으로 다시 보내면 409 가 아니라 500 이 떠요",
+    "author": {
+     "id": "1200000000000000001",
+     "username": "devkim",
+     "discriminator": "0",
+     "global_name": null,
+     "avatar": null
+    },
+    "timestamp": "2025-07-13T01:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1396114351718400020",
+    "type": 19,
+    "channel_id": "1100000000000000010",
+    "content": "재현됐습니다. 다음 배포에서 409 Conflict 로 고칩니다 (billing-api#2).",
+    "author": {
+     "id": "1200000000000000004",
+     "username": "gnd_yuna",
+     "discriminator": "0",
+     "global_name": "최유나(가나다테크)",
+     "avatar": null
+    },
+    "timestamp": "2025-07-19T13:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [
+     {
+      "count": 1,
+      "count_details": {
+       "burst": 0,
+       "normal": 1
+      },
+      "me": false,
+      "me_burst": false,
+      "emoji": {
+       "id": null,
+       "name": "👍"
+      },
+      "burst_colors": []
+     }
+    ],
+    "message_reference": {
+     "type": 0,
+     "message_id": "1393758830592000019",
+     "channel_id": "1100000000000000010",
+     "guild_id": "1100000000000000001"
+    }
+   },
+   {
+    "id": "1398560469811200021",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "굿굿",
+    "author": {
+     "id": "1200000000000000002",
+     "username": "shop_owner_lee",
+     "discriminator": "0",
+     "global_name": "이사장",
+     "avatar": null
+    },
+    "timestamp": "2025-07-26T07:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1400025120768000022",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "오늘 공지 봤습니다",
+    "author": {
+     "id": "1200000000000000003",
+     "username": "pgdev",
+     "discriminator": "0",
+     "global_name": "PG개발자",
+     "avatar": null
+    },
+    "timestamp": "2025-07-30T08:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1403316810547200023",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "ㅋㅋㅋ",
+    "author": {
+     "id": "1200000000000000001",
+     "username": "devkim",
+     "discriminator": "0",
+     "global_name": null,
+     "avatar": null
+    },
+    "timestamp": "2025-08-08T10:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1408058051788800024",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "혹시 PHP SDK 도 있나요?",
+    "author": {
+     "id": "1200000000000000002",
+     "username": "shop_owner_lee",
+     "discriminator": "0",
+     "global_name": "이사장",
+     "avatar": null
+    },
+    "timestamp": "2025-08-21T12:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1409658598195200025",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "PHP 는 아직 없고 REST 로 직접 호출하셔야 합니다. OpenAPI 스펙으로 클라이언트 생성하시는 분이 많아요.",
+    "author": {
+     "id": "1200000000000000004",
+     "username": "gnd_yuna",
+     "discriminator": "0",
+     "global_name": "최유나(가나다테크)",
+     "avatar": null
+    },
+    "timestamp": "2025-08-25T22:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1409809593139200026",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "좋은 하루 되세요",
+    "author": {
+     "id": "1200000000000000003",
+     "username": "pgdev",
+     "discriminator": "0",
+     "global_name": "PG개발자",
+     "avatar": null
+    },
+    "timestamp": "2025-08-26T08:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1412119815782400027",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "감사합니다",
+    "author": {
+     "id": "1200000000000000001",
+     "username": "devkim",
+     "discriminator": "0",
+     "global_name": null,
+     "avatar": null
+    },
+    "timestamp": "2025-09-01T17:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1416075883315200028",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "오 빠르네요",
+    "author": {
+     "id": "1200000000000000002",
+     "username": "shop_owner_lee",
+     "discriminator": "0",
+     "global_name": "이사장",
+     "avatar": null
+    },
+    "timestamp": "2025-09-12T15:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1417027151462400029",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "SDK 4.0 릴리스 노트 공지 채널에 올렸습니다.",
+    "author": {
+     "id": "1200000000000000004",
+     "username": "gnd_yuna",
+     "discriminator": "0",
+     "global_name": "최유나(가나다테크)",
+     "avatar": null
+    },
+    "timestamp": "2025-09-15T06:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [
+     {
+      "count": 2,
+      "count_details": {
+       "burst": 0,
+       "normal": 2
+      },
+      "me": false,
+      "me_burst": false,
+      "emoji": {
+       "id": null,
+       "name": "👍"
+      },
+      "burst_colors": []
+     }
+    ]
+   },
+   {
+    "id": "1418114315059200030",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "확인했습니다",
+    "author": {
+     "id": "1200000000000000003",
+     "username": "pgdev",
+     "discriminator": "0",
+     "global_name": "PG개발자",
+     "avatar": null
+    },
+    "timestamp": "2025-09-18T06:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1421556999782400031",
+    "type": 0,
+    "channel_id": "1100000000000000010",
+    "content": "주말 동안 sandbox 점검이 있습니다. 토요일 02:00~04:00 에는 sandbox 결제 API 가 503 을 줍니다.",
+    "author": {
+     "id": "1200000000000000000",
+     "username": "gnd_minjun",
+     "discriminator": "0",
+     "global_name": "김민준(가나다테크)",
+     "avatar": null
+    },
+    "timestamp": "2025-09-27T18:00:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [
+     {
+      "count": 1,
+      "count_details": {
+       "burst": 0,
+       "normal": 1
+      },
+      "me": false,
+      "me_burst": false,
+      "emoji": {
+       "id": null,
+       "name": "👍"
+      },
+      "burst_colors": []
+     }
+    ]
+   }
+  ],
+  "1345319652556800004": [
+   {
+    "id": "1345319656751104032",
+    "type": 21,
+    "channel_id": "1345319652556800004",
+    "content": "",
+    "author": {
+     "id": "1200000000000000004",
+     "username": "gnd_yuna",
+     "discriminator": "0",
+     "global_name": "최유나(가나다테크)",
+     "avatar": null
+    },
+    "timestamp": "2025-03-01T09:00:01+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [],
+    "message_reference": {
+     "type": 0,
+     "message_id": "1345319652556800004",
+     "channel_id": "1345319652556800004",
+     "guild_id": "1100000000000000001"
+    }
+   },
+   {
+    "id": "1345331228835840033",
+    "type": 0,
+    "channel_id": "1345319652556800004",
+    "content": "신청했습니다. 보통 며칠 걸리나요?",
+    "author": {
+     "id": "1200000000000000002",
+     "username": "shop_owner_lee",
+     "discriminator": "0",
+     "global_name": "이사장",
+     "avatar": null
+    },
+    "timestamp": "2025-03-01T09:46:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1345359414558720034",
+    "type": 0,
+    "channel_id": "1345319652556800004",
+    "content": "영업일 기준 3일 안에 열립니다.",
+    "author": {
+     "id": "1200000000000000004",
+     "username": "gnd_yuna",
+     "discriminator": "0",
+     "global_name": "최유나(가나다테크)",
+     "avatar": null
+    },
+    "timestamp": "2025-03-01T11:38:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1345368725913600035",
+    "type": 0,
+    "channel_id": "1345319652556800004",
+    "content": "넵 감사합니다",
+    "author": {
+     "id": "1200000000000000002",
+     "username": "shop_owner_lee",
+     "discriminator": "0",
+     "global_name": "이사장",
+     "avatar": null
+    },
+    "timestamp": "2025-03-01T12:15:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   }
+  ],
+  "1387990823731200017": [
+   {
+    "id": "1387990827925504036",
+    "type": 21,
+    "channel_id": "1387990823731200017",
+    "content": "",
+    "author": {
+     "id": "1200000000000000004",
+     "username": "gnd_yuna",
+     "discriminator": "0",
+     "global_name": "최유나(가나다테크)",
+     "avatar": null
+    },
+    "timestamp": "2025-06-27T03:00:01+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": [],
+    "message_reference": {
+     "type": 0,
+     "message_id": "1387990823731200017",
+     "channel_id": "1387990823731200017",
+     "guild_id": "1100000000000000001"
+    }
+   },
+   {
+    "id": "1388018002821120037",
+    "type": 0,
+    "channel_id": "1387990823731200017",
+    "content": "재시도 간격을 바꿀 수 있나요?",
+    "author": {
+     "id": "1200000000000000003",
+     "username": "pgdev",
+     "discriminator": "0",
+     "global_name": "PG개발자",
+     "avatar": null
+    },
+    "timestamp": "2025-06-27T04:48:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1388047195176960038",
+    "type": 0,
+    "channel_id": "1387990823731200017",
+    "content": "지금은 고정입니다. 커스텀 간격은 로드맵에 있어요.",
+    "author": {
+     "id": "1200000000000000000",
+     "username": "gnd_minjun",
+     "discriminator": "0",
+     "global_name": "김민준(가나다테크)",
+     "avatar": null
+    },
+    "timestamp": "2025-06-27T06:44:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1388074374266880039",
+    "type": 0,
+    "channel_id": "1387990823731200017",
+    "content": "알겠습니다",
+    "author": {
+     "id": "1200000000000000003",
+     "username": "pgdev",
+     "discriminator": "0",
+     "global_name": "PG개발자",
+     "avatar": null
+    },
+    "timestamp": "2025-06-27T08:32:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   },
+   {
+    "id": "1388079407431680040",
+    "type": 0,
+    "channel_id": "1387990823731200017",
+    "content": "저도 필요해요 +1",
+    "author": {
+     "id": "1200000000000000001",
+     "username": "devkim",
+     "discriminator": "0",
+     "global_name": null,
+     "avatar": null
+    },
+    "timestamp": "2025-06-27T08:52:00+00:00",
+    "edited_timestamp": null,
+    "tts": false,
+    "mention_everyone": false,
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "pinned": false,
+    "flags": 0,
+    "reactions": []
+   }
+  ]
+ }
+}

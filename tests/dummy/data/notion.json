@@ -1,0 +1,4145 @@
+{
+ "_synthetic": "SYNTHETIC DUMMY DATA — 가상의 회사 '가나다테크'. 실제 사내 데이터 아님. dummy/make_data.py 로 생성",
+ "pages": [
+  {
+   "object": "page",
+   "id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc",
+   "created_time": "2025-10-27T14:30:27.000Z",
+   "last_edited_time": "2025-11-14T14:30:27.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "cover": null,
+   "icon": null,
+   "parent": {
+    "type": "workspace",
+    "workspace": true
+   },
+   "in_trash": false,
+   "is_archived": false,
+   "is_locked": false,
+   "properties": {
+    "title": {
+     "id": "title",
+     "type": "title",
+     "title": [
+      {
+       "type": "text",
+       "text": {
+        "content": "엔지니어링 위키",
+        "link": null
+       },
+       "plain_text": "엔지니어링 위키",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ]
+    }
+   },
+   "url": "https://www.notion.so/ganada-tech/엔지니어링-위키-37b34b3d317157ac9a6d95c2667b6acc",
+   "public_url": null
+  },
+  {
+   "object": "page",
+   "id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288",
+   "created_time": "2026-07-23T07:13:45.000Z",
+   "last_edited_time": "2026-08-28T00:00:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "cover": null,
+   "icon": null,
+   "parent": {
+    "type": "page_id",
+    "page_id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc"
+   },
+   "in_trash": false,
+   "is_archived": false,
+   "is_locked": false,
+   "properties": {
+    "title": {
+     "id": "title",
+     "type": "title",
+     "title": [
+      {
+       "type": "text",
+       "text": {
+        "content": "배포 런북 (Deploy Runbook)",
+        "link": null
+       },
+       "plain_text": "배포 런북 (Deploy Runbook)",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ]
+    }
+   },
+   "url": "https://www.notion.so/ganada-tech/배포-런북-(Deploy-Runbook)-0faa6a996b415b72962bc3d93f4b9288",
+   "public_url": null
+  },
+  {
+   "object": "page",
+   "id": "f726c1ed-46b6-529a-93de-fcff664cf282",
+   "created_time": "2025-08-10T08:00:39.000Z",
+   "last_edited_time": "2025-08-28T08:00:39.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "cover": null,
+   "icon": null,
+   "parent": {
+    "type": "page_id",
+    "page_id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc"
+   },
+   "in_trash": false,
+   "is_archived": false,
+   "is_locked": false,
+   "properties": {
+    "title": {
+     "id": "title",
+     "type": "title",
+     "title": [
+      {
+       "type": "text",
+       "text": {
+        "content": "온콜 가이드",
+        "link": null
+       },
+       "plain_text": "온콜 가이드",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ]
+    }
+   },
+   "url": "https://www.notion.so/ganada-tech/온콜-가이드-f726c1ed46b6529a93defcff664cf282",
+   "public_url": null
+  },
+  {
+   "object": "page",
+   "id": "9b901384-5827-5aca-a030-5c642547bc4d",
+   "created_time": "2025-02-11T12:27:29.000Z",
+   "last_edited_time": "2025-05-14T12:27:29.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "cover": null,
+   "icon": null,
+   "parent": {
+    "type": "page_id",
+    "page_id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc"
+   },
+   "in_trash": false,
+   "is_archived": false,
+   "is_locked": false,
+   "properties": {
+    "title": {
+     "id": "title",
+     "type": "title",
+     "title": [
+      {
+       "type": "text",
+       "text": {
+        "content": "2025-11 결제 콜백 장애 포스트모템",
+        "link": null
+       },
+       "plain_text": "2025-11 결제 콜백 장애 포스트모템",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ]
+    }
+   },
+   "url": "https://www.notion.so/ganada-tech/2025-11-결제-콜백-장애-포스트모템-9b90138458275acaa0305c642547bc4d",
+   "public_url": null
+  },
+  {
+   "object": "page",
+   "id": "1b157ec9-b17a-500f-a89f-403e44c2740a",
+   "created_time": "2025-06-20T01:14:02.000Z",
+   "last_edited_time": "2025-09-13T01:14:02.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "cover": null,
+   "icon": null,
+   "parent": {
+    "type": "page_id",
+    "page_id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc"
+   },
+   "in_trash": false,
+   "is_archived": false,
+   "is_locked": false,
+   "properties": {
+    "title": {
+     "id": "title",
+     "type": "title",
+     "title": [
+      {
+       "type": "text",
+       "text": {
+        "content": "Redis 캐시 키 규칙",
+        "link": null
+       },
+       "plain_text": "Redis 캐시 키 규칙",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ]
+    }
+   },
+   "url": "https://www.notion.so/ganada-tech/Redis-캐시-키-규칙-1b157ec9b17a500fa89f403e44c2740a",
+   "public_url": null
+  },
+  {
+   "object": "page",
+   "id": "58ac397c-082b-5afd-8b9e-4ba7f1cefefc",
+   "created_time": "2025-05-05T16:37:06.000Z",
+   "last_edited_time": "2025-07-20T16:37:06.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "cover": null,
+   "icon": null,
+   "parent": {
+    "type": "workspace",
+    "workspace": true
+   },
+   "in_trash": false,
+   "is_archived": false,
+   "is_locked": false,
+   "properties": {
+    "title": {
+     "id": "title",
+     "type": "title",
+     "title": [
+      {
+       "type": "text",
+       "text": {
+        "content": "신규 입사자 온보딩 체크리스트",
+        "link": null
+       },
+       "plain_text": "신규 입사자 온보딩 체크리스트",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ]
+    }
+   },
+   "url": "https://www.notion.so/ganada-tech/신규-입사자-온보딩-체크리스트-58ac397c082b5afd8b9e4ba7f1cefefc",
+   "public_url": null
+  },
+  {
+   "object": "page",
+   "id": "ac7ecc48-b649-57c6-9b48-fbae1b36c975",
+   "created_time": "2026-06-10T06:00:30.000Z",
+   "last_edited_time": "2026-08-28T00:00:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "cover": null,
+   "icon": null,
+   "parent": {
+    "type": "page_id",
+    "page_id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc"
+   },
+   "in_trash": false,
+   "is_archived": false,
+   "is_locked": false,
+   "properties": {
+    "title": {
+     "id": "title",
+     "type": "title",
+     "title": [
+      {
+       "type": "text",
+       "text": {
+        "content": "코드 리뷰 가이드라인",
+        "link": null
+       },
+       "plain_text": "코드 리뷰 가이드라인",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ]
+    }
+   },
+   "url": "https://www.notion.so/ganada-tech/코드-리뷰-가이드라인-ac7ecc48b64957c69b48fbae1b36c975",
+   "public_url": null
+  },
+  {
+   "object": "page",
+   "id": "55192067-bb06-57eb-9494-04ce92f4867e",
+   "created_time": "2026-07-23T17:08:22.000Z",
+   "last_edited_time": "2026-08-28T00:00:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "cover": null,
+   "icon": null,
+   "parent": {
+    "type": "workspace",
+    "workspace": true
+   },
+   "in_trash": false,
+   "is_archived": false,
+   "is_locked": false,
+   "properties": {
+    "title": {
+     "id": "title",
+     "type": "title",
+     "title": [
+      {
+       "type": "text",
+       "text": {
+        "content": "2026 상반기 로드맵",
+        "link": null
+       },
+       "plain_text": "2026 상반기 로드맵",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ]
+    }
+   },
+   "url": "https://www.notion.so/ganada-tech/2026-상반기-로드맵-55192067bb0657eb949404ce92f4867e",
+   "public_url": null
+  },
+  {
+   "object": "page",
+   "id": "a1ffb9c5-541e-5025-947b-92161f24ccbe",
+   "created_time": "2026-06-11T03:20:47.000Z",
+   "last_edited_time": "2026-06-29T03:20:47.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "cover": null,
+   "icon": null,
+   "parent": {
+    "type": "page_id",
+    "page_id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc"
+   },
+   "in_trash": false,
+   "is_archived": false,
+   "is_locked": false,
+   "properties": {
+    "title": {
+     "id": "title",
+     "type": "title",
+     "title": [
+      {
+       "type": "text",
+       "text": {
+        "content": "Kafka 운영 노트",
+        "link": null
+       },
+       "plain_text": "Kafka 운영 노트",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ]
+    }
+   },
+   "url": "https://www.notion.so/ganada-tech/Kafka-운영-노트-a1ffb9c5541e5025947b92161f24ccbe",
+   "public_url": null
+  },
+  {
+   "object": "page",
+   "id": "cc35e4c0-abd0-5b86-9d99-000c63be700f",
+   "created_time": "2026-07-30T12:00:10.000Z",
+   "last_edited_time": "2026-08-28T00:00:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "user-gnd-doyun"
+   },
+   "cover": null,
+   "icon": null,
+   "parent": {
+    "type": "workspace",
+    "workspace": true
+   },
+   "in_trash": false,
+   "is_archived": false,
+   "is_locked": false,
+   "properties": {
+    "title": {
+     "id": "title",
+     "type": "title",
+     "title": [
+      {
+       "type": "text",
+       "text": {
+        "content": "회의록 템플릿",
+        "link": null
+       },
+       "plain_text": "회의록 템플릿",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ]
+    }
+   },
+   "url": "https://www.notion.so/ganada-tech/회의록-템플릿-cc35e4c0abd05b869d99000c63be700f",
+   "public_url": null
+  }
+ ],
+ "blocks": {
+  "37b34b3d-3171-57ac-9a6d-95c2667b6acc": [
+   {
+    "object": "block",
+    "id": "f044f3c4-eccd-5c69-9373-52094def8e2a",
+    "parent": {
+     "type": "page_id",
+     "page_id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc"
+    },
+    "created_time": "2025-10-27T14:30:27.000Z",
+    "last_edited_time": "2025-10-27T14:30:27.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "paragraph",
+    "paragraph": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "가나다테크 결제·정산 플랫폼 엔지니어링 문서 모음입니다. 새 문서는 이 페이지 아래에 만듭니다.",
+        "link": null
+       },
+       "plain_text": "가나다테크 결제·정산 플랫폼 엔지니어링 문서 모음입니다. 새 문서는 이 페이지 아래에 만듭니다.",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "0950db26-de51-5d22-8186-ede4ec5d2856",
+    "parent": {
+     "type": "page_id",
+     "page_id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc"
+    },
+    "created_time": "2025-10-27T14:30:27.000Z",
+    "last_edited_time": "2025-10-27T14:30:27.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "자주 찾는 문서",
+        "link": null
+       },
+       "plain_text": "자주 찾는 문서",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "21ea875e-d94a-5e99-95da-00e6b9ab8a23",
+    "parent": {
+     "type": "page_id",
+     "page_id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc"
+    },
+    "created_time": "2025-10-27T14:30:27.000Z",
+    "last_edited_time": "2025-10-27T14:30:27.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "bulleted_list_item",
+    "bulleted_list_item": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "배포 런북과 롤백 절차",
+        "link": null
+       },
+       "plain_text": "배포 런북과 롤백 절차",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "877dcffe-cc30-55d4-b112-3da5bed256eb",
+    "parent": {
+     "type": "page_id",
+     "page_id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc"
+    },
+    "created_time": "2025-10-27T14:30:27.000Z",
+    "last_edited_time": "2025-10-27T14:30:27.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "bulleted_list_item",
+    "bulleted_list_item": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "온콜 가이드와 에스컬레이션 표",
+        "link": null
+       },
+       "plain_text": "온콜 가이드와 에스컬레이션 표",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "39832641-cbd8-5418-8609-e2fad3859c77",
+    "parent": {
+     "type": "page_id",
+     "page_id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc"
+    },
+    "created_time": "2025-10-27T14:30:27.000Z",
+    "last_edited_time": "2025-10-27T14:30:27.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": true,
+    "in_trash": false,
+    "type": "child_page",
+    "child_page": {
+     "title": "배포 런북 (Deploy Runbook)"
+    }
+   },
+   {
+    "object": "block",
+    "id": "26203c4f-c7e9-5c69-995e-82c3c3c4ef8e",
+    "parent": {
+     "type": "page_id",
+     "page_id": "37b34b3d-3171-57ac-9a6d-95c2667b6acc"
+    },
+    "created_time": "2025-10-27T14:30:27.000Z",
+    "last_edited_time": "2025-10-27T14:30:27.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": true,
+    "in_trash": false,
+    "type": "child_page",
+    "child_page": {
+     "title": "온콜 가이드"
+    }
+   }
+  ],
+  "73048ca7-13c4-5a1f-bad4-1bdd2c9f911b": [
+   {
+    "object": "block",
+    "id": "9dae9019-f15b-56ce-863d-96c71d9a37be",
+    "parent": {
+     "type": "block_id",
+     "block_id": "73048ca7-13c4-5a1f-bad4-1bdd2c9f911b"
+    },
+    "created_time": "2026-07-23T07:13:45.000Z",
+    "last_edited_time": "2026-07-23T07:13:45.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "paragraph",
+    "paragraph": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "DB 마이그레이션이 포함된 배포라면 먼저 alembic downgrade -1 을 실행하고, 되돌릴 수 없는 마이그레이션(컬럼 삭제)은 롤백 대신 핫픽스로 간다.",
+        "link": null
+       },
+       "plain_text": "DB 마이그레이션이 포함된 배포라면 먼저 alembic downgrade -1 을 실행하고, 되돌릴 수 없는 마이그레이션(컬럼 삭제)은 롤백 대신 핫픽스로 간다.",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   }
+  ],
+  "0faa6a99-6b41-5b72-962b-c3d93f4b9288": [
+   {
+    "object": "block",
+    "id": "1abdb760-eb24-50d9-a04e-a9aa18f1eb55",
+    "parent": {
+     "type": "page_id",
+     "page_id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288"
+    },
+    "created_time": "2026-07-23T07:13:45.000Z",
+    "last_edited_time": "2026-07-23T07:13:45.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_1",
+    "heading_1": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "배포 전 체크리스트",
+        "link": null
+       },
+       "plain_text": "배포 전 체크리스트",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "6b2fa68b-b6aa-59f9-814b-a8ec52cf9226",
+    "parent": {
+     "type": "page_id",
+     "page_id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288"
+    },
+    "created_time": "2026-07-23T07:13:45.000Z",
+    "last_edited_time": "2026-07-23T07:13:45.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "to_do",
+    "to_do": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "main 브랜치 CI 녹색 확인 (unit, integration, contract test)",
+        "link": null
+       },
+       "plain_text": "main 브랜치 CI 녹색 확인 (unit, integration, contract test)",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default",
+     "checked": false
+    }
+   },
+   {
+    "object": "block",
+    "id": "4be06264-0b9a-5714-a30f-9206518e9d75",
+    "parent": {
+     "type": "page_id",
+     "page_id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288"
+    },
+    "created_time": "2026-07-23T07:13:45.000Z",
+    "last_edited_time": "2026-07-23T07:13:45.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "to_do",
+    "to_do": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "DB 마이그레이션이 포함되면 운영 DB 스냅샷 생성",
+        "link": null
+       },
+       "plain_text": "DB 마이그레이션이 포함되면 운영 DB 스냅샷 생성",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default",
+     "checked": false
+    }
+   },
+   {
+    "object": "block",
+    "id": "b0746536-518f-51b7-b966-1ca525a951c9",
+    "parent": {
+     "type": "page_id",
+     "page_id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288"
+    },
+    "created_time": "2026-07-23T07:13:45.000Z",
+    "last_edited_time": "2026-07-23T07:13:45.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "to_do",
+    "to_do": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "#incident 채널에 배포 시작 공지",
+        "link": null
+       },
+       "plain_text": "#incident 채널에 배포 시작 공지",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default",
+     "checked": false
+    }
+   },
+   {
+    "object": "block",
+    "id": "2870ed99-df5b-5044-ac53-4b600cf14811",
+    "parent": {
+     "type": "page_id",
+     "page_id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288"
+    },
+    "created_time": "2026-07-23T07:13:45.000Z",
+    "last_edited_time": "2026-07-23T07:13:45.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "배포 절차",
+        "link": null
+       },
+       "plain_text": "배포 절차",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "a342fd4a-1042-57f7-ad38-c61db94cd4ad",
+    "parent": {
+     "type": "page_id",
+     "page_id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288"
+    },
+    "created_time": "2026-07-23T07:13:45.000Z",
+    "last_edited_time": "2026-07-23T07:13:45.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "numbered_list_item",
+    "numbered_list_item": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "ArgoCD 에서 billing-api 앱 Sync (자동 동기화 꺼져 있음)",
+        "link": null
+       },
+       "plain_text": "ArgoCD 에서 billing-api 앱 Sync (자동 동기화 꺼져 있음)",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "ad2497ac-f24b-5a29-8bd5-0c267d1ac97b",
+    "parent": {
+     "type": "page_id",
+     "page_id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288"
+    },
+    "created_time": "2026-07-23T07:13:45.000Z",
+    "last_edited_time": "2026-07-23T07:13:45.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "numbered_list_item",
+    "numbered_list_item": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "카나리 10% → 50% → 100%, 단계마다 5분간 에러율 0.5% 미만 확인",
+        "link": null
+       },
+       "plain_text": "카나리 10% → 50% → 100%, 단계마다 5분간 에러율 0.5% 미만 확인",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "91709761-fe6e-5809-8023-38b6e10a4f29",
+    "parent": {
+     "type": "page_id",
+     "page_id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288"
+    },
+    "created_time": "2026-07-23T07:13:45.000Z",
+    "last_edited_time": "2026-07-23T07:13:45.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "롤백 절차",
+        "link": null
+       },
+       "plain_text": "롤백 절차",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "73048ca7-13c4-5a1f-bad4-1bdd2c9f911b",
+    "parent": {
+     "type": "page_id",
+     "page_id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288"
+    },
+    "created_time": "2026-07-23T07:13:45.000Z",
+    "last_edited_time": "2026-07-23T07:13:45.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": true,
+    "in_trash": false,
+    "type": "numbered_list_item",
+    "numbered_list_item": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "argocd app rollback billing-api <이전 리비전> 으로 즉시 이전 이미지로 되돌린다",
+        "link": null
+       },
+       "plain_text": "argocd app rollback billing-api <이전 리비전> 으로 즉시 이전 이미지로 되돌린다",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "6b02ec69-bdd8-5642-aed6-7cd02cf8244c",
+    "parent": {
+     "type": "page_id",
+     "page_id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288"
+    },
+    "created_time": "2026-07-23T07:13:45.000Z",
+    "last_edited_time": "2026-07-23T07:13:45.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "numbered_list_item",
+    "numbered_list_item": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "롤백 후 결제 성공률 대시보드에서 5분간 회복 여부 확인",
+        "link": null
+       },
+       "plain_text": "롤백 후 결제 성공률 대시보드에서 5분간 회복 여부 확인",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "09320de4-d101-5f68-80c2-2490bfaf4adc",
+    "parent": {
+     "type": "page_id",
+     "page_id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288"
+    },
+    "created_time": "2026-07-23T07:13:45.000Z",
+    "last_edited_time": "2026-07-23T07:13:45.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "callout",
+    "callout": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "롤백 판단 기준: 결제 승인 에러율 1% 초과가 3분 지속되면 원인 분석보다 롤백을 먼저 한다.",
+        "link": null
+       },
+       "plain_text": "롤백 판단 기준: 결제 승인 에러율 1% 초과가 3분 지속되면 원인 분석보다 롤백을 먼저 한다.",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "f6e2ad40-1282-50a5-b3b7-f2f9ebff93e0",
+    "parent": {
+     "type": "page_id",
+     "page_id": "0faa6a99-6b41-5b72-962b-c3d93f4b9288"
+    },
+    "created_time": "2026-07-23T07:13:45.000Z",
+    "last_edited_time": "2026-07-23T07:13:45.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "code",
+    "code": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "argocd app history billing-api\nargocd app rollback billing-api 42",
+        "link": null
+       },
+       "plain_text": "argocd app history billing-api\nargocd app rollback billing-api 42",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "language": "bash",
+     "caption": []
+    }
+   }
+  ],
+  "ed8e1fac-5240-544e-b7e6-ddb5bd0ce4e7": [
+   {
+    "object": "block",
+    "id": "0e92342b-afee-542d-ad84-224002e7ef5c",
+    "parent": {
+     "type": "block_id",
+     "block_id": "ed8e1fac-5240-544e-b7e6-ddb5bd0ce4e7"
+    },
+    "created_time": "2025-08-10T08:00:39.000Z",
+    "last_edited_time": "2025-08-10T08:00:39.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "table_row",
+    "table_row": {
+     "cells": [
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "심각도",
+         "link": null
+        },
+        "plain_text": "심각도",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "기준",
+         "link": null
+        },
+        "plain_text": "기준",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "1차 대응 시간",
+         "link": null
+        },
+        "plain_text": "1차 대응 시간",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "object": "block",
+    "id": "6cf5a9af-3ec7-5088-a708-f2f85d381d12",
+    "parent": {
+     "type": "block_id",
+     "block_id": "ed8e1fac-5240-544e-b7e6-ddb5bd0ce4e7"
+    },
+    "created_time": "2025-08-10T08:00:39.000Z",
+    "last_edited_time": "2025-08-10T08:00:39.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "table_row",
+    "table_row": {
+     "cells": [
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "SEV1",
+         "link": null
+        },
+        "plain_text": "SEV1",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "결제 승인 불가 또는 정산 마감 실패",
+         "link": null
+        },
+        "plain_text": "결제 승인 불가 또는 정산 마감 실패",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "5분",
+         "link": null
+        },
+        "plain_text": "5분",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "object": "block",
+    "id": "19b509a4-d011-58ba-9ce9-fecde9fc2f66",
+    "parent": {
+     "type": "block_id",
+     "block_id": "ed8e1fac-5240-544e-b7e6-ddb5bd0ce4e7"
+    },
+    "created_time": "2025-08-10T08:00:39.000Z",
+    "last_edited_time": "2025-08-10T08:00:39.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "table_row",
+    "table_row": {
+     "cells": [
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "SEV2",
+         "link": null
+        },
+        "plain_text": "SEV2",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "일부 PG사 콜백 실패, 에러율 1% 이상",
+         "link": null
+        },
+        "plain_text": "일부 PG사 콜백 실패, 에러율 1% 이상",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "15분",
+         "link": null
+        },
+        "plain_text": "15분",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "object": "block",
+    "id": "baa949bd-30f9-5cc7-b8b3-bc00e73342ca",
+    "parent": {
+     "type": "block_id",
+     "block_id": "ed8e1fac-5240-544e-b7e6-ddb5bd0ce4e7"
+    },
+    "created_time": "2025-08-10T08:00:39.000Z",
+    "last_edited_time": "2025-08-10T08:00:39.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "table_row",
+    "table_row": {
+     "cells": [
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "SEV3",
+         "link": null
+        },
+        "plain_text": "SEV3",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "대시보드·어드민 장애",
+         "link": null
+        },
+        "plain_text": "대시보드·어드민 장애",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "다음 업무일",
+         "link": null
+        },
+        "plain_text": "다음 업무일",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ]
+     ]
+    }
+   }
+  ],
+  "f726c1ed-46b6-529a-93de-fcff664cf282": [
+   {
+    "object": "block",
+    "id": "568831b8-b1be-5a85-b387-5c5866f7b3f3",
+    "parent": {
+     "type": "page_id",
+     "page_id": "f726c1ed-46b6-529a-93de-fcff664cf282"
+    },
+    "created_time": "2025-08-10T08:00:39.000Z",
+    "last_edited_time": "2025-08-10T08:00:39.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_1",
+    "heading_1": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "온콜 로테이션",
+        "link": null
+       },
+       "plain_text": "온콜 로테이션",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "d9de6d19-87fe-5f87-98e1-193deab17f74",
+    "parent": {
+     "type": "page_id",
+     "page_id": "f726c1ed-46b6-529a-93de-fcff664cf282"
+    },
+    "created_time": "2025-08-10T08:00:39.000Z",
+    "last_edited_time": "2025-08-10T08:00:39.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "paragraph",
+    "paragraph": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "주 단위 로테이션, 월요일 10시 교대. PagerDuty 스케줄 'ganada-primary' 를 따른다.",
+        "link": null
+       },
+       "plain_text": "주 단위 로테이션, 월요일 10시 교대. PagerDuty 스케줄 'ganada-primary' 를 따른다.",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "dbfe6250-d1c9-5682-83cf-a07272e5d160",
+    "parent": {
+     "type": "page_id",
+     "page_id": "f726c1ed-46b6-529a-93de-fcff664cf282"
+    },
+    "created_time": "2025-08-10T08:00:39.000Z",
+    "last_edited_time": "2025-08-10T08:00:39.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "에스컬레이션 표",
+        "link": null
+       },
+       "plain_text": "에스컬레이션 표",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "ed8e1fac-5240-544e-b7e6-ddb5bd0ce4e7",
+    "parent": {
+     "type": "page_id",
+     "page_id": "f726c1ed-46b6-529a-93de-fcff664cf282"
+    },
+    "created_time": "2025-08-10T08:00:39.000Z",
+    "last_edited_time": "2025-08-10T08:00:39.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": true,
+    "in_trash": false,
+    "type": "table",
+    "table": {
+     "table_width": 3,
+     "has_column_header": true,
+     "has_row_header": false
+    }
+   },
+   {
+    "object": "block",
+    "id": "0c4bb660-626a-5c09-9a6a-cc86961e8682",
+    "parent": {
+     "type": "page_id",
+     "page_id": "f726c1ed-46b6-529a-93de-fcff664cf282"
+    },
+    "created_time": "2025-08-10T08:00:39.000Z",
+    "last_edited_time": "2025-08-10T08:00:39.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "자주 나는 알람",
+        "link": null
+       },
+       "plain_text": "자주 나는 알람",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "0d212ecd-2efa-5018-8cd3-0726f123c5a3",
+    "parent": {
+     "type": "page_id",
+     "page_id": "f726c1ed-46b6-529a-93de-fcff664cf282"
+    },
+    "created_time": "2025-08-10T08:00:39.000Z",
+    "last_edited_time": "2025-08-10T08:00:39.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "bulleted_list_item",
+    "bulleted_list_item": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "PG_CONN_TIMEOUT: pgbouncer pool_mode 와 default_pool_size 부터 확인",
+        "link": null
+       },
+       "plain_text": "PG_CONN_TIMEOUT: pgbouncer pool_mode 와 default_pool_size 부터 확인",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "5fde1818-bbc8-5007-93e9-792598cd52b7",
+    "parent": {
+     "type": "page_id",
+     "page_id": "f726c1ed-46b6-529a-93de-fcff664cf282"
+    },
+    "created_time": "2025-08-10T08:00:39.000Z",
+    "last_edited_time": "2025-08-10T08:00:39.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "bulleted_list_item",
+    "bulleted_list_item": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "ERR-4172: 웹훅 시크릿 로테이션 여부 확인",
+        "link": null
+       },
+       "plain_text": "ERR-4172: 웹훅 시크릿 로테이션 여부 확인",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   }
+  ],
+  "9b901384-5827-5aca-a030-5c642547bc4d": [
+   {
+    "object": "block",
+    "id": "5dc39479-5bca-5fd3-8fcb-e8a19123a3c1",
+    "parent": {
+     "type": "page_id",
+     "page_id": "9b901384-5827-5aca-a030-5c642547bc4d"
+    },
+    "created_time": "2025-02-11T12:27:29.000Z",
+    "last_edited_time": "2025-02-11T12:27:29.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_1",
+    "heading_1": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "요약",
+        "link": null
+       },
+       "plain_text": "요약",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "32edad8a-4e29-5c4b-a5fe-c3730f29913f",
+    "parent": {
+     "type": "page_id",
+     "page_id": "9b901384-5827-5aca-a030-5c642547bc4d"
+    },
+    "created_time": "2025-02-11T12:27:29.000Z",
+    "last_edited_time": "2025-02-11T12:27:29.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "paragraph",
+    "paragraph": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "2025-11-18 14:02~14:47 (45분) 동안 PG사 결제 콜백의 38% 가 ERR-4172 webhook signature mismatch 로 거부되었다.",
+        "link": null
+       },
+       "plain_text": "2025-11-18 14:02~14:47 (45분) 동안 PG사 결제 콜백의 38% 가 ERR-4172 webhook signature mismatch 로 거부되었다.",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "bb450ddd-6a81-5555-b4c0-4b187b15bb06",
+    "parent": {
+     "type": "page_id",
+     "page_id": "9b901384-5827-5aca-a030-5c642547bc4d"
+    },
+    "created_time": "2025-02-11T12:27:29.000Z",
+    "last_edited_time": "2025-02-11T12:27:29.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "타임라인",
+        "link": null
+       },
+       "plain_text": "타임라인",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "7e046940-2279-580a-bc01-fee7cce91305",
+    "parent": {
+     "type": "page_id",
+     "page_id": "9b901384-5827-5aca-a030-5c642547bc4d"
+    },
+    "created_time": "2025-02-11T12:27:29.000Z",
+    "last_edited_time": "2025-02-11T12:27:29.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "bulleted_list_item",
+    "bulleted_list_item": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "11-17 18:00 웹훅 시크릿 로테이션 (grace period 0)",
+        "link": null
+       },
+       "plain_text": "11-17 18:00 웹훅 시크릿 로테이션 (grace period 0)",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "71f8bf95-53fb-513d-a2e0-735ca455fac9",
+    "parent": {
+     "type": "page_id",
+     "page_id": "9b901384-5827-5aca-a030-5c642547bc4d"
+    },
+    "created_time": "2025-02-11T12:27:29.000Z",
+    "last_edited_time": "2025-02-11T12:27:29.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "bulleted_list_item",
+    "bulleted_list_item": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "11-18 14:02 콜백 실패 알람, SEV2 선언",
+        "link": null
+       },
+       "plain_text": "11-18 14:02 콜백 실패 알람, SEV2 선언",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "0a16e877-79e3-5eb6-bea2-79510479923a",
+    "parent": {
+     "type": "page_id",
+     "page_id": "9b901384-5827-5aca-a030-5c642547bc4d"
+    },
+    "created_time": "2025-02-11T12:27:29.000Z",
+    "last_edited_time": "2025-02-11T12:27:29.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "bulleted_list_item",
+    "bulleted_list_item": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "11-18 14:40 이전·신규 시크릿 동시 검증 핫픽스 배포",
+        "link": null
+       },
+       "plain_text": "11-18 14:40 이전·신규 시크릿 동시 검증 핫픽스 배포",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "6b899bc1-7a9b-55a3-a40a-c61159a5356f",
+    "parent": {
+     "type": "page_id",
+     "page_id": "9b901384-5827-5aca-a030-5c642547bc4d"
+    },
+    "created_time": "2025-02-11T12:27:29.000Z",
+    "last_edited_time": "2025-02-11T12:27:29.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "근본 원인",
+        "link": null
+       },
+       "plain_text": "근본 원인",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "d198e84f-6d94-5feb-b5dc-23ae85bcbf91",
+    "parent": {
+     "type": "page_id",
+     "page_id": "9b901384-5827-5aca-a030-5c642547bc4d"
+    },
+    "created_time": "2025-02-11T12:27:29.000Z",
+    "last_edited_time": "2025-02-11T12:27:29.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "paragraph",
+    "paragraph": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "시크릿 로테이션 스크립트가 이전 시크릿을 즉시 폐기했다. PG사는 캐시된 이전 시크릿으로 최대 24시간 서명한다.",
+        "link": null
+       },
+       "plain_text": "시크릿 로테이션 스크립트가 이전 시크릿을 즉시 폐기했다. PG사는 캐시된 이전 시크릿으로 최대 24시간 서명한다.",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "e07bded7-f8a0-505a-bb71-900900268629",
+    "parent": {
+     "type": "page_id",
+     "page_id": "9b901384-5827-5aca-a030-5c642547bc4d"
+    },
+    "created_time": "2025-02-11T12:27:29.000Z",
+    "last_edited_time": "2025-02-11T12:27:29.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "재발 방지",
+        "link": null
+       },
+       "plain_text": "재발 방지",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "7ebab2e1-0f69-515a-b057-bb18b8923ca1",
+    "parent": {
+     "type": "page_id",
+     "page_id": "9b901384-5827-5aca-a030-5c642547bc4d"
+    },
+    "created_time": "2025-02-11T12:27:29.000Z",
+    "last_edited_time": "2025-02-11T12:27:29.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "to_do",
+    "to_do": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "시크릿 로테이션 grace period 를 48시간으로 고정 (billing-api#4)",
+        "link": null
+       },
+       "plain_text": "시크릿 로테이션 grace period 를 48시간으로 고정 (billing-api#4)",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default",
+     "checked": false
+    }
+   },
+   {
+    "object": "block",
+    "id": "3f79ed0f-16e3-5868-928b-6bf1c33c6cb1",
+    "parent": {
+     "type": "page_id",
+     "page_id": "9b901384-5827-5aca-a030-5c642547bc4d"
+    },
+    "created_time": "2025-02-11T12:27:29.000Z",
+    "last_edited_time": "2025-02-11T12:27:29.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "to_do",
+    "to_do": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "서명 검증 실패율 알람 임계값 1% 추가",
+        "link": null
+       },
+       "plain_text": "서명 검증 실패율 알람 임계값 1% 추가",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default",
+     "checked": false
+    }
+   }
+  ],
+  "1b157ec9-b17a-500f-a89f-403e44c2740a": [
+   {
+    "object": "block",
+    "id": "1a68fd40-fc19-5f07-a9a8-309f59457ed4",
+    "parent": {
+     "type": "page_id",
+     "page_id": "1b157ec9-b17a-500f-a89f-403e44c2740a"
+    },
+    "created_time": "2025-06-20T01:14:02.000Z",
+    "last_edited_time": "2025-06-20T01:14:02.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "paragraph",
+    "paragraph": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "키 형식: svc:{도메인}:{엔티티}:{id}:v{스키마버전}",
+        "link": null
+       },
+       "plain_text": "키 형식: svc:{도메인}:{엔티티}:{id}:v{스키마버전}",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "47cfbdb0-ac0c-561c-a9df-7d868138338a",
+    "parent": {
+     "type": "page_id",
+     "page_id": "1b157ec9-b17a-500f-a89f-403e44c2740a"
+    },
+    "created_time": "2025-06-20T01:14:02.000Z",
+    "last_edited_time": "2025-06-20T01:14:02.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_3",
+    "heading_3": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "TTL",
+        "link": null
+       },
+       "plain_text": "TTL",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "62c47bba-f183-533b-871a-02540ad9106b",
+    "parent": {
+     "type": "page_id",
+     "page_id": "1b157ec9-b17a-500f-a89f-403e44c2740a"
+    },
+    "created_time": "2025-06-20T01:14:02.000Z",
+    "last_edited_time": "2025-06-20T01:14:02.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "bulleted_list_item",
+    "bulleted_list_item": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "기본 3600초",
+        "link": null
+       },
+       "plain_text": "기본 3600초",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "70835be7-75b7-5219-a36d-fa3330fcceb3",
+    "parent": {
+     "type": "page_id",
+     "page_id": "1b157ec9-b17a-500f-a89f-403e44c2740a"
+    },
+    "created_time": "2025-06-20T01:14:02.000Z",
+    "last_edited_time": "2025-06-20T01:14:02.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "bulleted_list_item",
+    "bulleted_list_item": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "정산 관련 키 300초",
+        "link": null
+       },
+       "plain_text": "정산 관련 키 300초",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "47921220-c542-5f14-b9e8-7d2392d1307b",
+    "parent": {
+     "type": "page_id",
+     "page_id": "1b157ec9-b17a-500f-a89f-403e44c2740a"
+    },
+    "created_time": "2025-06-20T01:14:02.000Z",
+    "last_edited_time": "2025-06-20T01:14:02.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_3",
+    "heading_3": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "스키마 버전 변경",
+        "link": null
+       },
+       "plain_text": "스키마 버전 변경",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "c5beddfc-9b0f-5430-9c97-91133de59f65",
+    "parent": {
+     "type": "page_id",
+     "page_id": "1b157ec9-b17a-500f-a89f-403e44c2740a"
+    },
+    "created_time": "2025-06-20T01:14:02.000Z",
+    "last_edited_time": "2025-06-20T01:14:02.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "paragraph",
+    "paragraph": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "버전 prefix 를 올리고 이전 키는 TTL 만료로 소멸시킨다. SCAN + DEL 배치는 금지.",
+        "link": null
+       },
+       "plain_text": "버전 prefix 를 올리고 이전 키는 TTL 만료로 소멸시킨다. SCAN + DEL 배치는 금지.",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   }
+  ],
+  "7b26aff4-3dd9-5ab4-936d-99ba27a43838": [
+   {
+    "object": "block",
+    "id": "3c32c137-8fee-5598-8dd1-38821329cfed",
+    "parent": {
+     "type": "block_id",
+     "block_id": "7b26aff4-3dd9-5ab4-936d-99ba27a43838"
+    },
+    "created_time": "2025-05-05T16:37:06.000Z",
+    "last_edited_time": "2025-05-05T16:37:06.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "paragraph",
+    "paragraph": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "설정 파일은 1Password 'infra/vpn' 금고에 있다.",
+        "link": null
+       },
+       "plain_text": "설정 파일은 1Password 'infra/vpn' 금고에 있다.",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   }
+  ],
+  "58ac397c-082b-5afd-8b9e-4ba7f1cefefc": [
+   {
+    "object": "block",
+    "id": "d82343d8-7404-54b7-9326-9b0c52866851",
+    "parent": {
+     "type": "page_id",
+     "page_id": "58ac397c-082b-5afd-8b9e-4ba7f1cefefc"
+    },
+    "created_time": "2025-05-05T16:37:06.000Z",
+    "last_edited_time": "2025-05-05T16:37:06.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_1",
+    "heading_1": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "첫날",
+        "link": null
+       },
+       "plain_text": "첫날",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "7b26aff4-3dd9-5ab4-936d-99ba27a43838",
+    "parent": {
+     "type": "page_id",
+     "page_id": "58ac397c-082b-5afd-8b9e-4ba7f1cefefc"
+    },
+    "created_time": "2025-05-05T16:37:06.000Z",
+    "last_edited_time": "2025-05-05T16:37:06.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": true,
+    "in_trash": false,
+    "type": "to_do",
+    "to_do": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "WireGuard VPN 설정 (OpenVPN 은 2026-03 종료)",
+        "link": null
+       },
+       "plain_text": "WireGuard VPN 설정 (OpenVPN 은 2026-03 종료)",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default",
+     "checked": false
+    }
+   },
+   {
+    "object": "block",
+    "id": "02770fc1-43ef-519d-9686-612917df4868",
+    "parent": {
+     "type": "page_id",
+     "page_id": "58ac397c-082b-5afd-8b9e-4ba7f1cefefc"
+    },
+    "created_time": "2025-05-05T16:37:06.000Z",
+    "last_edited_time": "2025-05-05T16:37:06.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "to_do",
+    "to_do": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "1Password 팀 금고 초대 수락",
+        "link": null
+       },
+       "plain_text": "1Password 팀 금고 초대 수락",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default",
+     "checked": false
+    }
+   },
+   {
+    "object": "block",
+    "id": "aed73c60-7507-51c1-90f1-56f9e3382b48",
+    "parent": {
+     "type": "page_id",
+     "page_id": "58ac397c-082b-5afd-8b9e-4ba7f1cefefc"
+    },
+    "created_time": "2025-05-05T16:37:06.000Z",
+    "last_edited_time": "2025-05-05T16:37:06.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "to_do",
+    "to_do": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "GitHub 조직 ganada-tech 초대 수락, 2FA 필수",
+        "link": null
+       },
+       "plain_text": "GitHub 조직 ganada-tech 초대 수락, 2FA 필수",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default",
+     "checked": false
+    }
+   },
+   {
+    "object": "block",
+    "id": "f21e4865-4f23-5635-b4e0-57e706632333",
+    "parent": {
+     "type": "page_id",
+     "page_id": "58ac397c-082b-5afd-8b9e-4ba7f1cefefc"
+    },
+    "created_time": "2025-05-05T16:37:06.000Z",
+    "last_edited_time": "2025-05-05T16:37:06.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_1",
+    "heading_1": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "첫 주",
+        "link": null
+       },
+       "plain_text": "첫 주",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "939db9be-2269-5a44-a646-b79caa747aed",
+    "parent": {
+     "type": "page_id",
+     "page_id": "58ac397c-082b-5afd-8b9e-4ba7f1cefefc"
+    },
+    "created_time": "2025-05-05T16:37:06.000Z",
+    "last_edited_time": "2025-05-05T16:37:06.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "to_do",
+    "to_do": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "로컬 개발 환경: uv python pin 3.12, make dev-up",
+        "link": null
+       },
+       "plain_text": "로컬 개발 환경: uv python pin 3.12, make dev-up",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default",
+     "checked": false
+    }
+   },
+   {
+    "object": "block",
+    "id": "8e264cef-b4d1-55d6-8130-6844837feade",
+    "parent": {
+     "type": "page_id",
+     "page_id": "58ac397c-082b-5afd-8b9e-4ba7f1cefefc"
+    },
+    "created_time": "2025-05-05T16:37:06.000Z",
+    "last_edited_time": "2025-05-05T16:37:06.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "to_do",
+    "to_do": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "온콜 가이드 읽기",
+        "link": null
+       },
+       "plain_text": "온콜 가이드 읽기",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default",
+     "checked": false
+    }
+   }
+  ],
+  "5f849a11-b042-508f-9627-f38e7998a1cb": [
+   {
+    "object": "block",
+    "id": "c1c297a6-0f33-5a30-abcb-3a55efde9cb8",
+    "parent": {
+     "type": "block_id",
+     "block_id": "5f849a11-b042-508f-9627-f38e7998a1cb"
+    },
+    "created_time": "2026-06-10T06:00:30.000Z",
+    "last_edited_time": "2026-06-10T06:00:30.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "paragraph",
+    "paragraph": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "변경 300줄 초과 PR 은 쪼갠다. 생성 코드(openapi-generator 산출물)는 예외.",
+        "link": null
+       },
+       "plain_text": "변경 300줄 초과 PR 은 쪼갠다. 생성 코드(openapi-generator 산출물)는 예외.",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   }
+  ],
+  "9a3ace6a-6eed-537a-a0b1-05993e502c27": [
+   {
+    "object": "block",
+    "id": "91a903a1-1e79-5517-b4fe-4065e4c3553b",
+    "parent": {
+     "type": "block_id",
+     "block_id": "9a3ace6a-6eed-537a-a0b1-05993e502c27"
+    },
+    "created_time": "2026-06-10T06:00:30.000Z",
+    "last_edited_time": "2026-06-10T06:00:30.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "paragraph",
+    "paragraph": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "billing-api 는 결제 경로 변경 시 CODEOWNERS 2인 승인 필요.",
+        "link": null
+       },
+       "plain_text": "billing-api 는 결제 경로 변경 시 CODEOWNERS 2인 승인 필요.",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   }
+  ],
+  "ac7ecc48-b649-57c6-9b48-fbae1b36c975": [
+   {
+    "object": "block",
+    "id": "3f1f7e34-a6e9-5e22-88d3-6ea2a9c8e8ab",
+    "parent": {
+     "type": "page_id",
+     "page_id": "ac7ecc48-b649-57c6-9b48-fbae1b36c975"
+    },
+    "created_time": "2026-06-10T06:00:30.000Z",
+    "last_edited_time": "2026-06-10T06:00:30.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "paragraph",
+    "paragraph": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "리뷰는 24시간 안에 첫 응답을 남긴다.",
+        "link": null
+       },
+       "plain_text": "리뷰는 24시간 안에 첫 응답을 남긴다.",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "5f849a11-b042-508f-9627-f38e7998a1cb",
+    "parent": {
+     "type": "page_id",
+     "page_id": "ac7ecc48-b649-57c6-9b48-fbae1b36c975"
+    },
+    "created_time": "2026-06-10T06:00:30.000Z",
+    "last_edited_time": "2026-06-10T06:00:30.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": true,
+    "in_trash": false,
+    "type": "toggle",
+    "toggle": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "PR 크기",
+        "link": null
+       },
+       "plain_text": "PR 크기",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "9a3ace6a-6eed-537a-a0b1-05993e502c27",
+    "parent": {
+     "type": "page_id",
+     "page_id": "ac7ecc48-b649-57c6-9b48-fbae1b36c975"
+    },
+    "created_time": "2026-06-10T06:00:30.000Z",
+    "last_edited_time": "2026-06-10T06:00:30.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": true,
+    "in_trash": false,
+    "type": "toggle",
+    "toggle": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "승인 규칙",
+        "link": null
+       },
+       "plain_text": "승인 규칙",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   }
+  ],
+  "0d37db36-4b30-561e-9704-385c1637112f": [
+   {
+    "object": "block",
+    "id": "5368f2b6-23ad-587b-a820-285aff12459f",
+    "parent": {
+     "type": "block_id",
+     "block_id": "0d37db36-4b30-561e-9704-385c1637112f"
+    },
+    "created_time": "2026-07-23T17:08:22.000Z",
+    "last_edited_time": "2026-07-23T17:08:22.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "table_row",
+    "table_row": {
+     "cells": [
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "과제",
+         "link": null
+        },
+        "plain_text": "과제",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "담당",
+         "link": null
+        },
+        "plain_text": "담당",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "분기",
+         "link": null
+        },
+        "plain_text": "분기",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "object": "block",
+    "id": "e86beb89-f3ed-59d0-b4e8-2ac9d62e3485",
+    "parent": {
+     "type": "block_id",
+     "block_id": "0d37db36-4b30-561e-9704-385c1637112f"
+    },
+    "created_time": "2026-07-23T17:08:22.000Z",
+    "last_edited_time": "2026-07-23T17:08:22.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "table_row",
+    "table_row": {
+     "cells": [
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "정산 당일 마감 파이프라인",
+         "link": null
+        },
+        "plain_text": "정산 당일 마감 파이프라인",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "정하늘",
+         "link": null
+        },
+        "plain_text": "정하늘",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "Q1",
+         "link": null
+        },
+        "plain_text": "Q1",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "object": "block",
+    "id": "6f8aa432-820d-5678-9f20-07e39d30602e",
+    "parent": {
+     "type": "block_id",
+     "block_id": "0d37db36-4b30-561e-9704-385c1637112f"
+    },
+    "created_time": "2026-07-23T17:08:22.000Z",
+    "last_edited_time": "2026-07-23T17:08:22.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "table_row",
+    "table_row": {
+     "cells": [
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "웹훅 서명 검증 개편",
+         "link": null
+        },
+        "plain_text": "웹훅 서명 검증 개편",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "김민준",
+         "link": null
+        },
+        "plain_text": "김민준",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "Q1",
+         "link": null
+        },
+        "plain_text": "Q1",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "object": "block",
+    "id": "2e134437-af26-5c94-a560-3e03339001a9",
+    "parent": {
+     "type": "block_id",
+     "block_id": "0d37db36-4b30-561e-9704-385c1637112f"
+    },
+    "created_time": "2026-07-23T17:08:22.000Z",
+    "last_edited_time": "2026-07-23T17:08:22.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "table_row",
+    "table_row": {
+     "cells": [
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "Kafka 파티션 24 증설",
+         "link": null
+        },
+        "plain_text": "Kafka 파티션 24 증설",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "정하늘",
+         "link": null
+        },
+        "plain_text": "정하늘",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ],
+      [
+       {
+        "type": "text",
+        "text": {
+         "content": "Q2",
+         "link": null
+        },
+        "plain_text": "Q2",
+        "href": null,
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        }
+       }
+      ]
+     ]
+    }
+   }
+  ],
+  "55192067-bb06-57eb-9494-04ce92f4867e": [
+   {
+    "object": "block",
+    "id": "ab35162c-9b32-592a-89ca-74b01311e906",
+    "parent": {
+     "type": "page_id",
+     "page_id": "55192067-bb06-57eb-9494-04ce92f4867e"
+    },
+    "created_time": "2026-07-23T17:08:22.000Z",
+    "last_edited_time": "2026-07-23T17:08:22.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_1",
+    "heading_1": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "목표",
+        "link": null
+       },
+       "plain_text": "목표",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "6c478b69-4b08-5e20-b926-b117a08ad949",
+    "parent": {
+     "type": "page_id",
+     "page_id": "55192067-bb06-57eb-9494-04ce92f4867e"
+    },
+    "created_time": "2026-07-23T17:08:22.000Z",
+    "last_edited_time": "2026-07-23T17:08:22.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "paragraph",
+    "paragraph": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "결제 성공률 99.95%, 정산 마감을 D+1 에서 당일로 당긴다.",
+        "link": null
+       },
+       "plain_text": "결제 성공률 99.95%, 정산 마감을 D+1 에서 당일로 당긴다.",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "0d37db36-4b30-561e-9704-385c1637112f",
+    "parent": {
+     "type": "page_id",
+     "page_id": "55192067-bb06-57eb-9494-04ce92f4867e"
+    },
+    "created_time": "2026-07-23T17:08:22.000Z",
+    "last_edited_time": "2026-07-23T17:08:22.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": true,
+    "in_trash": false,
+    "type": "table",
+    "table": {
+     "table_width": 3,
+     "has_column_header": true,
+     "has_row_header": false
+    }
+   }
+  ],
+  "a1ffb9c5-541e-5025-947b-92161f24ccbe": [
+   {
+    "object": "block",
+    "id": "6b1093a3-3995-515d-9f27-7c167d8bc0d4",
+    "parent": {
+     "type": "page_id",
+     "page_id": "a1ffb9c5-541e-5025-947b-92161f24ccbe"
+    },
+    "created_time": "2026-06-11T03:20:47.000Z",
+    "last_edited_time": "2026-06-11T03:20:47.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "토픽",
+        "link": null
+       },
+       "plain_text": "토픽",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "4513b584-8ed0-5745-bbe9-cf1c63e7d89d",
+    "parent": {
+     "type": "page_id",
+     "page_id": "a1ffb9c5-541e-5025-947b-92161f24ccbe"
+    },
+    "created_time": "2026-06-11T03:20:47.000Z",
+    "last_edited_time": "2026-06-11T03:20:47.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "bulleted_list_item",
+    "bulleted_list_item": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "payment.events.v2 (키 merchant_id, 파티션 24)",
+        "link": null
+       },
+       "plain_text": "payment.events.v2 (키 merchant_id, 파티션 24)",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "33f477b7-c60c-541c-93f8-f13e95714cff",
+    "parent": {
+     "type": "page_id",
+     "page_id": "a1ffb9c5-541e-5025-947b-92161f24ccbe"
+    },
+    "created_time": "2026-06-11T03:20:47.000Z",
+    "last_edited_time": "2026-06-11T03:20:47.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "파티션 증설",
+        "link": null
+       },
+       "plain_text": "파티션 증설",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "1b6bf292-e8c0-5796-8310-9020d97c9ac6",
+    "parent": {
+     "type": "page_id",
+     "page_id": "a1ffb9c5-541e-5025-947b-92161f24ccbe"
+    },
+    "created_time": "2026-06-11T03:20:47.000Z",
+    "last_edited_time": "2026-06-11T03:20:47.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "paragraph",
+    "paragraph": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "컨슈머 그룹 settlement-consumer 를 드레인한 뒤 증설한다. 증설 직후 같은 merchant_id 의 순서가 잠깐 깨질 수 있다.",
+        "link": null
+       },
+       "plain_text": "컨슈머 그룹 settlement-consumer 를 드레인한 뒤 증설한다. 증설 직후 같은 merchant_id 의 순서가 잠깐 깨질 수 있다.",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "fc53b670-3820-5407-b45d-583e87b2691a",
+    "parent": {
+     "type": "page_id",
+     "page_id": "a1ffb9c5-541e-5025-947b-92161f24ccbe"
+    },
+    "created_time": "2026-06-11T03:20:47.000Z",
+    "last_edited_time": "2026-06-11T03:20:47.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "code",
+    "code": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "kafka-topics.sh --alter --topic payment.events.v2 --partitions 24",
+        "link": null
+       },
+       "plain_text": "kafka-topics.sh --alter --topic payment.events.v2 --partitions 24",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "language": "bash",
+     "caption": []
+    }
+   },
+   {
+    "object": "block",
+    "id": "47520135-f7ce-5bb4-9fe7-e6767814f428",
+    "parent": {
+     "type": "page_id",
+     "page_id": "a1ffb9c5-541e-5025-947b-92161f24ccbe"
+    },
+    "created_time": "2026-06-11T03:20:47.000Z",
+    "last_edited_time": "2026-06-11T03:20:47.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "컨슈머 랙",
+        "link": null
+       },
+       "plain_text": "컨슈머 랙",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "350c9ca8-564a-5350-a699-a0a9ae00d519",
+    "parent": {
+     "type": "page_id",
+     "page_id": "a1ffb9c5-541e-5025-947b-92161f24ccbe"
+    },
+    "created_time": "2026-06-11T03:20:47.000Z",
+    "last_edited_time": "2026-06-11T03:20:47.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "paragraph",
+    "paragraph": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "랙 10만 건 초과 시 max.poll.records 를 500 에서 200 으로 낮추고 파드를 늘린다.",
+        "link": null
+       },
+       "plain_text": "랙 10만 건 초과 시 max.poll.records 를 500 에서 200 으로 낮추고 파드를 늘린다.",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   }
+  ],
+  "cc35e4c0-abd0-5b86-9d99-000c63be700f": [
+   {
+    "object": "block",
+    "id": "8bf0fbab-6a63-565d-ad73-29347f19e1c2",
+    "parent": {
+     "type": "page_id",
+     "page_id": "cc35e4c0-abd0-5b86-9d99-000c63be700f"
+    },
+    "created_time": "2026-07-30T12:00:10.000Z",
+    "last_edited_time": "2026-07-30T12:00:10.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "참석자",
+        "link": null
+       },
+       "plain_text": "참석자",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "9a97c4aa-01c1-5782-9e34-75caf9896b2b",
+    "parent": {
+     "type": "page_id",
+     "page_id": "cc35e4c0-abd0-5b86-9d99-000c63be700f"
+    },
+    "created_time": "2026-07-30T12:00:10.000Z",
+    "last_edited_time": "2026-07-30T12:00:10.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "안건",
+        "link": null
+       },
+       "plain_text": "안건",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "538de71f-e786-57e6-b3e2-2c793f745337",
+    "parent": {
+     "type": "page_id",
+     "page_id": "cc35e4c0-abd0-5b86-9d99-000c63be700f"
+    },
+    "created_time": "2026-07-30T12:00:10.000Z",
+    "last_edited_time": "2026-07-30T12:00:10.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "결정 사항",
+        "link": null
+       },
+       "plain_text": "결정 사항",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   },
+   {
+    "object": "block",
+    "id": "0755395f-2029-5e3b-b15d-24a6eb0a45fc",
+    "parent": {
+     "type": "page_id",
+     "page_id": "cc35e4c0-abd0-5b86-9d99-000c63be700f"
+    },
+    "created_time": "2026-07-30T12:00:10.000Z",
+    "last_edited_time": "2026-07-30T12:00:10.000Z",
+    "created_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "last_edited_by": {
+     "object": "user",
+     "id": "user-gnd-doyun"
+    },
+    "has_children": false,
+    "in_trash": false,
+    "type": "heading_2",
+    "heading_2": {
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "액션 아이템",
+        "link": null
+       },
+       "plain_text": "액션 아이템",
+       "href": null,
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       }
+      }
+     ],
+     "color": "default"
+    }
+   }
+  ]
+ }
+}
