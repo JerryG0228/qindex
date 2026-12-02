@@ -80,6 +80,8 @@ export type Account = {
   login: { running: boolean; url: string | null; error: string | null } | null
 }
 export type AccountName = "claude" | "composio"
+/** GET /api/voyage: 검색 임베딩·재순위 키. source web = 웹에서 저장, env = 셸의 VOYAGE_API_KEY. 키는 서버가 내보내지 않는다 */
+export type Voyage = { set: boolean; source: "web" | "env" | null }
 
 export type ChatEvent =
   | { event: "meta"; data: { conversation_id: string } }
@@ -114,6 +116,10 @@ export const api = {
   account: (name: AccountName) => fetch(`/api/${name}`).then((r) => json<Account>(r)),
   accountAction: (name: AccountName, action: "login" | "cancel" | "logout") =>
     fetch(`/api/${name}/${action}`, { method: "POST", headers: JSON_HEADERS, body: "{}" }).then((r) => json<Account>(r)),
+  voyage: () => fetch("/api/voyage").then((r) => json<Voyage>(r)),
+  saveVoyage: (key: string) =>
+    fetch("/api/voyage", { method: "POST", headers: JSON_HEADERS, body: JSON.stringify({ key }) }).then((r) => json<Voyage>(r)),
+  removeVoyage: () => fetch("/api/voyage", { method: "DELETE" }).then((r) => json<Voyage>(r)),
   choices: (name: string) => fetch(`/api/connections/${name}/accounts`).then((r) => json<ComposioChoice[]>(r)),
   repos: () => fetch("/api/connections/github/repos").then((r) => json<Repo[]>(r)),
   services: () => fetch("/api/composio/services").then((r) => json<ComposioService[]>(r)),

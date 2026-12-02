@@ -585,7 +585,8 @@ def test_claude_login_button(env, monkeypatch):
     assert c.post("/api/claude/login", content="{}").status_code == 415  # JSON 본문만
     assert c.post("/api/claude/login", json={}).status_code == 200
     a = wait(lambda a: (a["login"] or {}).get("url"))
-    assert a["login"]["running"] and a["login"]["url"] == "https://claude.ai/oauth/authorize?fake"  # 터미널 링크를 걷어 낸 주소
+    # 출력의 수동 주소(코드 붙여넣기)가 아니라 BROWSER 로 연 localhost 콜백 주소: 승인하면 바로 로그인된다
+    assert a["login"]["running"] and a["login"]["url"] == "https://claude.com/cai/oauth/authorize?redirect_uri=http%3A%2F%2Flocalhost%3A1%2Fcallback&fake"
     assert c.post("/api/claude/login", json={}).status_code == 409  # 하나만
     gate.write_text("no")
     a = wait(lambda a: not a["login"]["running"])

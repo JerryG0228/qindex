@@ -6,7 +6,7 @@
 도구는 claude -p 가 /mcp/{token} 으로 부른다. 회사 데이터가 걸려 있어 127.0.0.1 에만 연다. 다른 사이트의 요청은 Host 검사와 JSON 본문 요구로 막는다.
 서비스 연결(Composio)·동기화는 connect.py. 여기는 HTTP 손잡이만 둔다.
 """
-import json, re
+import asyncio, contextlib, json, re
 from contextlib import asynccontextmanager
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
@@ -404,6 +404,21 @@ async def account(request: Request):
     return JSONResponse(await run_in_threadpool(connect.claude_account if name == "claude" else connect.composio_account))
 
 
+async def voyage(request: Request):
+    """오른쪽 위 Voyage 키: GET 상태, POST {"key"} 시험 후 저장, DELETE 웹에서 저장한 키 지우기. 키는 내보내지 않는다."""
+    if request.method == "GET":
+        return JSONResponse(connect.voyage_account())
+    if request.method == "DELETE":
+        return JSONResponse(connect.voyage_remove())
+    body = await needs_json(request)
+    if body is None:
+        return JSONResponse({"error": "JSON 본문 필요"}, 415)
+    try:
+        return JSONResponse(await run_in_threadpool(connect.voyage_save, body.get("key")))
+    except connect.ConnectError as e:
+        return JSONResponse({"error": str(e)}, 400)
+
+
 async def composio_accounts(request: Request):
     """연결을 누르면 고를 수 있는, Composio 에 이미 있는 그 서비스 계정."""
     try:
@@ -458,6 +473,7 @@ routes = [
     Route("/api/composio/link", composio_link, methods=["POST"]),
     Route("/api/composio", account),
     Route("/api/composio/{action}", account, methods=["POST"]),
+    Route("/api/voyage", voyage, methods=["GET", "POST", "DELETE"]),
     Route("/api/models", list_models),
     Route("/api/conversations", list_conversations),
     Route("/api/conversations/{cid:uuid}", get_conversation),
@@ -471,10 +487,29 @@ if DIST.exists():
     routes.append(Mount("/", StaticFiles(directory=DIST, html=True)))
 
 
+async def start_mcp_listener():
+    """claude -p 전용 /mcp/{token} 을 127.0.0.1 의 빈 http 포트에 따로 연다(agent.MCP_ORIGIN). 같은 이벤트 루프라 답변 세션을 그대로 쓴다."""
+    import uvicorn
+    mcp_app = Starlette(routes=[Route("/mcp/{token}", agent.mcp, methods=["POST", "GET", "DELETE"])],
+                        middleware=[Middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1"])])
+    server = uvicorn.Server(uvicorn.Config(mcp_app, host="127.0.0.1", port=0, log_level="warning", lifespan="off"))
+    server.capture_signals = contextlib.nullcontext  # Ctrl+C 는 바깥 서버가 받는다. 끄는 건 lifespan 이 한다
+    task = asyncio.create_task(server.serve())
+    while not server.started and not task.done():
+        await asyncio.sleep(0.02)
+    if server.started:
+        agent.MCP_ORIGIN = f"http://127.0.0.1:{server.servers[0].sockets[0].getsockname()[1]}"
+    return server, task
+
+
 @asynccontextmanager
 async def lifespan(app):
-    stop = connect.start_auto()  # 15분 자동 동기화 스케줄러: 서버가 켜져 있는 동안만 돈다(꺼져 있으면 차례만 확인)
+    stop = connect.start_auto()  # 자동 동기화 스케줄러: 서버가 켜져 있는 동안만 돈다(꺼져 있으면 차례만 확인)
+    server, task = await start_mcp_listener()
     yield
+    server.should_exit = True
+    await task
+    agent.MCP_ORIGIN = None
     stop.set()
 
 

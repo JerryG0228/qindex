@@ -361,6 +361,34 @@ def test_chat_claude_error_is_shown(conn, client, monkeypatch):
     assert "Claude Code 오류: Not logged in" in r.text
 
 
+def test_chat_mcp_connect_failure_is_shown(conn, client, monkeypatch):
+    """claude 가 도구(MCP) 연결에 실패하면 도구 없이 답하게 두지 않고 오류로 끝낸다(2026-12-02 <br> 반복 답변)."""
+    import agent
+
+    async def spawn(cmd, prompt, env):
+        yield {"type": "system", "subtype": "init", "model": "claude-haiku-5-5", "mcp_servers": [{"name": "qindex", "status": "failed"}]}
+        yield {"type": "stream_event", "event": {"type": "content_block_delta", "delta": {"type": "text_delta", "text": "<br>" * 50}}}
+    monkeypatch.setattr(agent, "spawn", spawn)
+    r = client.post("/api/chat", json={"message": "저번주에 회사에 있었던 일 알려줘"})
+    assert "검색 도구에 연결하지 못했어요" in r.text and "<br>" not in r.text
+
+
+def test_mcp_listener_is_plain_http_on_loopback(conn):
+    """lifespan 이 연 http 포트로 claude 가 MCP 를 부른다(https 인증서를 믿지 않는 claude 버전 대비)."""
+    import agent, httpx, web
+    from starlette.testclient import TestClient
+    with TestClient(web.app, base_url=ORIGIN):
+        assert agent.MCP_ORIGIN and agent.MCP_ORIGIN.startswith("http://127.0.0.1:")
+        sess = agent.Session(agent.Turn(conn, web.today(), None))
+        agent.SESSIONS[sess.token] = sess
+        try:
+            r = httpx.post(f"{agent.MCP_ORIGIN}/mcp/{sess.token}", json={"jsonrpc": "2.0", "id": 1, "method": "tools/list"})
+            assert "search" in r.text
+        finally:
+            agent.SESSIONS.pop(sess.token, None)
+    assert agent.MCP_ORIGIN is None
+
+
 def test_chat_tool_limit_forces_answer(conn, client, monkeypatch):
     import agent
     script = [[tool("search", query=f"질문 {i}")] for i in range(agent.MAX_CALLS + 1)] + ["끝"]

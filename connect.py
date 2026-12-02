@@ -16,7 +16,7 @@ Slack·Notion·GitHub·Google Drive 는 학습자 본인의 Composio 계정으�
 자동 동기화(docs/11): 웹 서버 안 스레드 하나(auto_loop)가 3시간마다 "모두 동기화"(start_sync_all) 를 부른다.
 커넥터는 qi_live 에만 쓴다(qi_company 는 보고서 평가 고정본). 한 번에 하나: DB advisory lock.
 """
-import fcntl, json, os, re, subprocess, sys, threading, time
+import fcntl, json, os, re, shutil, subprocess, sys, tempfile, threading, time
 from contextlib import contextmanager
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timezone
@@ -60,7 +60,7 @@ class AuthError(ConnectError):
 # ---- 설정 파일 ----
 
 def config_dir() -> Path:
-    return Path(os.environ.get("QI_CONFIG_DIR") or Path.home() / ".config" / "qindex")
+    return common.config_dir()
 
 
 def read_json(name: str) -> dict:
@@ -144,8 +144,9 @@ class Login:
             if self.proc and self.proc.poll() is None:
                 self.proc.kill()
 
-    def run(self, cmd: list[str], env: dict, label: str):
-        """명령이 끝날 때까지 기다리며 출력에서 로그인 주소를 읽는다. 실패·중지면 ConnectError."""
+    def run(self, cmd: list[str], env: dict, label: str, url_file: Path | None = None):
+        """명령이 끝날 때까지 기다리며 출력에서 로그인 주소를 읽는다. 실패·중지면 ConnectError.
+        url_file: 출력 대신 이 파일(BROWSER 가 받은 주소)에서 주소를 읽는다."""
         with self.lock:
             if self.error:
                 raise ConnectError(self.error)
@@ -154,11 +155,19 @@ class Login:
                                              stderr=subprocess.STDOUT, text=True, env=env, cwd="/tmp")
             except OSError:
                 raise ConnectError(f"{label} 로그인 명령({Path(cmd[0]).name})을 찾지 못했습니다.") from None
+            p = self.proc
+        if url_file:
+            def watch():
+                while p.poll() is None and not self.url:
+                    if url_file.exists() and (u := url_file.read_text().strip()):
+                        self.url = u
+                    time.sleep(0.2)
+            threading.Thread(target=watch, daemon=True).start()
         last = ""
         for line in self.proc.stdout:
             line = ANSI.sub("", line).strip()
             last = line or last
-            if not self.url and (m := re.search(r"https://\S+", line)):
+            if not url_file and not self.url and (m := re.search(r"https://\S+", line)):
                 self.url = m[0]
         rc = self.proc.wait()
         with self.lock:
@@ -519,7 +528,16 @@ def _account_login(name: str, lg: Login):
     timer.start()
     try:
         if name == "claude":
-            lg.run([claude_cmd(), "auth", "login"], claude_env(), "Claude")  # 브라우저를 열고 localhost 콜백을 기다린다(claude 2.1.332)
+            # claude 2.1.334 는 localhost 콜백 주소(승인하면 바로 끝남)를 BROWSER 로 열고, 출력에는 코드 붙여넣기용 수동 주소만 찍는다.
+            # stdin 이 없어 코드를 붙일 수 없으니 BROWSER 가 받은 주소를 가로채 화면 링크로 쓴다
+            tmp = Path(tempfile.mkdtemp(prefix="qi-claude-login-"))
+            opener = tmp / "open-url"
+            opener.write_text('#!/bin/sh\nprintf %s "$1" > "$(dirname "$0")/url"\n')
+            opener.chmod(0o700)
+            try:
+                lg.run([claude_cmd(), "auth", "login"], claude_env() | {"BROWSER": str(opener)}, "Claude", tmp / "url")
+            finally:
+                shutil.rmtree(tmp, ignore_errors=True)
         else:
             # composio 0.6.4: --no-wait 가 로그인 주소를 내고 끝나고, --poll 이 승인될 때까지 기다린다. 이미 로그인돼 있으면 둘 다 조용히 끝난다.
             # 회사(org)가 여럿이면 지금 회사를 쓴다(-y). Claude Code 에 composio 스킬을 깔지 않는다
@@ -930,3 +948,37 @@ def start_auto() -> threading.Event:
         a["next_at"] = max(a.get("next_at") or 0, time.time() + AUTO_FIRST)
     threading.Thread(target=auto_loop, args=(stop,), daemon=True, name="auto-sync").start()
     return stop
+
+
+# ---- Voyage 키(웹 오른쪽 위) ----
+# 검색 임베딩·재순위에 쓴다. 웹에서 저장하면 QI_CONFIG_DIR/voyage.json(600)에 두고 이 프로세스에 바로 적용한다.
+# 키 자체는 응답·로그에 내보내지 않는다(저장 여부와 출처만).
+
+def voyage_account() -> dict:
+    saved = bool(read_json(common.VOYAGE_FILE).get("key"))
+    return {"set": bool(os.environ.get("VOYAGE_API_KEY")), "source": "web" if saved else "env" if os.environ.get("VOYAGE_API_KEY") else None}
+
+
+def voyage_save(key) -> dict:
+    """키를 Voyage 에 한 번 시험(임베딩 1건)하고 맞으면 저장한다. 틀리면 저장하지 않는다."""
+    if not isinstance(key, str) or not re.fullmatch(r"\S{20,200}", key.strip()):
+        raise ConnectError("Voyage API 키 형식이 아니에요. dash.voyageai.com 의 API Keys 에서 복사해 붙여 주세요")
+    key = key.strip()
+    import voyageai
+    try:
+        voyageai.Client(api_key=key, timeout=15).embed(["ping"], model=common.EMBED_MODEL, input_type="query")
+    except Exception as e:
+        raise ConnectError(f"키를 확인하지 못했어요: {safe(str(e), key)[:200]}")
+    write_json(common.VOYAGE_FILE, {"key": key})
+    os.environ["VOYAGE_API_KEY"] = key
+    return voyage_account()
+
+
+def voyage_remove() -> dict:
+    """웹에서 저장한 키만 지운다(셸의 VOYAGE_API_KEY 는 이 서버를 다시 켜면 다시 쓰인다)."""
+    p = config_dir() / common.VOYAGE_FILE
+    if p.exists():
+        if os.environ.get("VOYAGE_API_KEY") == read_json(common.VOYAGE_FILE).get("key"):
+            os.environ.pop("VOYAGE_API_KEY", None)
+        p.unlink()
+    return voyage_account()

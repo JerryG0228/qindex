@@ -20,7 +20,6 @@ qindex는 macOS에서 실행하는 사내 지식 검색 웹 챗봇이다. 내 Co
 git clone https://github.com/JerryG0228/qindex.git   # 비공개 레포: 소유자가 초대한 GitHub 계정만 받을 수 있다
 cd qindex
 uv sync
-echo 'export VOYAGE_API_KEY=발급받은키' >> ~/.zshrc && source ~/.zshrc
 ./serve.sh --web
 ```
 
@@ -28,7 +27,7 @@ echo 'export VOYAGE_API_KEY=발급받은키' >> ~/.zshrc && source ~/.zshrc
 
 ## 처음 사용하기
 
-1. 오른쪽 위 **Claude 로그인**과 **Composio 로그인**에서 각자 쓰는 계정으로 로그인한다.
+1. 오른쪽 위 **Claude 로그인**과 **Composio 로그인**에서 각자 쓰는 계정으로 로그인하고, **Voyage 키 등록**에 발급받은 키를 붙여 넣는다(맞는 키인지 한 번 확인하고 저장한다. 터미널의 `VOYAGE_API_KEY` 도 계속 쓸 수 있다).
 2. **서비스 연결** 패널에서 Slack·Notion·GitHub·Google Drive의 **연결**을 누르고 계정을 고르거나 새로 연결한다.
 3. Linear·Gmail·Discord Bot 같은 서비스는 **+ 서비스 추가**에서 연결한다. 답변에 필요할 때만 읽기 전용 도구로 조회한다.
 

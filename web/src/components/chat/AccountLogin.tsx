@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react"
 import { toast } from "sonner"
-import { api, type Account, type AccountName } from "@/api"
+import { api, type Account, type AccountName, type Voyage } from "@/api"
 
 const BTN = "flex h-7 shrink-0 items-center gap-1.5 rounded-[7px] px-2.5 text-[12.5px] font-medium text-ink-2 hover:bg-hover hover:text-ink"
 const ITEM = "w-full rounded-[6px] px-2 py-1.5 text-left text-[12.5px] text-ink-2 hover:bg-hover hover:text-ink"
@@ -102,6 +102,65 @@ export function AccountLogin({ name, onChange }: { name: AccountName; onChange?:
             {name === "claude" && <button type="button" role="menuitem" onClick={() => act("login")} className={ITEM}>다른 계정으로 로그인</button>}
             <button type="button" role="menuitem" onClick={() => act("logout")} className={`${ITEM} text-red hover:text-red`}>로그아웃</button>
           </div>
+        </div>
+      )}
+    </div>
+  )
+}
+
+/** Voyage 키 버튼: 붙여 넣으면 서버가 한 번 시험하고 저장한다(검색 임베딩·재순위). 다시 켤 필요 없이 바로 쓰인다 */
+export function VoyageKey() {
+  const [v, setV] = useState<Voyage | null>(null)
+  const [open, setOpen] = useState(false)
+  const [key, setKey] = useState("")
+  const [saving, setSaving] = useState(false)
+  const box = useRef<HTMLDivElement>(null)
+  useEffect(() => { api.voyage().then(setV).catch(() => setV(null)) }, [])
+  useEffect(() => {  // 밖을 누르거나 Esc 면 닫는다
+    if (!open) return
+    const out = (e: MouseEvent) => box.current && !box.current.contains(e.target as Node) && setOpen(false)
+    const esc = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false)
+    addEventListener("mousedown", out)
+    addEventListener("keydown", esc)
+    return () => { removeEventListener("mousedown", out); removeEventListener("keydown", esc) }
+  }, [open])
+
+  const save = (e: React.FormEvent) => {
+    e.preventDefault()
+    setSaving(true)
+    api.saveVoyage(key).then((x) => { setV(x); setKey(""); setOpen(false); toast.success("Voyage 키를 저장했어요. 바로 검색에 쓰여요") })
+      .catch((err) => toast.error(String(err.message ?? err))).finally(() => setSaving(false))
+  }
+  const remove = () => {
+    if (!confirm("웹에서 저장한 Voyage 키를 지울까요?\n\n지우면 검색·동기화의 임베딩이 멈춰요.")) return
+    api.removeVoyage().then((x) => { setV(x); setOpen(false); toast.success("Voyage 키를 지웠어요") })
+      .catch((err) => toast.error(String(err.message ?? err)))
+  }
+
+  if (!v) return null
+  return (
+    <div ref={box} className="relative shrink-0">
+      <button type="button" aria-haspopup="dialog" aria-expanded={open} onClick={() => setOpen((o) => !o)} className={BTN}
+        title="검색 임베딩·재순위에 쓰는 Voyage API 키">
+        {v.set && <span className="h-1.5 w-1.5 rounded-full bg-green" aria-hidden />}
+        {v.set ? "Voyage" : "Voyage 키 등록"}
+      </button>
+      {open && (
+        <div role="dialog" aria-label="Voyage API 키" className="absolute right-0 top-8 z-20 w-72 rounded-[10px] border border-line bg-page p-2.5 shadow-lg">
+          <p className="text-[12px] leading-relaxed text-ink-3">
+            {v.source === "web" ? "웹에서 저장한 키를 쓰고 있어요." : v.source === "env" ? "터미널의 VOYAGE_API_KEY 를 쓰고 있어요." : "검색하려면 Voyage API 키가 필요해요."}
+            {" "}<a href="https://dash.voyageai.com/api-keys" target="_blank" rel="noreferrer" className="underline hover:text-ink">키 발급받기</a>
+          </p>
+          <form onSubmit={save} className="mt-2 flex gap-1.5">
+            <label htmlFor="voyage-key" className="sr-only">Voyage API 키</label>
+            <input id="voyage-key" type="password" autoFocus autoComplete="off" spellCheck={false} placeholder="pa-…" value={key}
+              onChange={(e) => setKey(e.target.value)}
+              className="h-7 min-w-0 flex-1 rounded-[7px] border border-line bg-page px-2 text-[12.5px] text-ink outline-none focus:border-ink-3" />
+            <button type="submit" disabled={!key.trim() || saving} className={`${BTN} border border-line disabled:opacity-50`}>
+              {saving ? "확인 중…" : v.set ? "바꾸기" : "저장"}
+            </button>
+          </form>
+          {v.source === "web" && <button type="button" onClick={remove} className={`${ITEM} mt-1 text-red hover:text-red`}>저장한 키 지우기</button>}
         </div>
       )}
     </div>

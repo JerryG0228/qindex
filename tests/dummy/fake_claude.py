@@ -112,6 +112,9 @@ def auth(cmd, *_):
         path.write_text(json.dumps({"loggedIn": False}))
         print("Successfully logged out from your Anthropic account.")
     elif cmd == "login":
+        if os.environ.get("BROWSER"):  # 실제처럼 localhost 콜백 주소는 BROWSER 로 열고, 출력에는 수동(코드 붙여넣기) 주소만 찍는다
+            import subprocess
+            subprocess.run([os.environ["BROWSER"], "https://claude.com/cai/oauth/authorize?redirect_uri=http%3A%2F%2Flocalhost%3A1%2Fcallback&fake"])
         url = "https://claude.ai/oauth/authorize?fake"
         print(f"Opening browser to sign in…\nIf the browser didn't open, visit:\n\x1b]8;;{url}\x07{url}\x1b]8;;\x07\n"
               "Paste code here if prompted > ", end="", flush=True)

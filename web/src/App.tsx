@@ -4,7 +4,7 @@ import { toast } from "sonner"
 import { TooltipProvider } from "@/components/ui/tooltip"
 import { api, streamChat, type ChatEvent, type ConversationSummary, type ModelOption, type Provider } from "@/api"
 import { AssistantMessage, type Turn } from "@/components/chat/AssistantMessage"
-import { AccountLogin } from "@/components/chat/AccountLogin"
+import { AccountLogin, VoyageKey } from "@/components/chat/AccountLogin"
 import { Composer } from "@/components/chat/Composer"
 import { ConnectionsPanel } from "@/components/chat/ConnectionsPanel"
 import { DocumentPanel } from "@/components/chat/DocumentPanel"
@@ -221,6 +221,7 @@ export default function App() {
             </button>
             <AccountLogin name="composio" onChange={loadLinked} />
             <AccountLogin name="claude" />
+            <VoyageKey />
           </header>
 
           <div

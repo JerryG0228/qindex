@@ -51,7 +51,7 @@ tls=0
 if [ $web = 1 ]; then
   # 답변은 이 Mac 에 로그인한 Claude Code(claude -p, 구독)로 한다. API 키는 쓰지 않는다
   command -v claude >/dev/null || { echo "claude(Claude Code)가 없다. 설치하고 터미널에서 claude 로 한 번 로그인한다" >&2; exit 1; }
-  [ -n "${VOYAGE_API_KEY:-}" ] || echo "VOYAGE_API_KEY 가 없다: 검색 임베딩·재순위가 안 된다(README '처음 실행하기')" >&2
+  [ -n "${VOYAGE_API_KEY:-}" ] || [ -f "${QI_CONFIG_DIR:-$HOME/.config/qindex}/voyage.json" ] || echo "Voyage 키가 없다: 웹 오른쪽 위 'Voyage 키 등록'에서 넣는다(검색 임베딩·재순위)" >&2
   # 화면 소스가 빌드보다 새로우면 다시 빌드한다(옛 화면을 띄우지 않게)
   if [ ! -d web/dist ] || [ -n "$(find web/src web/index.html -newer web/dist/index.html -print -quit 2>/dev/null)" ]; then
     echo "화면 빌드 중 (web/dist 없음 또는 오래됨)"

@@ -459,7 +459,7 @@ async def ask(t: Turn, past, text: str, model: str, day: date, session: str | No
     system = AGENT.format(today=calendar(day, web.day_label), sources=source_overview(conn, t.hidden), apps=apps)
     sess = Session(t)
     SESSIONS[sess.token] = sess
-    url = f"{web.connect.ORIGIN}/mcp/{sess.token}"
+    url = f"{MCP_ORIGIN or web.connect.ORIGIN}/mcp/{sess.token}"
     cmd = command(system, model, web.MODELS[model]["effort"], url, session)
     prompt = text if session else dialog(past, text, web.strip_cites)  # 이어 묻는 세션은 앞 대화를 이미 안다
 
@@ -484,6 +484,10 @@ async def ask(t: Turn, past, text: str, model: str, day: date, session: str | No
             x = e["data"]
             if x.get("type") == "system" and x.get("subtype") == "init":
                 used = x.get("model") or model
+                # 도구 연결이 실패한 채 답하면 모델이 도구 호출을 글로 흉내 내거나 <br> 만 되풀이한다(2026-12-02). 답 대신 오류로 끝낸다
+                st = next((s.get("status") for s in x.get("mcp_servers") or [] if s.get("name") == "qindex"), None)
+                if st in ("failed", "needs-auth"):
+                    raise ClaudeError(f"검색 도구에 연결하지 못했어요(qindex {st}). 웹 서버를 다시 켠 뒤 다시 물어봐 주세요.")
             elif x.get("type") == "result" or x.get("type") == "_exit":
                 result = result or x
             elif x.get("type") == "stream_event":
@@ -549,6 +553,9 @@ async def mcp(request):
 
 
 spawn = claude  # 테스트가 가짜 claude 로 바꾼다
+# claude -p 가 /mcp/{token} 을 부르는 주소. web.py lifespan 이 127.0.0.1 의 http 포트를 따로 열어 채운다.
+# claude 2.1.334 는 NODE_EXTRA_CA_CERTS 를 줘도 mkcert 인증서(https://localhost)를 믿지 않아 MCP 연결이 실패한다. None 이면 웹 주소 그대로
+MCP_ORIGIN: str | None = None
 
 
 def search_for_feedback(searches: list[dict], cited: list[int]) -> str | None:

@@ -4,6 +4,7 @@ import psycopg
 from pgvector.psycopg import register_vector
 
 DSN = os.environ.get("QI_DSN", "postgresql://qi:qi@127.0.0.1:5435/qi")
+VOYAGE_FILE = "voyage.json"  # 웹 오른쪽 위에서 저장한 Voyage 키(권한 600). 있으면 셸의 VOYAGE_API_KEY 보다 먼저
 EMBED_MODEL = "voyage-4-lite"
 EMBED_DIM = 1024
 
@@ -17,6 +18,27 @@ def tokenize(text: str) -> list[str]:
 
 def idf_value(n_docs: int, df: int) -> float:
     return math.log((n_docs + 1) / (df + 1)) + 1.0
+
+
+def config_dir():
+    from pathlib import Path
+    return Path(os.environ.get("QI_CONFIG_DIR") or Path.home() / ".config" / "qindex")
+
+
+def load_voyage_key():
+    """웹에서 저장한 키를 VOYAGE_API_KEY 로 올린다. import 때 한 번(웹·MCP·CLI 모두)."""
+    import json
+    p = config_dir() / VOYAGE_FILE
+    try:
+        key = json.loads(p.read_text(encoding="utf-8") or "{}").get("key") if p.exists() else None
+    except (OSError, ValueError) as e:  # 못 읽는 파일 때문에 서버·CLI 가 아예 안 뜨면 안 된다
+        print(f"경고: {p} 를 읽지 못했어요({type(e).__name__}). 셸의 VOYAGE_API_KEY 를 씁니다", file=sys.stderr)
+        return
+    if key:
+        os.environ["VOYAGE_API_KEY"] = key
+
+
+load_voyage_key()
 
 
 def connect():
@@ -36,6 +58,8 @@ def bump(conn, name: str, delta: int):
 def embed(conn, texts: list[str], input_type: str, counter: str) -> tuple[list, list[int]]:
     """Voyage 임베딩. (벡터, 항목별 토큰). 항목별 토큰은 배치 토큰을 글자 수 비율로 나눈 근사값."""
     import voyageai
+    if not os.environ.get("VOYAGE_API_KEY"):  # 없으면 8번 재시도하며 몇 분 기다리지 않고 바로 알린다
+        raise RuntimeError("Voyage API 키가 없어요. 웹 오른쪽 위 'Voyage 키'에서 등록해 주세요")
     vo = voyageai.Client()
     vecs, toks = [], []
     for i in range(0, len(texts), 64):
