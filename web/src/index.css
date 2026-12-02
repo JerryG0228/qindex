@@ -34,6 +34,11 @@
   --color-border: var(--border);
 }
 
+/* 기본 스크롤바를 테마에 맞춘다(다크에서 흰 막대가 뜨지 않게) */
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+* { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+
 body {
   font-family: var(--font-sans);
   letter-spacing: -0.005em;
@@ -68,5 +73,7 @@ body {
 /* 원문 패널: Tiro 는 마크다운, Slack 은 줄바꿈 그대로인 평문이라 단락 안 줄바꿈을 살린다 */
 .doc-body { font-size: 13.5px; line-height: 1.8; }
 .doc-body p { white-space: pre-line; }
+.doc-body > * + * { margin-top: 0.55em; }
+.doc-body h1, .doc-body h2, .doc-body h3 { font-size: 14px; margin-top: 1em; }
 
 @keyframes caret { 50% { opacity: 0; } }

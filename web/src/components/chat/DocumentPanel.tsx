@@ -4,6 +4,7 @@ import remarkGfm from "remark-gfm"
 import { api, type Doc } from "@/api"
 import { Spinner } from "@/components/ui/spinner"
 import { ScrollArea } from "@/components/ui/scroll-area"
+import { dedentPlain, dropTitleLine, parseSlack, type SlackMessage } from "@/lib/docFormat"
 import { SourceBadge, formatDate, sourceLabel } from "./source"
 
 /** 인용·근거 카드를 누르면 오른쪽에 원문 전체를 연다 */
@@ -53,9 +54,11 @@ export function DocumentPanel({ documentId, onClose }: { documentId: number; onC
           {error && <p className="text-[13px] text-red">{error}</p>}
           {!doc && !error && <Spinner className="text-ink-3" />}
           {doc && (
-            <div className="answer doc-body">
-              <ReactMarkdown remarkPlugins={[remarkGfm]}>{doc.body}</ReactMarkdown>
-            </div>
+            !dropTitleLine(doc.body, doc.title).trim()
+              ? <p className="text-[13px] text-ink-3">제목만 있고 본문이 없는 문서예요. 원본에서 확인해 주세요.</p>
+              : doc.source.startsWith("slack")
+              ? <SlackThread messages={parseSlack(dropTitleLine(doc.body, doc.title))} />
+              : <Markdown text={doc.source.startsWith("github") ? dropTitleLine(doc.body, doc.title) : dedentPlain(dropTitleLine(doc.body, doc.title))} />
           )}
         </div>
       </ScrollArea>
@@ -68,5 +71,51 @@ export function DocumentPanel({ documentId, onClose }: { documentId: number; onC
         </div>
       )}
     </aside>
+  )
+}
+
+function Markdown({ text }: { text: string }) {
+  return (
+    <div className="answer doc-body">
+      <ReactMarkdown remarkPlugins={[remarkGfm]} components={{ a: (p) => <a {...p} target="_blank" rel="noreferrer" /> }}>{text}</ReactMarkdown>
+    </div>
+  )
+}
+
+const KST = new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })
+
+/** "Thread: 5 replies (latest: …)" 같은 내보내기 꼬리 줄을 짧은 한국어 표시로 */
+function metaLabel(line: string) {
+  const n = line.match(/^Thread: (\d+) repl/)
+  if (n) return `답글 ${n[1]}개`
+  return line.replace(/^Reactions: /, "반응 ").replace(/^(Files: |\[파일\] )/, "파일 ")
+}
+
+/** Slack 원문: 메시지마다 이름·시각·본문(마크다운)·답글/반응 표시 */
+function SlackThread({ messages }: { messages: SlackMessage[] }) {
+  return (
+    <ol className="flex flex-col">
+      {messages.map((m, i) => (
+        <li key={i} className="flex gap-2.5 border-b border-line py-3 first:pt-0 last:border-b-0">
+          <span aria-hidden className="mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-full bg-inset text-[12px] font-semibold text-ink-2 shadow-[var(--shadow-hairline)]">
+            {(m.name || "?").replace(/^@/, "").slice(0, 1).toUpperCase()}
+          </span>
+          <div className="min-w-0 flex-1">
+            {(m.name || m.time) && (
+              <p className="flex items-baseline gap-1.5 text-[13px] leading-5">
+                <span className="truncate font-semibold text-ink">{m.name}</span>
+                {m.time && !Number.isNaN(Date.parse(m.time)) && <time dateTime={m.time} className="shrink-0 text-[11.5px] text-ink-3">{KST.format(new Date(m.time))}</time>}
+              </p>
+            )}
+            {m.text && <Markdown text={m.text} />}
+            {m.meta.length > 0 && (
+              <p className="mt-1.5 flex flex-wrap gap-1">
+                {m.meta.map((x) => <span key={x} className="rounded-full bg-inset px-2 py-0.5 text-[11.5px] text-ink-3 shadow-[var(--shadow-hairline)]">{metaLabel(x)}</span>)}
+              </p>
+            )}
+          </div>
+        </li>
+      ))}
+    </ol>
   )
 }
