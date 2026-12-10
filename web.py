@@ -6,7 +6,7 @@
 도구는 claude -p 가 /mcp/{token} 으로 부른다. 회사 데이터가 걸려 있어 127.0.0.1 에만 연다. 다른 사이트의 요청은 Host 검사와 JSON 본문 요구로 막는다.
 서비스 연결(Composio)·동기화는 connect.py. 여기는 HTTP 손잡이만 둔다.
 """
-import asyncio, contextlib, json, re
+import asyncio, contextlib, json, os, re
 from contextlib import asynccontextmanager
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
@@ -42,6 +42,12 @@ DIST = Path(__file__).parent / "web" / "dist"
 K, BUDGET = 8, 4000  # 답변 근거: 상위 8 청크(같은 문서가 여러 번 들 수 있다), 4,000 토큰 안
 # 문서당 대표 청크 1개 제한을 푼 평가 multi K8 구성(2026-11-11, 옛 청크 기준 소스 상한으로 합성 정답률 0.736 → 0.872). MCP 는 문서 단위 PROD 그대로
 MULTI = s.PROD | {"per_doc": False}
+# 발표 비교 캡처(2026-12-02): QI_LEGS=bm25 | bm25,doc | bm25,doc,question 이면 그 검색 경로만, QI_RERANK=0 이면 재순위 끔. 둘 다 없으면 운영 그대로
+if os.environ.get("QI_LEGS"):
+    _legs = os.environ["QI_LEGS"].split(",")
+    MULTI |= {"use_lex": "bm25" in _legs, "use_doc": "doc" in _legs, "use_q": "question" in _legs}
+if os.environ.get("QI_RERANK") == "0":
+    MULTI |= {"rerank_n": 0}
 HISTORY = 6          # 질의 재작성·답변에 넘기는 이전 메시지 수
 MAX_CHARS = 4000     # 사용자 메시지 길이 상한
 
